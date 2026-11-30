@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { motsVitrineAction } from "@/app/actions/accueil";
@@ -26,6 +27,14 @@ import { URL_INSCRIPTION_ODOO } from "@/lib/odoo";
 //     villages dessinée depuis notre fond, les chiffres comptés en base, un mot
 //     avec toutes ses formes. Ces aperçus ne sont pas des liens : un clic qui
 //     tombe sur /login sans prévenir est le défaut que cette page corrige.
+// 30/11/2026 : sur « dictionnaire alsacien », Google sortait la page des CGU
+// de theelsassisch.com avant celle-ci. Le titre et le paragraphe d'ouverture
+// disent les deux mots tels qu'on les cherche.
+export const metadata: Metadata = {
+  title: "Elsass Dico · Dictionnaire alsacien-français, village par village",
+  alternates: { canonical: "/" },
+};
+
 export default async function AccueilPubliquePage() {
   const session = await sessionActuelle();
   if (session) redirect("/recherche");
@@ -68,6 +77,11 @@ export default async function AccueilPubliquePage() {
               L&apos;alsacien ne se dit pas pareil d&apos;un village à l&apos;autre. Ici, on
               garde toutes les façons de le dire. Rien n&apos;est inventé&nbsp;: chaque mot vient
               d&apos;un dictionnaire ou d&apos;un Alsacien qui le parle.
+            </p>
+            <p className="mx-auto mt-3 max-w-lg text-balance text-base text-muted-foreground">
+              Elsass Dico est un dictionnaire alsacien-français gratuit&nbsp;:{" "}
+              {nombre(apercu.nbMots)} mots, et le nom en alsacien de{" "}
+              {nombre(apercu.carte.nbVillages)} villages d&apos;Alsace et de Moselle.
             </p>
           </div>
 

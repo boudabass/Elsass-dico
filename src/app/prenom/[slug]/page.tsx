@@ -2,9 +2,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { CarteVariante } from "@/components/carte-variante";
+import { DonneesStructurees } from "@/components/donnees-structurees";
 import { FichePublique, InvitationPublique } from "@/components/fiche-publique";
 import { estConnecte } from "@/lib/session-serveur";
 import { chargerLemmeDetaille, slugsPrenomsAttestes } from "@/lib/lemmes";
+import { ENSEMBLE_DICO, URL_PRODUCTION } from "@/lib/site";
 
 // Fiche publique d'un prénom (doc 20, étape 3) — même contenu que la fiche
 // authentifiée /entree/[id] (CarteVariante), mais accessible sans compte et
@@ -48,6 +50,20 @@ export default async function PrenomPage({
 
   return (
     <FichePublique className="space-y-6">
+      {/* Sans compte seulement, comme sur la fiche d'un village. */}
+      {!connecte && (
+        <DonneesStructurees
+          donnees={{
+            "@context": "https://schema.org",
+            "@type": "DefinedTerm",
+            name: lemme.francais,
+            alternateName: lemme.variantes.map((v) => v.forme),
+            description: `Le prénom ${lemme.francais} en alsacien.`,
+            url: `${URL_PRODUCTION}/prenom/${slug}`,
+            inDefinedTermSet: ENSEMBLE_DICO,
+          }}
+        />
+      )}
       <header className="space-y-1">
         <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Prénom</p>
         <h1 className="text-2xl font-bold text-foreground">{lemme.francais}</h1>

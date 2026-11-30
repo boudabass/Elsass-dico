@@ -7,5 +7,6 @@ export {
     TYPES_CATEGORIE_JOURNAL,
     TYPES_EVENEMENT_JOURNAL,
     TYPES_MODERATION_JOURNAL,
+    TYPES_THEME_JOURNAL,
     type LigneJournal,
 } from "../../src/lib/journal-contributions.ts"

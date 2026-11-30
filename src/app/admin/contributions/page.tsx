@@ -14,6 +14,7 @@ import {
     validerPourDefiAction,
 } from "@/app/actions/moderation";
 import { AppHeader } from "@/components/app-header";
+import { BlocThemesSignales } from "@/components/admin/bloc-themes-signales";
 import { useAuth } from "@/components/auth-provider";
 import { EcrireMembre } from "@/components/ecrire-membre";
 import { Button } from "@/components/ui/button";
@@ -113,6 +114,8 @@ export default function AdminContributionsPage() {
             <AppHeader variant="stack" titre="Contributions" backHref="/admin" actif="admin" />
 
             <div className="mx-auto w-full max-w-3xl space-y-4 p-4 pb-8">
+                <BlocThemesSignales />
+
                 <div className="grid grid-cols-2 gap-2">
                     <Button
                         variant={aRegarder ? "default" : "outline"}

@@ -1,5 +1,5 @@
 import { Prisma } from "@/generated/prisma/client"
-import type { FiltreDico } from "@/lib/dictionnaire"
+import { themeDuFiltre, type FiltreDico } from "@/lib/dictionnaire"
 
 // La condition SQL du filtre par catégorie (16/10/2026). Miroir exact de
 // `correspondAuFiltre()` dans src/lib/dictionnaire.ts : si l'une bouge, l'autre
@@ -11,6 +11,10 @@ import type { FiltreDico } from "@/lib/dictionnaire"
 export function conditionFiltre(filtre: FiltreDico, alias: string): Prisma.Sql {
     const a = Prisma.raw(alias)
     if (filtre === "tout") return Prisma.sql`TRUE`
+    const theme = themeDuFiltre(filtre)
+    if (theme !== null) {
+        return Prisma.sql`EXISTS (SELECT 1 FROM lemme_themes lt WHERE lt.lemme_id = ${a}.id AND lt.theme_slug = ${theme})`
+    }
     if (filtre === "insulte") return Prisma.sql`${a}.contexte = 'insulte'`
     return Prisma.sql`${a}.type = CAST(${filtre} AS type_terme)`
 }

@@ -1,10 +1,12 @@
 import { notFound } from "next/navigation";
+import Link from "next/link";
 import { MapPin } from "lucide-react";
 import { AppHeader } from "@/components/app-header";
 import { BoutonChezMoi } from "@/components/contribution/bouton-chez-moi";
 import { BoutonContribuer } from "@/components/contribution/bouton-contribuer";
 import { CarteVariante } from "@/components/carte-variante";
 import { LienCarte } from "@/components/lien-carte";
+import { BoutonPasLeBonTheme } from "@/components/bouton-theme";
 import { chargerLemme } from "@/app/actions/recherche";
 import { LIBELLES_DEPARTEMENT, LIBELLES_TYPE_TERME } from "@/lib/dictionnaire";
 import { RangeeActions } from "./actions-row";
@@ -49,6 +51,22 @@ export default async function EntreePage({ params }: { params: Promise<{ id: str
             </span>
           )}
         </div>
+
+        {/* Les thèmes du mot (30/11/2026) : chacun mène à sa liste de A à Z, et se signale
+            à côté si le mot n'y est pas à sa place. */}
+        {lemme.themes.length > 0 && (
+          <ul className="mt-2 flex flex-col gap-1.5">
+            {lemme.themes.map((t) => (
+              <li key={t.slug} className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+                <span className="text-muted-foreground">Thème :</span>
+                <Link href={`/themes/${t.slug}`} className="font-semibold text-sens-texte underline-offset-4 hover:underline">
+                  {t.nom}
+                </Link>
+                <BoutonPasLeBonTheme lemmeId={lemme.id} themeSlug={t.slug} />
+              </li>
+            ))}
+          </ul>
+        )}
 
         {/* Les deux gestes sous le titre (revue du 28/09/2026) : en bas de la
             liste, « Ça se dit autrement chez moi ? » arrivait après quatre

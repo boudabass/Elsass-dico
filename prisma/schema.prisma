@@ -157,6 +157,9 @@ model Lemme {
   creeLe    DateTime @default(now()) @map("cree_le")
   variantes Variante[]
   changementsCategorie ChangementCategorie[]
+  themes       LemmeTheme[]
+  signalementsTheme SignalementTheme[]
+  gestesTheme  GesteTheme[]
 
   // AJOUT — le doc 20 pose (cle, contexte). La mesure préalable à la
   // dérivation a trouvé **6 clés portant deux types** : `urbain`, `marguerite`
@@ -399,6 +402,8 @@ model Membre {
   sessions     SessionRefresh[]
   moderationsFaites Moderation[] @relation("ModerationsFaites")
   changementsCategorieFaits ChangementCategorie[] @relation("ChangementsCategorieFaits")
+  signalementsTheme SignalementTheme[] @relation("SignalementsTheme")
+  gestesThemeFaits  GesteTheme[] @relation("GestesThemeFaits")
   messagesRecus  MessageMembre[] @relation("MessagesRecus")
   messagesEnvoyes MessageMembre[] @relation("MessagesEnvoyes")
   nomsAnterieurs    NomMembre[]
@@ -635,4 +640,105 @@ model NomMembre {
 
   @@index([membreId])
   @@map("noms_membre")
+}
+
+// --- Thèmes (« Parcourir par thème ») --------------------------------------
+//
+// Les 19 thèmes sont remplis par la migration elle-même. Un mot en a 0, 1 ou 2
+// (jamais plus, jamais sur une insulte, un prénom ou un village). Le classement
+// vit dans `data/themes/*.jsonl` : la base s'en reconstruit (importer-themes.mts),
+// puis le journal rejoue les retraits de l'admin.
+model Theme {
+  slug  String @id
+  nom   String
+  ordre Int
+
+  lemmes       LemmeTheme[]
+  signalements SignalementTheme[]
+  gestes       GesteTheme[]
+
+  @@map("themes")
+}
+
+// D'où vient un thème posé sur un mot : une source écrite, le classement de l'IA,
+// ou l'admin. `source` (le code) n'est rempli que pour une source.
+enum OrigineTheme {
+  source
+  ia
+  admin
+
+  @@map("origine_theme")
+}
+
+model LemmeTheme {
+  id String @id @default(uuid())
+
+  lemmeId String @map("lemme_id")
+  lemme   Lemme  @relation(fields: [lemmeId], references: [id], onDelete: Cascade)
+
+  themeSlug String @map("theme_slug")
+  theme     Theme  @relation(fields: [themeSlug], references: [slug], onDelete: Cascade)
+
+  origine OrigineTheme
+  source  String?
+
+  @@unique([lemmeId, themeSlug])
+  @@index([themeSlug])
+  @@map("lemme_themes")
+}
+
+// Un membre dit « ce mot n'est pas dans ce thème ». Rien n'est retiré par ce geste :
+// l'admin décide (SignalementTheme → GesteTheme). `membreId` en SET NULL : supprimer
+// un compte garde le signalement, anonymisé. Un seul signalement par membre, par mot et par thème.
+// `traiteLe` est posé par le geste de l'admin, sans effacer la ligne : le journal
+// reste un ajout, il ne perd aucun signalement.
+model SignalementTheme {
+  id String @id @default(uuid())
+
+  lemmeId String @map("lemme_id")
+  lemme   Lemme  @relation(fields: [lemmeId], references: [id], onDelete: Cascade)
+
+  themeSlug String @map("theme_slug")
+  theme     Theme  @relation(fields: [themeSlug], references: [slug], onDelete: Cascade)
+
+  membreId String? @map("membre_id")
+  membre   Membre? @relation("SignalementsTheme", fields: [membreId], references: [id], onDelete: SetNull)
+
+  le       DateTime  @default(now())
+  traiteLe DateTime? @map("traite_le")
+
+  @@unique([membreId, lemmeId, themeSlug])
+  @@index([lemmeId, themeSlug])
+  @@index([le])
+  @@map("signalements_theme")
+}
+
+// Le geste de l'admin sur un thème signalé : retirer le thème du mot, ou le garder.
+// Les deux closent les signalements de ce couple (mot, thème). Rejoué par le journal
+// (theme_retire, theme_garde), avec le même id que sa ligne.
+enum TypeGesteTheme {
+  retire
+  garde
+
+  @@map("type_geste_theme")
+}
+
+model GesteTheme {
+  id   String         @id @default(uuid())
+  type TypeGesteTheme
+
+  lemmeId String @map("lemme_id")
+  lemme   Lemme  @relation(fields: [lemmeId], references: [id], onDelete: Cascade)
+
+  themeSlug String @map("theme_slug")
+  theme     Theme  @relation(fields: [themeSlug], references: [slug], onDelete: Cascade)
+
+  acteurId String? @map("acteur_id")
+  acteur   Membre? @relation("GestesThemeFaits", fields: [acteurId], references: [id], onDelete: SetNull)
+
+  le DateTime @default(now())
+
+  @@index([lemmeId])
+  @@index([le])
+  @@map("gestes_theme")
 }

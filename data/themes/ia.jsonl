@@ -19002,50 +19002,50 @@
 {"cle": "repenser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repentant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repenti", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "repeuplement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "repiquer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "replanter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "repeuplement", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "repiquer", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "replanter", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "replat", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repli", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repliable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repliquer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "replâtrer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "replâtrer", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "replét", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "report", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "report", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "reportage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repos", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repos de midi", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "repos dominical", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "reposant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "repose-pied", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "repose-tête", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "repose-pied", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "repose-tête", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "reposé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repoussant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "repousse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "repousse", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "repousser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "repoussoir", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "repoussoir", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "reprendre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "reprendre", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "reprendre des forces", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "reprendre des forces", "contexte": "", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "reprendre le dessus", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "reprendre sa parole", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "repreneur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "repreneur", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "repris de justice", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "reprise", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "repriser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "repriser", "contexte": "", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "reproche", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "reproduction", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "reproduction", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "représailles", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "représentant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "représentant", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "représentatif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "représentation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "reptile", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "reptile", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "repu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repère", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repérer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "repêcher", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "requin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "requinquer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "requin", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "requinquer", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "requérant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rescapé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "resister à la tentation", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -19059,8 +19059,8 @@
 {"cle": "respectivement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "respectueusement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "respectueux", "contexte": "(être)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "respirable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "respirer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "respirable", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "respirer", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "resplendissant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "responsabiliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "responsabilité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19072,8 +19072,8 @@
 {"cle": "ressaisir", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ressasser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ressemblance", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ressemeler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ressentiment", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ressemeler", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "ressentiment", "contexte": "(le)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "ressentir", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "resserrer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ressort", "contexte": "(du)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19082,22 +19082,22 @@
 {"cle": "ressort", "contexte": "(faire)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ressort", "contexte": "(il en)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ressort", "contexte": "(l'articulation à)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ressort", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ressort à boudin", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ressort à lame", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "ressort", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "ressort à boudin", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "ressort à lame", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "ressortissant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ressouder", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ressource", "contexte": "(la dernière)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ressource", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ressourcer", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ressources personnelles", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "ressources personnelles", "contexte": "(les)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "ressusciter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "restant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "restant de la journée", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "restaurant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "restaurant du coeur", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "restaurant libre-service", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "restaurant universitaire", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "restaurant", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "restaurant du coeur", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "restaurant libre-service", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "restaurant universitaire", "contexte": "(le)", "type": "expression", "themes": ["ecole"], "origine": "ia"}
 {"cle": "restaurer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rester", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rester derrière", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -19105,9 +19105,9 @@
 {"cle": "restituer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "restreindre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "restrictif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "restructuration", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "retable", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "retaper", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "restructuration", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "retable", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "retaper", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "retard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retardataire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retarder", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -19117,10 +19117,10 @@
 {"cle": "retendre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retenir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retenir", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "retention d'eau", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "retention d'eau", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "retentir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retentissement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "retenue", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "retenue", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "retirer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retirer", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retirer de", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -19134,7 +19134,7 @@
 {"cle": "retombées", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retordre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retors", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "retoucher", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "retoucher", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "retour", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retour de", "contexte": "(en)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "retour à l'envoyeur", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -19144,40 +19144,40 @@
 {"cle": "retourner", "contexte": "(s'en)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retourner sa veste", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "retracer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "retrait", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "retrait", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "retrait du permis", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "retraite", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "retrait", "contexte": "(en)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "retrait", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "retrait du permis", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "retraite", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "retraite aux flambeaux", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "retraite complémentaire", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "retraite complémentaire", "contexte": "(la)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "retraitement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retrancher", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retransmission", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retremper", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "retrousser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "retrousser", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "retrouver", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retrouver", "contexte": "(s'y)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "retrouver", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revaloir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "revaloriser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "revaloriser", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "revanchard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revanche", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revanche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revenant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "revendeur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "revendication", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "revendeur", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "revendication", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "revenir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revenir", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revenir", "contexte": "(faire)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revenir au même", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "revenir à", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "revenir à soi", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "revenu", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "revenu supplémentaire", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "reverdir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "revenu", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "revenu supplémentaire", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "reverdir", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "revers", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "reverser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "revigorer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "reverser", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "revigorer", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "revirement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revivre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revoilà", "contexte": "(me)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19185,27 +19185,27 @@
 {"cle": "revue", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revue, magazine", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "revêche", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "revêtement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "revêtement", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "revêtir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rez-de-chaussée", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rez-de-chaussée", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "reçu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "reçu", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "reépendu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rfa, république fédérale d’allemagne", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rhin en descendant", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "rhin en remontant", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rhinite", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rhinocéros", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rhinopharyngite", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rhizome", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rhinite", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rhinocéros", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "rhinopharyngite", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rhizome", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "rhodium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rhododendron", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rhubarbe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rhum", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rhumatismes", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rhume", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rhume de cerveau", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rhume des foins", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "rhododendron", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "rhubarbe", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "rhum", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "rhumatismes", "contexte": "(les)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rhume", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rhume de cerveau", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rhume des foins", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "rhénan", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rhénium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rhésus", "contexte": "(le groupe)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19217,16 +19217,16 @@
 {"cle": "ric rac", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "ricanement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ricaner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "richard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "riche", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "richesse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "richissime", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ricin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ricin commun", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "richard", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "riche", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "richesse", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "richissime", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "ricin", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "ricin commun", "contexte": "(le)", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "ricochet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rictus", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ride", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rideau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ride", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rideau", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "rides", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ridicule", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ridiculiser", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19243,25 +19243,25 @@
 {"cle": "rigide", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rigolade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rigolard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rigole", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rigole", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "rigorisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rigoureux", "contexte": "(un hiver)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rigoureux", "contexte": "(un hiver)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "rigueur", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rigueur", "contexte": "(à la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rillettes", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rillons", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rillettes", "contexte": "(les)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "rillons", "contexte": "(les)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "rimailler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rimailleur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rimmel", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rince-doigts", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rimmel", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "rince-doigts", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "rincer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rincée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ring", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ringard", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ripaille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ripaille", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "riposter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ripou", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "riquiqui", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "riquiqui", "contexte": "", "type": "mot", "themes": ["nombres"], "origine": "ia"}
 {"cle": "rire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rire aux éclats", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "rire comme un bossu", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -19269,65 +19269,65 @@
 {"cle": "rire de", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "rire du bout des lèvres", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "rire sous cape", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ris", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ris", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "risette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "risible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "risque", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "risquer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rissoler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ristourne", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rissoler", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "ristourne", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "risée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rite", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rite", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "ritournelle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rituellement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rivage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rivage", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "rival", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rivaliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rive", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rive", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "river riveter", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "riverain", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rivet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rivière", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rivet", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "rivière", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "rixe", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "riz", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "riz au lait", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "riz long", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "riz rond", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rizière", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "robe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "robe de chambre", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "robe de couturier", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "robe de mariée", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "robe du soir", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "robe portefeuille", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "robinet", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "robinet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "robinet d'arrêt", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "robinet en bois", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "robinet à eau", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "robinet à gaz", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "robinier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "riz", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "riz au lait", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "riz long", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "riz rond", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "rizière", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "robe", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "robe de chambre", "contexte": "(la)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "robe de couturier", "contexte": "(la)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "robe de mariée", "contexte": "(la)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "robe du soir", "contexte": "(la)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "robe portefeuille", "contexte": "(la)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "robinet", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "robinet", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "robinet d'arrêt", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "robinet en bois", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "robinet à eau", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "robinet à gaz", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "robinier", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "roboratif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "robot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "robot", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "robuste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roc", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rocade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rocaille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "roc", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "rocade", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "rocaille", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "rocailleux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rocambolesque", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rocher", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rocking-chair", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "roche", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "rocher", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "rocking-chair", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "rodage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "roentgenium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rogations", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rogations", "contexte": "(les)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "rogne", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rogner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rognon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rognon", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "rognure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roi", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rois mages", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "roitelet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "roi", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "rois mages", "contexte": "(les)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "roitelet", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "romain", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "roman", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "roman d'amour", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
@@ -19335,76 +19335,76 @@
 {"cle": "romance", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "romancier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "romanesque", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "romanichel", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "romarin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rombière", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "romanichel", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "romarin", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "rombière", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "rompre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rompre le cou", "contexte": "(se)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rompu de fatigue", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ronce", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rompre le cou", "contexte": "(se)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rompu de fatigue", "contexte": "", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ronce", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "ronchonne", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ronchonner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ronchonner, grogner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rond", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rond de cuir", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "rond de cuir", "contexte": "(le)", "type": "expression", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "rond de fumée", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rond de serviette", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rond-point", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rond de serviette", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "rond-point", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "ronde", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ronde de police", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ronde des fêtes", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "ronde des fêtes", "contexte": "(la)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "rondelet", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rondelle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rondelle", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "rondement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rondeur", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rondin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rondin", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "rondouillet", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ronflant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ronfler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ronger", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rongeur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ronronner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roquet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ronfler", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ronger", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "rongeur", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ronronner", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "roquet", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "roquette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "roquette anti-char", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rosace", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rosaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rose", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rose des vents", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rose trémière", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "roseau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roseraie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rosier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rosse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rosace", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "rosaire", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "rose", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "rose des vents", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "rose trémière", "contexte": "(la)", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "roseau", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "roseraie", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "rosier", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "rosse", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "rosserie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rossignol", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rossignol", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "rossée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rosé des prés", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rosée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rotation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rosé des prés", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "rosée", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "rot", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rotation", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "rotative", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roti de porc", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rotin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "roti de porc", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "rotin", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "rotogravure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rotonde", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rotule", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rotonde", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "rotule", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "roturier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rouage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rouage", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "roublard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roucouler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roue", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roue (petite)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roue arrière", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "roue avant", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "roue de mulhouse", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "roue de secours", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "roue dentée", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roue dentée", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "roue à aube", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rouelle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "roucouler", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "roue", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "roue (petite)", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "roue arrière", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "roue avant", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "roue de mulhouse", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "roue de secours", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "roue dentée", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "roue dentée", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "roue à aube", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "rouelle", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "rouer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rouet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rouet", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "rouflaquettes", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rouge", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rouge comme une écrevisse", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -19413,130 +19413,130 @@
 {"cle": "rouge de honte", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "rouge à lèvres", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "rouge écarlate", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rouge-gorge", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rouge-queue", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rouge-gorge", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "rouge-queue", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "rougeoiement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rougeole", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rouget", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rougeur", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rouille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rougeole", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rouget", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "rougeur", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rouille", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "rouiller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rouillé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roulade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rouleau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "roulade", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "rouleau", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "rouleau compresseur", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "roulement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "roulement à bille", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "rouler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rouler (en véhicule)", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "roulette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roulis", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roulotte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "roulis", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "roulotte", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "roulé-boulé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "roumanie (pays européen)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "round", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "round", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "roupettes", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "roupiller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "roupillon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rouquin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rouscailler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "roussette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "roussette", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "roussi", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "routard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "route", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "route prioritaire", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "route secondaire", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "route", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "route prioritaire", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "route secondaire", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "router", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "routier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "routier", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "routine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rouvre", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rouvrir", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "roux", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "royal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "royalties", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "royalties", "contexte": "(les)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "royaume", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "royaume-uni de grande-bretagne et d’irlande du nord", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ru", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ru", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "ruade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ruban", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ruban", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "rubidium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rubis", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rubis (un)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rubéole", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ruche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rubéole", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ruche", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "rude", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rudement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rudiment", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rudimentaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rue", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rue", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "rue latérale", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rue piétonne", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rue principale", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rue sans issue", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rue à sens unique", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ruelle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rue piétonne", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "rue principale", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "rue sans issue", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "rue à sens unique", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "ruelle", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "ruelle, petite rue", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rugir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rugir", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "rugueux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ruine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ruiner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ruineux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ruisseau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ruisseau", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "ruisseler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rumeur", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ruminant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rupestre", "contexte": "(la fleur)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rupin", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ruminant", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "rupestre", "contexte": "(la fleur)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "rupin", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "rupture", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rural", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ruse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "russie", "contexte": "Alsace ; Géographie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rustine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rustine", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "rustique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rustre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rusé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rut", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rutabaga", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rutabaga", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "rutherfordium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ruthénium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ruthénium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "ruée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rwanda (pays d’afrique)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rythme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rythme cardiaque", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "rythme", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "rythme cardiaque", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "rythme lent", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "ràsé", "contexte": "(non)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "râble", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "râble", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "râler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "râleur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "râpe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "râpe", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "râpeux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "râteau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "râtelier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "râteau", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "râtelier", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "règle", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "règle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "règle", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "règle d'application", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "règle de calcul", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "règle de trois", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "règle de calcul", "contexte": "(la)", "type": "expression", "themes": ["nombres"], "origine": "ia"}
+{"cle": "règle de trois", "contexte": "(la)", "type": "expression", "themes": ["nombres"], "origine": "ia"}
 {"cle": "règle générale", "contexte": "(en)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "règle à dessin", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "règle à dessin", "contexte": "(la)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "règlement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "règlementaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "règlementaire", "contexte": "(non)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "règlements de sécurité", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "règler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "règles", "contexte": "(elle à ses)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "règles", "contexte": "(elle à ses)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "règles du jeu", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "règne", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "règner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rèveries", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réabiliter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réacheminer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réacteur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réacheminer", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "réacteur", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "réactif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réaction", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réaction défensive", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "réaction en chaîne", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "réaction nucléaire", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "réaction en chaîne", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "réaction nucléaire", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "réactionnaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réactiver", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réactualiser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -19549,8 +19549,8 @@
 {"cle": "réaliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réalisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réalité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réaménagement du territoire", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "réanimation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réaménagement du territoire", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "réanimation", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "réapparaître", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réapprovisionner", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réarmement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19562,47 +19562,47 @@
 {"cle": "récapituler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "récemment", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "récent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réceptacle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réceptacle", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "récepteur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réceptif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réceptionniste", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "récession", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "récession", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "réchapper", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réchaud", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réchauffement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réchauffer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réchaud", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "réchauffement", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "réchauffer", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "récidive", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "récidiviste", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "récif", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "récif corallien", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "récif", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "récif corallien", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "récipiendaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "récipient", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "récipient", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "réciprocité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "récit", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "récitation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réciter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "récitation", "contexte": "(la)", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "réciter", "contexte": "", "type": "mot", "themes": ["ecole"], "origine": "ia"}
 {"cle": "réclamation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réclamer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réclusion à perpétuité", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "récollection", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "récolte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "récolter, moissonner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "récolte", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "récolter, moissonner", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "récompense", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réconfort", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "récrimination", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "récrire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "récréatif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "récréation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "récréation", "contexte": "(la)", "type": "mot", "themes": ["ecole"], "origine": "ia"}
 {"cle": "récuperer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "récupération", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "récurer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "récurer", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "récusable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "récépissé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rédacteur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rédacteur", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "rédaction", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rédaptation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rédempteur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rédemption", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rédaptation", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rédempteur", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "rédemption", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "rédhibitoire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rédiger", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réducteur", "contexte": "(le", "type": "mot", "themes": [], "origine": "ia"}
@@ -19611,20 +19611,20 @@
 {"cle": "réduire au désespoir", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réduire au silence", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réduire par la famine", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "réduit", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réduit à charbon", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "réduit", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "réduit à charbon", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "réduit à rien", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réduit à soi", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réel", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réellement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réembaucher", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réembaucher", "contexte": "", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "réentendre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réequilibrer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réessayer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réexaminer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réexpédier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réfection", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réfectoire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réexpédier", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "réfection", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "réfectoire", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "réflexe", "contexte": "(avoir du)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réflexion", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réflexion faite", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -19632,43 +19632,43 @@
 {"cle": "réforme", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réformer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réfractaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réfraction", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réfrigérateur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réfrigération", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réfraction", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "réfrigérateur", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "réfrigération", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "réfugier", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réfugié", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "référence", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "référendum", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "référé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "régal", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "régaler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "régal", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "régaler", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "régaler", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "régate", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "régent", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "régate", "contexte": "(la)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "régent", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "régicide", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "régie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "régime", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "régime", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "régime", "contexte": "(à plein)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "régime de la séparation des biens", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "régime diététique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "régiment", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "régime diététique", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "régiment", "contexte": "(le)", "type": "mot", "themes": ["armee"], "origine": "ia"}
 {"cle": "région", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "région", "contexte": "(dans cette)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "région", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "région désertique", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "région frontalière", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "région lombaire", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "région viticole", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "région à basse-pression", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "région", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "région désertique", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "région frontalière", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "région lombaire", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "région viticole", "contexte": "(la)", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "région à basse-pression", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "région économique", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "régionaliste", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "régir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "régisseur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "régisseur", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "réglable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réglage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "régler ses comptes", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "régler à l'amiable", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "réglisse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réglisse", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "réglé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "régner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "régresser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -19676,37 +19676,37 @@
 {"cle": "régularité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "régulateur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réguler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "régurgiter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "régénérer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "régurgiter", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "régénérer", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "réhabiliter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réhabituer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réimposer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réimprimer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réincarnation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réincarnation", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "réintégration", "contexte": "(la fiche de)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réintégration", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réitérer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réjoui", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réjouir", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réjouissances", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réjouissances", "contexte": "(les)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "rémanent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réminiscences", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rémission", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rémouleur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rémunérateur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rémunération", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rénal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rénovation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rémission", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rémouleur", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "rémunérateur", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "rémunération", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "rénal", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "rénovation", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "réorganiser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réorienter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répandre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réparation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réparer ses forces", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "répartir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "répartition des actions", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "répartition des charges", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "répartition du travail", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "répartitions des biens", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "répartition des actions", "contexte": "(la)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "répartition des charges", "contexte": "(la)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "répartition du travail", "contexte": "(la)", "type": "expression", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "répartitions des biens", "contexte": "(la)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "répercussion", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répercuter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répertoire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19714,7 +19714,7 @@
 {"cle": "répit", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réplique", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répondant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "répondeur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "répondeur", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "répondre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répondre effrontément", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réponds", "contexte": "(j'en)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19729,7 +19729,7 @@
 {"cle": "réprobation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réprouver", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répréhensible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "républicain", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "républicain", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "répudier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répugnant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répugner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -19738,12 +19738,12 @@
 {"cle": "répéter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répétitif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "répétition", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réquisition", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réquisition", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "réquisitoire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réseau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réseau d'espionnage", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réseau de distribution", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "réseau de la circulation", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "réseau de la circulation", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "réseau internet", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réseau pédophile", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réseau téléphonique", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
@@ -19753,12 +19753,12 @@
 {"cle": "réserve", "contexte": "(sans)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réserve", "contexte": "(se tenir sur sa)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réserve", "contexte": "(sous toute)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réserve naturelle", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "réserve naturelle", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "réserver", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réserver, s’être inscrit", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réserves, stock", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réservoir", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réservoir d'eau potable", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "réservoir d'eau potable", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "réservé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "résidence", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "résidence principale", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
@@ -19766,11 +19766,11 @@
 {"cle": "résidus", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "résigner", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "résiliation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "résille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "résille", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "résine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "résine synthétique", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "résineux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "résineux", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "résineux", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "résineux", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "résistance", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "résistance de l'air", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "résister", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -19789,15 +19789,15 @@
 {"cle": "résultat intermédiaire", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "résume toi", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "résumé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "résurrection", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "résurrection", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "rétablir", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rétamer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rétamer", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rétameur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rétameur", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "rétamé", "contexte": "(être)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réticence", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réticule", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rétine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rétine", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "rétorquer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rétorsion", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rétracter", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19807,7 +19807,7 @@
 {"cle": "rétrograde", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rétrograder", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rétrospectif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rétroviseur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rétroviseur", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "rétrécir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rétrécissement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réunification", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -19824,9 +19824,9 @@
 {"cle": "réveiller les souvenirs", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réveiller sa douleur", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "réveiller trop tard", "contexte": "(se)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "réveillon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "réveillon de noël", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "réverbère", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "réveillon", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "réveillon de noël", "contexte": "(le)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "réverbère", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "réverbération", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réversible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "révision", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19854,7 +19854,7 @@
 {"cle": "rééducation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "réévaluation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rêche", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "rêne", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rêne", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "rêvasser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rêve", "contexte": "(le mauvais)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rêve", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
@@ -19863,112 +19863,112 @@
 {"cle": "rôder", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rôle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "rôle principal", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "rôti", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "rôti", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "sa", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sabbat", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sable", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sable de carrière", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sable de rivière", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sable mouvant", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "sabbat", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "sable", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "sable de carrière", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "sable de rivière", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "sable mouvant", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "sableuse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sablier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sablier", "contexte": "(le)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "sablière", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sablonneux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sabord", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sablonneux", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "sabord", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "saborder", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sabot", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sabot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sabot de cuir", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sabot de vénus", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "sabot", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "sabot", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "sabot de cuir", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "sabot de vénus", "contexte": "(le)", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "saboter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sabotier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sabre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sabotier", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "sabre", "contexte": "(le)", "type": "mot", "themes": ["armee"], "origine": "ia"}
 {"cle": "sac", "contexte": "(le demi)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sac", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sac", "contexte": "(vider son)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sac", "contexte": "(à)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sac d'aspirateur", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac de congélation", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "sac d'aspirateur", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "sac de congélation", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "sac de couchage", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "sac de noeud", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac de plage", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "sac de plage", "contexte": "(le)", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "sac de sable", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac de voyage", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac en bandoullière", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac en cuir", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac en papier", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac poubelle", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac à dos", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sac à dos", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac à linge", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac à main", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "sac de voyage", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "sac en bandoullière", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "sac en cuir", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "sac en papier", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "sac poubelle", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "sac à dos", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "sac à dos", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "sac à linge", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "sac à main", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
 {"cle": "sac à malices", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac à patates", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac à provision", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac à vin", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sac-banane", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sac à patates", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "sac à provision", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "sac à vin", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "sac-banane", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "saccadé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "saccager", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saccharose", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sacerdoce", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sachet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sacoche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "saccharose", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "sacerdoce", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "sachet", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "sacoche", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "sacquer", "contexte": "(se faire)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sacraliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sacre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sacrebleu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sacrement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sacrement", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "sacrifice", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sacrifier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sacrifier", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sacrilège", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sacrilège", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "sacripant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sacristain", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
-{"cle": "sacristie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sacrum", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sacristie", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "sacrum", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "sacré", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sacré somme", "contexte": "(une)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "sacré-coeur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sacré-coeur", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "sacrément", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sadique", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "safran", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "safran", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "saga", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sagacité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sagaie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sagaie", "contexte": "(la)", "type": "mot", "themes": ["armee"], "origine": "ia"}
 {"cle": "sage", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sage-femme", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "sage-femme", "contexte": "(la)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "sagesse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sagittaire", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sagittaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sagouin", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saignement du nez", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "saigner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saignée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "saignement du nez", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "saigner", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "saignée", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "saillant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "saillie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "sain", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sainbois", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saindoux", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saint", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saint chrème", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "sainbois", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "saindoux", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "saint", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "saint chrème", "contexte": "(le)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "saint frusquin", "contexte": "(tout le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "saint-esprit", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "saint-esprit", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "saint-etienne", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "saint-glinglin", "contexte": "(à la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saint-grégoire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saint-lundi", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saint-nicolas", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saint-nicolas", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saint-patron", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saint-père", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saint-siège", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "saint-grégoire", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "saint-lundi", "contexte": "(le)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "saint-nicolas", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "saint-nicolas", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "saint-patron", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "saint-père", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "saint-siège", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "saint-sylvestre", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "sainte journée", "contexte": "(toute la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "sainte-hélène (île de l’océan atlantique)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "sainte-écriture", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saintes-ecritures", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "saints auxiliaires", "contexte": "(les 14)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "saints de glace", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "sainte-écriture", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "saintes-ecritures", "contexte": "(les)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "saints auxiliaires", "contexte": "(les 14)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "saints de glace", "contexte": "(les)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "saisi", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "saisie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "saisir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -19977,27 +19977,27 @@
 {"cle": "saison", "contexte": "(en toutes)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "saison", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "saison des amours", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "saison des foins", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "saison des pluies", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "saison sèche", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "saison des foins", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "saison des pluies", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "saison sèche", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "saisonnier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "salade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "salade de cervelas", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "salade de concombre", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "salade de gruyère", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "salade de museau", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "salade de pomme de terre", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "salade de saucisse", "contexte": "(lla)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "salade de tomate", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "salade de viande", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "salade verte", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "saladier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "salaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "salaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "salaire de base", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "salaire minimum", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "salaison", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "salamandre", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "salade", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salade de cervelas", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salade de concombre", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salade de gruyère", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salade de museau", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salade de pomme de terre", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salade de saucisse", "contexte": "(lla)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salade de tomate", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salade de viande", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salade verte", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "saladier", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "salaire", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "salaire", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "salaire de base", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "salaire minimum", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "salaison", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "salamandre", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "salami", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "salarié", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "salaud", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}

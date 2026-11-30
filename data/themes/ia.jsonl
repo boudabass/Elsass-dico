@@ -2716,7 +2716,7 @@
 {"cle": "bouger", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "bougie", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "bougie magique", "contexte": "(la)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
-{"cle": "bougnat", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "bougnat", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "bougon", "contexte": "(le)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "bougre", "contexte": "(le pauvre)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "bougé", "contexte": "(a)", "type": "mot", "themes": [], "origine": "ia"}
@@ -10012,7 +10012,7 @@
 {"cle": "gaz", "contexte": "(avoir des)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "gaz", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "gaz d'échappement", "contexte": "(les)", "type": "expression", "themes": ["transport"], "origine": "ia"}
-{"cle": "gaz hilarant", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "gaz hilarant", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "gaz lacrymogène", "contexte": "(le)", "type": "expression", "themes": ["armee"], "origine": "ia"}
 {"cle": "gaz moutarde", "contexte": "(le)", "type": "expression", "themes": ["armee"], "origine": "ia"}
 {"cle": "gaz naturel", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
@@ -16094,7 +16094,7 @@
 {"cle": "pauvre d'ésprit", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "pauvreté", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "pavaner", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paver", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "paver", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pavillon", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "pavillon de chasse", "contexte": "(le)", "type": "expression", "themes": ["animaux"], "origine": "ia"}
 {"cle": "pavoiser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -16603,7 +16603,7 @@
 {"cle": "pioncer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pipe", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "pipe", "contexte": "(casser sa)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
-{"cle": "pipe", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pipe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pipeau", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "pipelette", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "pipeline", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
@@ -23462,7 +23462,7 @@
 {"cle": "violon", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "violoncelle", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "violoneux", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
-{"cle": "violoniste", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "violoniste", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "viorne", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "vipère", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "vipère péliade", "contexte": "(la)", "type": "expression", "themes": ["animaux"], "origine": "ia"}

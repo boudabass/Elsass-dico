@@ -175,10 +175,14 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   `scripts/supprimer-membre.mts` (anonymise, puis supprimer le compte Odoo).
 - Coolify via MCP : lecture seule.
 
-## État au 07/11/2026
+## État au 30/11/2026
 
 - Toutes les étapes de la refonte sont faites (dérivation, session, fiches
   publiques, admin, carte, contribution, jeu, deux sens).
+- **Thèmes** (« Parcourir par thème », `/themes`) : en ligne sur dev depuis le
+  30/11, base remplie (12 114 lignes sur 19 thèmes, 12 109 mots classés). Pas
+  encore sur main. Le bloc « Thèmes signalés » de l'admin ne s'affiche qu'avec
+  un signalement : pas encore vu à l'écran. Journal du 30/11 pour le détail.
 - **Lancement public fait** : annonce et pub depuis le 26/10, défi sur les
   réseaux depuis le 28/10 (`MET_DEFI_DICO_HEBDO`, dimanche et mercredi à
   17 h). Au 04/11 : 15 membres, 6 abonnés aux notifications.

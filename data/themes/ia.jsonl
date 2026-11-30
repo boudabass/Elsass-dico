@@ -14007,8 +14007,8 @@
 {"cle": "miner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "minerai", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "minerve", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "minet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "minette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "minet", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "minette", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "mineur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mini", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "miniaturisation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
@@ -14023,22 +14023,22 @@
 {"cle": "minois", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "minoration", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "minorité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "minoterie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "minuit", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "minoterie", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "minuit", "contexte": "", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "minuscule", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "minuscule", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "minutage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "minute", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "minutage", "contexte": "(le)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "minute", "contexte": "(la)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "minute à l'autre", "contexte": "(d'une)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "minuterie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "minuterie", "contexte": "(la)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "minutieux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "minéral", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "minéralogie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mioche", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "minéral", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "minéralogie", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "mioche", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "mirabelle", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin", "cuisine-et-nourriture"], "origine": "ia"}
-{"cle": "mirabellier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mirabellier", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "miracle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mirador", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mirador", "contexte": "(le)", "type": "mot", "themes": ["armee"], "origine": "ia"}
 {"cle": "mirage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mire", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mirer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -14046,15 +14046,15 @@
 {"cle": "mirifique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mirliflore", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "miro", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "miroir", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "miroir", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "miroir aux alouettes", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "miroiter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "misaine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "misaine", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "misantrope", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mise", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mise au pas", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mise au point", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mise bas", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mise bas", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "mise en action", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mise en circulation", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mise en demeure", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
@@ -14066,42 +14066,42 @@
 {"cle": "mise à disposition", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "miser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "misogyne", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "missel", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "missile", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "missel", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "missile", "contexte": "(le)", "type": "mot", "themes": ["armee"], "origine": "ia"}
 {"cle": "mission", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "missive", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "misère", "contexte": "(c'est une)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "misère", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "misérable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "miséricorde", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mitaine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "miséricorde", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "mitaine", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "mitard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mite", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mite", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "miteux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mitigeur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mitigeur", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "mitigé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mitonner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mitonner", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "mitoyen", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mitraille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mitraillette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mitrailleuse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mitre", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mitron", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mitraille", "contexte": "(la)", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "mitraillette", "contexte": "(la)", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "mitrailleuse", "contexte": "(la)", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "mitre", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "mitron", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "mixage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mixte", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mixture", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mièvre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mnémotechnique", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mobile", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mobilier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mobilisation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mobilier", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "mobilisation", "contexte": "(la)", "type": "mot", "themes": ["armee"], "origine": "ia"}
 {"cle": "mobilité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mocassin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mocassin", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "moche", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "modalités", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "modalités d'application", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "modalités de paiement", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mode", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mode", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "mode d'emploi", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mode d'expression", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mode de scrutin", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
@@ -14112,7 +14112,7 @@
 {"cle": "modeste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "modification", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "modique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "modiste", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "modiste", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "modulable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "modulation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "module", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
@@ -14125,38 +14125,38 @@
 {"cle": "modération", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "modéré", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "modérément", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moelle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moelle épinière", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "moelle", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "moelle épinière", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "moelleux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moellon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moeurs", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moi", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moi-même", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moignon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moignon", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "moindre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moine", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moineau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moine", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "moineau", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "moins", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mois", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mois", "contexte": "(le)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "moisi", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moisi", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moisissure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moisson", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moisson", "contexte": "(la)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "moite", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moitié", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "molaire", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "molaire", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "moldavie (pays d’europe)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moleskine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moleskine", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "molester", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "molette", "contexte": "(la clé)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "molette", "contexte": "(la clé)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "mollard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mollasson", "contexte": "(d'r)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mollet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "molletière", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "molletonné", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mollet", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "molletière", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "molletonné", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "mollir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mollusque", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "molosse", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mollusque", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "molosse", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "molybdène", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moment", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moment", "contexte": "(pour le)", "type": "mot", "themes": [], "origine": "ia"}
@@ -14168,7 +14168,7 @@
 {"cle": "monacal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monarchie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monarque", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monastère", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "monastère", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "monceau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mondain", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mondaine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
@@ -14178,25 +14178,25 @@
 {"cle": "mondialement connu", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mondialiser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moniteur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moniteur d'auto-école", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moniteur d'éducation physique", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "monnaie", "contexte": "(faire de la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monnaie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monnayeur", "contexte": "(le faux)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moniteur d'auto-école", "contexte": "(le)", "type": "expression", "themes": ["ecole"], "origine": "ia"}
+{"cle": "moniteur d'éducation physique", "contexte": "(le)", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "monnaie", "contexte": "(faire de la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "monnaie", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "monnayeur", "contexte": "(le faux)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "monobloc", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monochrome", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monocle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "monocle", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "monocoque", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monocorde", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monologue", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mononucléose", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mononucléose", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "monoparentale", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monophasé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monoplace", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monoplan", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monopole", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monopoliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monospace", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "monoplan", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "monopole", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "monopoliser", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "monospace", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "monosyllabique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monotonie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monseigneur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -14206,32 +14206,32 @@
 {"cle": "monsieur votre père", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "monstre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monstrueux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mont", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mont de piété", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mont", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "mont de piété", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "mont et merveilles", "contexte": "(promettre)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "montage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "montagnard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "montagnes", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "montagneux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "montagnes", "contexte": "(les)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "montagneux", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "montant", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "montant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "montant de la facture", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "montant de la facture", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "monte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monte en l'air", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "monte-charge", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monte-plat", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "monte-charge", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "monte-plat", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "monter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monter dans le train", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "monter en grade", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "monter en graine", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "monter dans le train", "contexte": "", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "monter en grade", "contexte": "", "type": "expression", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "monter en graine", "contexte": "", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "monter et descendre les escaliers", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "monter la tente", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "monteur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "montgolfière", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "monticule", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "montre", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "montre bracelet", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "montre gousset", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "monteur", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "montgolfière", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "monticule", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "montre", "contexte": "(la)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "montre bracelet", "contexte": "(la)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "montre gousset", "contexte": "(la)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
 {"cle": "montrer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "montrer l'exemple", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "montrer le chemin", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -14242,56 +14242,56 @@
 {"cle": "monument", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "monumental", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moquer", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moquette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moquette", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "moral", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "morale", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "morasse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moratoire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morbides", "contexte": "(les pensées)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morceau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morceau de roi", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "morceaux choisis", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "moratoire", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "morbides", "contexte": "(les pensées)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "morceau", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "morceau de roi", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "morceaux choisis", "contexte": "(les)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "morcellement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morceller du pain dans le café", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mordache", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "morceller du pain dans le café", "contexte": "", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "mordache", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "mordiller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mordre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mordre la langue", "contexte": "(se)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mordre les doigts", "contexte": "(s'en)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mordre à l'hamecon", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mordre à l'hamecon", "contexte": "", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "mordu", "contexte": "(être)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morfal", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "morfal", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "morfondre", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morgue", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "morgue", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "moribond", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "morigéner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "morille", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "morne", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "morosité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morphologie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morpion", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mors", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morse", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morsure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mort", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "morphologie", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "morpion", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "mors", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "morse", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "morsure", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "mort", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "mort de fatigue", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mort de la forêt", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mort à la guerre", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mort-aux-chiens", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mort-aux-rats", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mort de la forêt", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "mort à la guerre", "contexte": "", "type": "expression", "themes": ["armee"], "origine": "ia"}
+{"cle": "mort-aux-chiens", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "mort-aux-rats", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "mort-né", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mortaise", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mortaise", "contexte": "(la)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "mortalité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morte-saison", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mortel", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mortier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "morte-saison", "contexte": "(la)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "mortel", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "mortier", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "mortifiant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mortifier", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morue", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morve", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "morveux", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "morue", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "morve", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "morveux", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "moscovium", "contexte": "Chimie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mosquée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mosquée", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "mot", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mot clé", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
@@ -14301,124 +14301,124 @@
 {"cle": "mot de passe", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mot dire", "contexte": "(sans)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mot pour mot", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "motard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moteur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moteur arrière", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moteur auxiliaire", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "motard", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "moteur", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "moteur arrière", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "moteur auxiliaire", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "moteur de recherche", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moteur diesel", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moteur rotatif", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moteur à essence", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moteur à réaction", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moteur électrique", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "moteur diesel", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "moteur rotatif", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "moteur à essence", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "moteur à réaction", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "moteur électrique", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "motif", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "motion", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "motion d'ordre", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "motion de censure", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "motiver", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moto", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "motoculteur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "motocyclette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "motocycliste", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "motoneige", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "motopompe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "motrice", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "motte de beurre", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "motte de terre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "motte de terre", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "moto", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "motoculteur", "contexte": "(le)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "motocyclette", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "motocycliste", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "motoneige", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "motopompe", "contexte": "(la)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "motrice", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "motte de beurre", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "motte de terre", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "motte de terre", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "motus", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mou", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mouchard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouche", "contexte": "Entomologie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouche à merde, mouche verte", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mouche", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "mouche", "contexte": "Entomologie", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "mouche à merde, mouche verte", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "moucher", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moucheron", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moucheté", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouchoir", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouchoir en papier", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moudre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moucheron", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "moucheté", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "mouchoir", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "mouchoir en papier", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "moudre", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "moue", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouffette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moufle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mouette", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "mouffette", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "moufle", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "moufter", "contexte": "(sans)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouillage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mouillage", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "mouiller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouillette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mouillette", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "mouise", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moulage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moulage par injection", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moulant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moule", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moule à kougelhopf", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moule à soufflé", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moule à tarte", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "moulant", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "moule", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "moule à kougelhopf", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "moule à soufflé", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "moule à tarte", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "mouler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moulin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moulin à café", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moulin à eau", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moulin à poivre", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "moulin", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "moulin à café", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "moulin à eau", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "moulin à poivre", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "moulin à vent", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mouliner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moulinet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moulure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moumoute", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moulinet", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "moulure", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "moumoute", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "mourant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mourir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mourir de froid", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mourir de soif", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mourir de froid", "contexte": "", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "mourir de soif", "contexte": "", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "mouscaille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mousquetaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mousqueton", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moussaillon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mousse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mousse à raser", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mousser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mousseux", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mousson", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moustache", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moustache poivre et sel", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moustache, museau", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moustiquaire", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moustique", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moutarde", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moutarde", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moutardier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouton", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mousquetaire", "contexte": "(le)", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "mousqueton", "contexte": "(le)", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "moussaillon", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "mousse", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "mousse à raser", "contexte": "(la)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "mousser", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "mousseux", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "mousson", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "moustache", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "moustache poivre et sel", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "moustache, museau", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "moustiquaire", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "moustique", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "moutarde", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "moutarde", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "moutardier", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "mouton", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "moutonné", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouture", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mouture", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "mouvant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mouvement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mouvement de capitaux", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mouvement de colère", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mouvement de grève", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mouvement de résistance", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mouvement de terrain", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mouvement de capitaux", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "mouvement de colère", "contexte": "(le)", "type": "expression", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "mouvement de grève", "contexte": "(le)", "type": "expression", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "mouvement de résistance", "contexte": "(le)", "type": "expression", "themes": ["armee"], "origine": "ia"}
+{"cle": "mouvement de terrain", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "mouvements de la vie conjugale", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "moyen", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moyen terme", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "moyen-âge", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moyen-âge", "contexte": "(le)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "moyennant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "moyenne", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moyennâgeux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "moût", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mucilage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mucoviscidose", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mucus", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mue", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "moyennâgeux", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "moût", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "mucilage", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "mucoviscidose", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "mucus", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "mue", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "muer", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "muet", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mufle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muflier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mugissement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muguet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mule", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mulet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mufle", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "muflier", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "mugissement", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "muguet", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "mule", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "mulet", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "mulhousiens", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mulot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mulot", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "multicellulaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "multicolore", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "multicolore", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "multiple", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "multiplex", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "multipliable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -14427,30 +14427,30 @@
 {"cle": "multiplier", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "multitude", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mulâtre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "municipalité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "municipalité", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "munir", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muqueuse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mur de colombage", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mur de soutènement", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mur des lamentations", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mur du son", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "muraille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "muqueuse", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "mur", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "mur de colombage", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "mur de soutènement", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "mur des lamentations", "contexte": "(le)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "mur du son", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "muraille", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "murer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muret", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "muret", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "murmurer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "musaraigne", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "musaraigne", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "musarder", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "musc", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muscade", "contexte": "(la noix)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muscat", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muscle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "musclé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "museau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "musc", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "muscade", "contexte": "(la noix)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "muscat", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "muscle", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "musclé", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "muse", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "museau", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "museler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "muselière", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "musette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "muselière", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "musette", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "musicale", "contexte": "(la tète)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "musicalité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "musicien", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
@@ -14464,201 +14464,201 @@
 {"cle": "musique légère", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "musique miltaire", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "musique tzigane", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "musulman", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "musulman", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "musée", "contexte": "Muséologie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mutant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mutation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mutilation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mutilé de guerre", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mutilation", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "mutilé de guerre", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "mutin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mutisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mutuellement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "myanmar (pays d’asie)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mygale", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "myocarde", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "myope", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "myophatie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "myosotis", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "myriade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "myrtille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mygale", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "myocarde", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "myope", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "myophatie", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "myosotis", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "myriade", "contexte": "(la)", "type": "mot", "themes": ["nombres"], "origine": "ia"}
+{"cle": "myrtille", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "mystification", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mystique", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mystère", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mystérieux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mythe", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mythomane", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mâche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mâche", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "mâchefer", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mâcher", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mâchoire", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mâchoire inférieure", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mâcher", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "mâchoire", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "mâchoire inférieure", "contexte": "", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "mâchoires d'étau", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mâchoires de frein", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mâle", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mâle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mât", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mât de charge", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mâtin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mâchoires de frein", "contexte": "(les)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "mâle", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "mâle", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "mât", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "mât de charge", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "mâtin", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "mèche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mère", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mère adoptive", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mère de famille", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mère défunte", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mère", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "mère adoptive", "contexte": "(la)", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "mère de famille", "contexte": "(la)", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "mère défunte", "contexte": "(la)", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "mère maquerelle", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mère patrie", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mère porteuse", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mère poule", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mère supérieure", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mère poule", "contexte": "", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "mère supérieure", "contexte": "(la)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "mètre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mètre", "contexte": "(par)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mètre carré", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mètre cube", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mètre pliant", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mètre ruban", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "méandres", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méat", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mécanicien", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mécanicien de précision", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mécanicien poids-lourd", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mécanicien-dentiste", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mètre pliant", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "mètre ruban", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "méandres", "contexte": "(les)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "méat", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "mécanicien", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "mécanicien de précision", "contexte": "(le)", "type": "expression", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "mécanicien poids-lourd", "contexte": "(le)", "type": "expression", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "mécanicien-dentiste", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "mécanisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méchanceté", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "méchanceté", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "méchant, effronté", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méchoui", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "méchoui", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "mécompte", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "méconnaissable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "méconnaissance", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mécontent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mécontentement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mécréant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mécontent", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "mécontentement", "contexte": "(le)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "mécréant", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "mécène", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médaille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médaille d'or", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "médaille du combattant", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "médaille", "contexte": "(la)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "médaille d'or", "contexte": "(la)", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "médaille du combattant", "contexte": "(la)", "type": "expression", "themes": ["armee"], "origine": "ia"}
 {"cle": "médaille du sauvetage", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "médaillon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médecin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médecin d'urgence", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "médecin de famille", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "médecin du travail", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "médecin gynécologue", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "médecin pour enfants", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "médecin-conseil", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médecin-vétérinaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médecine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médecine douce", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "médaillon", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "médecin", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médecin d'urgence", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médecin de famille", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médecin du travail", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médecin gynécologue", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médecin pour enfants", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médecin-conseil", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médecin-vétérinaire", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "médecine", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médecine douce", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "médiateur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "médiation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médical", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médicament", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "médico-légal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "médical", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médicament", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "médico-légal", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "médiocre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "médiocrité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "médire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "médisant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méditation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "méditation", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "méditer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méditerranée", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "méditerranée", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "médium", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "médiéval", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méduse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "méduse", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "méduser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "méfait", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méfiance", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "méfiance", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "méga", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mégalomanie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mégalomanie", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "mégaphone", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mégapole", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mégarde", "contexte": "(par)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mégot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mégoter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mégère", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélancolie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mégère", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "mélancolie", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "mélange", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélange de race", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mélange de race", "contexte": "(le)", "type": "expression", "themes": ["animaux"], "origine": "ia"}
 {"cle": "mélanger", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélangeur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mélangeur", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "mélangé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélasse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méli-mélo", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélisse", "contexte": "(l' eau)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélodie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélodique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mélasse", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "méli-mélo", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "mélisse", "contexte": "(l' eau)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "mélodie", "contexte": "(la)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "mélodique", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "mélodrame", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélomane", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélopée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mélomane", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "mélopée", "contexte": "(la)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "mélting-pot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mélèze", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mélèze", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "mémento", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mémoire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mémoire", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mémoire courte", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mémoire d'homme", "contexte": "(de)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mémoire de", "contexte": "(en la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "mémoire des dates", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "mémoire des dates", "contexte": "(la)", "type": "expression", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "mémoire des lieux", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "mémorable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mémorandum", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mémorial", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mémoriser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mémère", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ménage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ménager", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ménagerie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ménagère", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méninge", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méningite", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ménisque", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ménopause", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mémère", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "ménage", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "ménager", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "ménagerie", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "ménagère", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "méninge", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "méningite", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ménisque", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ménopause", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "méphistophélique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "méprendre", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mépris", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méprisable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mépris", "contexte": "(le)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "méprisable", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "méprise", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méridien", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "méridien", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "méridional", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mérinos", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "méritant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mérinos", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "méritant", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "mériter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "méritoire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mésalliance", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mésange", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mésalliance", "contexte": "", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "mésange", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "mésaventure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mésentente", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mésestimer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mésolithique", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métabolisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métacarpe", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métairie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mésolithique", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "métabolisme", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "métacarpe", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "métairie", "contexte": "(la)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "métal", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "métal lourd", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "métallurgie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "métamorphose", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "métaphore", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "métaphysique", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métastase", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métatarse", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métayage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métempsycose", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "métastase", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "métatarse", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "métayage", "contexte": "(le)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "métempsycose", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "méthode", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "méthode d'analyse", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "méthode de musique", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "méthode de musique", "contexte": "(la)", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "méthodique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "méticuleux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métiers", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métissage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métisse", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métode de fabrication", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "métier", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "métiers", "contexte": "", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "métissage", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "métisse", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "métode de fabrication", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "métrage", "contexte": "(le long)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "métrage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "métrer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "métronome", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "métronome", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "métropole", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "métropolitain", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "métèque", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "météorite", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "météorologie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "météorite", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "météorologie", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "mévente", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "mêche", "contexte": "(être de)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mêler de", "contexte": "(se)", "type": "expression", "themes": [], "origine": "ia"}
@@ -14666,243 +14666,243 @@
 {"cle": "mêlé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mêlée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "même", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "même jour", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "môle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "môme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "même jour", "contexte": "(le)", "type": "expression", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "môle", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "môme", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "mûr", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mûre", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "mûrier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "mûre", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "mûrier", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "mûrir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "n'est-ce pas", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "n'importe comment", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "n'importe ou", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "na", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nabab", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nabot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nacelle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nacre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naevus", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nabab", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "nabot", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "nacelle", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "nacre", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "naevus", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "nage", "contexte": "(être en)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nageoires", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nager", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nager comme le chien", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nageoires", "contexte": "(les)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "nager", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "nager comme le chien", "contexte": "", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "nager dans l'oppulence", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nager la brasse", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nager le crawl", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nager le dos", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nager le libre", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "naguère", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nain", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naissance", "contexte": "(de)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naissance", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naissance des cheveux", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nager la brasse", "contexte": "", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "nager le crawl", "contexte": "", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "nager le dos", "contexte": "", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "nager le libre", "contexte": "", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "naguère", "contexte": "", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "nain", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "naissance", "contexte": "(de)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "naissance", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "naissance des cheveux", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "naissance du jour", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "naissant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nana", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nanan", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nanisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nana", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "nanan", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "nanisme", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "nanti", "contexte": "(être)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nantir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nantissement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naphte", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nappage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nappe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nappe de brouillard", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nappe phréatique", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "napperon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "narcisse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "narcose", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "narcotique", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "narghilé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nantissement", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "naphte", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nappage", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "nappe", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "nappe de brouillard", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nappe phréatique", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "napperon", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "narcisse", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "narcose", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "narcotique", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "narghilé", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "narguer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "narine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "narine", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "narquois", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "narrateur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nasale", "contexte": "(la fosse)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nasale", "contexte": "(la fosse)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "nase", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nase", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naseaux", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nasiller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nasse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "natale", "contexte": "(la maison)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "natale", "contexte": "(la terre)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "natalité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "natation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "naseaux", "contexte": "(les)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "nasiller", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "nasse", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "natale", "contexte": "(la maison)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "natale", "contexte": "(la terre)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "natalité", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "natation", "contexte": "(la)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "natif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "natif sous une bonne étoile", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "nation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nationale", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nationalisation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nationalisation", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "nationalité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nativité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "natte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nativité", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "natte", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "naturalisation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "naturaliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naturaliste", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nature", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nature morte", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "naturaliste", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "nature", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nature morte", "contexte": "(la)", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "naturel", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "naturellement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "naturisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naufrage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "naufrage", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "naufragé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nauséabond", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nausée", "contexte": "(j'ai la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nautisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "navale", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "navet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "navet confit", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "navette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "navigable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "navigateur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "navigation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "navigation au long cours", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "navigation côtière", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "navigation fluviale", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "navire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nausée", "contexte": "(j'ai la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nautisme", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "navale", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "navet", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "navet confit", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "navette", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "navigable", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "navigateur", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "navigation", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "navigation au long cours", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "navigation côtière", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "navigation fluviale", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "navire", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "navrant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "navré", "contexte": "(je suis)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nazi", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "naître", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naïade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "naïf", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "naïade", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "naïf", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "ne fais pas de blague ; marque avec ironie que l'on ne croit pas son interlocuteur", "contexte": "Ironique", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ne pas", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "ne plus", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nectar", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nef", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neige", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neige collante", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "neige fraîche", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "neigeoter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neiger", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neptune", "contexte": "Astronomie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neptune", "contexte": "Mythologie", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nectar", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "nef", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "neige", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "neige collante", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "neige fraîche", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "neigeoter", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "neiger", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "neptune", "contexte": "Astronomie", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "neptune", "contexte": "Mythologie", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "neptunium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nerf", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nerf auditif", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nerf de boeuf", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nerveux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nervure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nerf", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nerf auditif", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nerf de boeuf", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nerveux", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "nervure", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "net", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "net", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nettement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "netteté", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nettoyage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nettoyage de pâques", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nettoyage à sec", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nettoyer, épousseter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nettoyage", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "nettoyage de pâques", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "nettoyage à sec", "contexte": "", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "nettoyer, épousseter", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "nettoyeur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nettoyeur à haute pression", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nettoyeur à haute pression", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "neuf", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neuf ans", "contexte": "(qui à)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "neurasthénie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neurologie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neurologue", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neurone", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neurotoxine", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "neuf ans", "contexte": "(qui à)", "type": "expression", "themes": ["nombres"], "origine": "ia"}
+{"cle": "neurasthénie", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "neurologie", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "neurologue", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "neurone", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "neurotoxine", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "neutraliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "neutralité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "neutre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neuvaine", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neuvième", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "neveu", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nez", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nez aquilin", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nez de pompette", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nez en selle", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nez juif", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nez retroussé", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "neuvaine", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "neuvième", "contexte": "(le)", "type": "mot", "themes": ["nombres"], "origine": "ia"}
+{"cle": "neveu", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "nez", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nez aquilin", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nez de pompette", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nez en selle", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nez juif", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nez retroussé", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "ni", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "niais", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "niaiserie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "niais", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "niaiserie", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "nib", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "niche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "niche (à chien)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "niche", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "niche (à chien)", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "nicher", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nichée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nichée", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "nickel", "contexte": "(c'est)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nickel", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nickel", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nid", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nid d'abeille", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nid d'aigle", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nid de poule", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nid", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "nid d'abeille", "contexte": "(le)", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "nid d'aigle", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nid de poule", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "nidation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nigaud", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nigaud", "contexte": "(le)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "nihonium", "contexte": "Chimie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nimbe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nimbus", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nimporte quand", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nimbe", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "nimbus", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nimporte quand", "contexte": "", "type": "expression", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "niobium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nippes", "contexte": "(les", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "niquedouille", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nippes", "contexte": "(les", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "niquedouille", "contexte": "(le)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "niquer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nitouche", "contexte": "(la sainte)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nitouche", "contexte": "(la sainte)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "niveau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "niveau d'eau", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "niveau d'eau souterraine", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "niveau d'études", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "niveau de la mer", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "niveau de vie", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "niveau des eaux", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "niveau à eau", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "niveau d'eau", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "niveau d'eau souterraine", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "niveau d'études", "contexte": "(le)", "type": "expression", "themes": ["ecole"], "origine": "ia"}
+{"cle": "niveau de la mer", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "niveau de vie", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "niveau des eaux", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "niveau à eau", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "niveler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nivellement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nièce", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nivellement", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nièce", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "no mans'land", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "noble", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noblement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "noblesse", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "noblesse", "contexte": "", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "nobélium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "noces", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "noces", "contexte": "(les)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "noceur", "contexte": "(le)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
-{"cle": "nocif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nocivité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nocif", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nocivité", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "noctambule", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nocturne", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nocturne", "contexte": "", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "nodal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noeud", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noeud coulant", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "noeud de communication", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noeud de cravatte", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noeud ferroviaire", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noeud marin", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noeud papillon", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noeud routier", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "noeud de cravatte", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "noeud ferroviaire", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "noeud marin", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "noeud papillon", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "noeud routier", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "noir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noir d'ébène", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noir de cheminée", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "noir de cheminée", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "noirceur", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noircir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noire", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noirâtre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noise", "contexte": "(chercher)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "noisetier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "noisette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "noix", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "noix de coco", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noix de muscade", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noix de veau", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nom", "contexte": "(le petit)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "noisetier", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "noisette", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "noix", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "noix de coco", "contexte": "(la)", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "noix de muscade", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "noix de veau", "contexte": "(la)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "nom", "contexte": "(le petit)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "nom", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nom commun", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "nom d'artiste", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "nom d'une pipe", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "nom de baptême", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nom de dieu", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nom de famille", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nom de jeune fille", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nom de dieu", "contexte": "", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "nom de famille", "contexte": "(le)", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "nom de jeune fille", "contexte": "(le)", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "nom neutre", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "nom propre", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "nomade", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nombre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nombre", "contexte": "(le)", "type": "mot", "themes": ["nombres"], "origine": "ia"}
 {"cle": "nombre impair", "contexte": "(le)", "type": "expression", "themes": ["nombres"], "origine": "ia"}
-{"cle": "nombre pair", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nombre pair", "contexte": "(le)", "type": "expression", "themes": ["nombres"], "origine": "ia"}
 {"cle": "nombreuses significations selon le contexte et l'intonation. conclusif, impératif, constatatif, etc", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nombreux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nombril", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nombril", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "nombrilisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nomenclature", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nominal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -14914,7 +14914,7 @@
 {"cle": "non-comparution", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "non-croyant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "non-dit", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "non-fumeur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "non-fumeur", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "non-ingérence", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "non-inscrit", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "non-lieu", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
@@ -14923,28 +14923,28 @@
 {"cle": "non-sens", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "non-voyant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "non-évènement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nonagénaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nonante", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nonchalance", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nonagénaire", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "nonante", "contexte": "", "type": "mot", "themes": ["nombres"], "origine": "ia"}
+{"cle": "nonchalance", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "nonette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nonobstant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nord", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nord-est", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nord-ouest", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "noria", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nord", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nord-est", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nord-ouest", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "noria", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "normal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "normalement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "normalien", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "normalien", "contexte": "(le)", "type": "mot", "themes": ["ecole"], "origine": "ia"}
 {"cle": "normaliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "norme", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nos", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nostalgie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nostalgique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nostalgie", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "nostalgique", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "nota", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "notable", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "notaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "notaire", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "notamment", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "notation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "notation", "contexte": "(la)", "type": "mot", "themes": ["ecole"], "origine": "ia"}
 {"cle": "note", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "note marginale", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "notice", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
@@ -14952,51 +14952,51 @@
 {"cle": "notion", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "notoire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "notre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "notre-dame", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "notre-dame", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "noue", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nouer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noueux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nougat", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nouille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nourrain", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nougat", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "nouille", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "nourrain", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "nourri", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nourrice", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nourrir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nourrissant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nourrisson", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nourriture", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nourriture pour chiens", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nourrice", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "nourrir", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "nourrissant", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "nourrisson", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "nourriture", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "nourriture pour chiens", "contexte": "(la)", "type": "expression", "themes": ["animaux"], "origine": "ia"}
 {"cle": "nous", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nous", "contexte": "(à)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nous, on", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nouveau", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nouveau riche", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nouveau-né", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nouveau riche", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "nouveau-né", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "nouveauté", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nouvelle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nouvelle objectivité", "contexte": "Art", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nouvelle version", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nouvelle-an", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nouvelle-lune", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nouvelle-an", "contexte": "(le)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "nouvelle-lune", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "nouvelle-zélande (pays d’océanie)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nouvellement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nouvelles brèves", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "nouvelles locales", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "novateur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "novembre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "novembre", "contexte": "", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "novice", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "noyau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "noyau de cellule", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noyau de cerise", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "noyer", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "noyau de cellule", "contexte": "(le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "noyau de cerise", "contexte": "(le)", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "noyer", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "noyer", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "noël", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "noël", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "nu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nu pied", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "nu-tête", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nuage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nuage de fumée", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nuageux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nuage", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nuage de fumée", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nuageux", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "nuance", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nuancer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nuancier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}

@@ -118,6 +118,9 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   « publicly available »). Les scripts locaux qui touchent la base
   (`deriver.mts`, `importer-*.mts`, `exporter-contributions.mts`, mesures en
   lecture) exigent que John le rouvre le temps du script, puis le referme.
+- **Référencement** (30/11) : `robots.ts` ferme tout sur un hôte autre que la
+  production (dev), `sitemap.ts` liste l'accueil puis les fiches publiques,
+  adresses de production (`lib/site.ts`). Ne pas indexer dev.
 - Le middleware renvoie 307 sur **toute** route sans session, même inexistante :
   un 307 ne prouve pas qu'une page est déployée.
 - Un fichier de `public/` lu sans cookie (`sw.js`, `webmanifest`, `topojson`)

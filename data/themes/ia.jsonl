@@ -15005,77 +15005,77 @@
 {"cle": "nudisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nuire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nuisance", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nuisette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nuisette", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "nuisible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nuit", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nuit blanche", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nuit de noces", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nuit et jour", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nuit", "contexte": "(la)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "nuit blanche", "contexte": "(la)", "type": "expression", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "nuit de noces", "contexte": "(la)", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "nuit et jour", "contexte": "", "type": "expression", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "nuit libre", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nuits entières", "contexte": "(des)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nuits entières", "contexte": "(des)", "type": "expression", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "nuitée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nul", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nul", "contexte": "", "type": "mot", "themes": ["nombres"], "origine": "ia"}
 {"cle": "nullement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nullité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "numismate", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "numéraire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "numéraire", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "numérateur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "numérique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "numéro", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "numéro complémentaire", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "numéro d'immatriculation", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "numéro d'immatriculation", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "numéroter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nuptial", "contexte": "(la bénédiction)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nuque", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nuée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nuptial", "contexte": "(la bénédiction)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "nuque", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "nuée", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "nymphomane", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nymphomanie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nymphéa", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nèfle", "contexte": "(des)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nèfle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nymphéa", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "nèfle", "contexte": "(des)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "nèfle", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "nègre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "né", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "néanmoins", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "néant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nébuleuse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nébulosité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nébuleuse", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nébulosité", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "nécessaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "nécessaire de couture", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
-{"cle": "nécessaire de toilette", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nécessaire à chaussures", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "nécessaire à raser", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "nécessaire de toilette", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "nécessaire à chaussures", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
+{"cle": "nécessaire à raser", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "nécessairement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nécessiteux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nécessiteux", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "nécessité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nécrologie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nécromancie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nécrose", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nécrologie", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "nécromancie", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "nécrose", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "néfaste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "négation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "négligeable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "négligence", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "négligé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "négligé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "négoce", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "négociable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "négligé", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "négligé", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "négoce", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "négociable", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "négociation", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "négrier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nénuphar", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "nénuphar", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "néo", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "néo-classicisme", "contexte": "Art", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "néodyme", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "néon", "contexte": "Chimie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "néophite", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "néphrite", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "néophite", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "néphrite", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "népotisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "névralgie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "névralgique", "contexte": "(le point)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "névrite", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "névrose", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "névé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "nôtres", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oasis", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obier", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "névralgie", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "névralgique", "contexte": "(le point)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "névrite", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "névrose", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "névé", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "nôtres", "contexte": "(les)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "oasis", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "obier", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "objecter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "objecteur de conscience", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "objectif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -15083,13 +15083,13 @@
 {"cle": "objection", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "objectivité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "objet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "objet de valeur", "contexte": "(un)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oblat", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obligataire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "objet de valeur", "contexte": "(un)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "oblat", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "obligataire", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "obligation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obligation d'achat", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "obligation hypothécaire", "contexte": "(')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "obligation militaire", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "obligation d'achat", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "obligation hypothécaire", "contexte": "(')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "obligation militaire", "contexte": "(l')", "type": "expression", "themes": ["armee"], "origine": "ia"}
 {"cle": "obligation scolaire", "contexte": "(l')", "type": "expression", "themes": ["ecole"], "origine": "ia"}
 {"cle": "obligatoire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obligatoirement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -15103,7 +15103,7 @@
 {"cle": "oblitérer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oblong", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obnubilé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obole", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "obole", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "obscur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obscurantisme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obscurcir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -15111,23 +15111,23 @@
 {"cle": "obscurément", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obscène", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "observable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "observance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "observance", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "observateur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "observateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "observation", "contexte": "(une)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "observatoire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "observatoire astronomique", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "observatoire météorologique", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "observatoire", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "observatoire astronomique", "contexte": "(l')", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "observatoire météorologique", "contexte": "(l')", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "observer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obsession", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obsolète", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obstacle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obstination", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obstiné", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obstruction", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obstétrique", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obsèques", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obsèques d'enfant", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "obstruction", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "obstétrique", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "obsèques", "contexte": "(les)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "obsèques d'enfant", "contexte": "(les)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "obsédant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obsédé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obséquieux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -15137,22 +15137,22 @@
 {"cle": "obturer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obtus", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "obtusangle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obus", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obèse", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obédience", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obéir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "obus", "contexte": "(l')", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "obèse", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "obédience", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "obéir", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "obéissance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obélisque", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "obélisque", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "obérer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "obésité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "obésité", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "oc", "contexte": "(la langue d')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "occasion", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "occasionnellement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "occasionner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "occident", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "occiput", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "occident", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "occiput", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "occire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "occlusion", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "occlusion", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "occulte", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "occulter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "occupant", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -15160,170 +15160,170 @@
 {"cle": "occupes pas", "contexte": "(ne t'en)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "occurrence", "contexte": "(en l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ocre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "octante", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "octante", "contexte": "", "type": "mot", "themes": ["nombres"], "origine": "ia"}
 {"cle": "octave", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "octet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "octobre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "octobre", "contexte": "", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "octogone", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "octogénaire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "octroi", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "octogénaire", "contexte": "(l')", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "octroi", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "octuor", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oculaire", "contexte": "(le globe)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oculiste", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "océan", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "océanographie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "oculaire", "contexte": "(le globe)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oculiste", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "océan", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "océanographie", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "ode", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "odeur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "odieux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "odontologue", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "odorat", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oecuménisme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oedème", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oeil", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oeil au beurre noir", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeil chassieux", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeil de boeuf", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeil de perdrix", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeil de verre", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "odontologue", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "odorat", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oecuménisme", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "oedème", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oeil", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oeil au beurre noir", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oeil chassieux", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oeil de boeuf", "contexte": "(l')", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "oeil de perdrix", "contexte": "(l')", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "oeil de verre", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "oeillade", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oeillet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oeillet d'inde", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeillet du poète", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "oeillet", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "oeillet d'inde", "contexte": "(l')", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "oeillet du poète", "contexte": "(l')", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "oeilleteur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oeillère", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oenologie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oesophage", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oeuf", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oeuf brouillé", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeuf de pâques", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeuf dur", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "oeillère", "contexte": "(l')", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "oenologie", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "oesophage", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oeuf", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "oeuf brouillé", "contexte": "(l')", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "oeuf de pâques", "contexte": "(l')", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "oeuf dur", "contexte": "(l')", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "oeuf factice", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeuf miroir", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeuf à la coque", "contexte": "(s')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeuf à repriser", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "oeuf miroir", "contexte": "(l')", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "oeuf à la coque", "contexte": "(s')", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "oeuf à repriser", "contexte": "(l')", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "oeuvre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oeuvre d'art", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oeuvre de bienfaisance", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "oeuvre de bienfaisance", "contexte": "(l')", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "oeuvrer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "offenser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "offensive", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "offensive", "contexte": "(l')", "type": "mot", "themes": ["armee"], "origine": "ia"}
 {"cle": "office", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "office de prévoyance", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "office de tourisme", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "office du logement", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "office de prévoyance", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "office de tourisme", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "office du logement", "contexte": "(l')", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "officialiser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "officiant", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "officiant", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "officiel", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "officier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "officier", "contexte": "", "type": "mot", "themes": ["armee"], "origine": "ia"}
 {"cle": "officier", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "officier civil", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "officier d'état major", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "officier de l'état civil", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "officier de réserve", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "officier municipal", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "officier civil", "contexte": "(l')", "type": "expression", "themes": ["ecole"], "origine": "ia"}
+{"cle": "officier d'état major", "contexte": "(l')", "type": "expression", "themes": ["armee"], "origine": "ia"}
+{"cle": "officier de l'état civil", "contexte": "(le)", "type": "expression", "themes": ["ecole"], "origine": "ia"}
+{"cle": "officier de réserve", "contexte": "(l')", "type": "expression", "themes": ["armee"], "origine": "ia"}
+{"cle": "officier municipal", "contexte": "(l')", "type": "expression", "themes": ["ecole"], "origine": "ia"}
 {"cle": "officieux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "officinale", "contexte": "(la plante)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "officine", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "offrande", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "officinale", "contexte": "(la plante)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "officine", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "offrande", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "offrant", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "offre commerciale", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "offre spéciale", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "offre commerciale", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "offre spéciale", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "offrir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "offset", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "offusquer", "contexte": "(s')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oganesson", "contexte": "Chimie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oganesson, éka-radon, ununoctium", "contexte": "Chimie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ogival", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ogive", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ogre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ogive", "contexte": "(l')", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "ogre", "contexte": "(l')", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "oh", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oh !", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oie blanche", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oie sauvage", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oignon", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oignon de fleur", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "oie", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oie blanche", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oie sauvage", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oignon", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "oignon de fleur", "contexte": "(l')", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "oil", "contexte": "(la langue d')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oindre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oiseau", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oiseau", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oiseau aquatique", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oiseau chanteur", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oiseau de mauvaise augure", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oiseau de proie", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oiseau migrateur", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oiseau-mouche", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oiseleur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oiselier", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "oindre", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "oiseau", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oiseau", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oiseau aquatique", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oiseau chanteur", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oiseau de mauvaise augure", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oiseau de proie", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oiseau migrateur", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oiseau-mouche", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oiseleur", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oiselier", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "oiseux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oisif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "olibrius", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oligarchie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "olive", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "olivette", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "olivier", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "olympique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oléagineux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ombelle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ombilic", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ombilical", "contexte": "(le cordon)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "omble chevalier", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "omble de fontaine", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "omble de rivière", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ombrage", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "olive", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "olivette", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "olivier", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "olympique", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "oléagineux", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "ombelle", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "ombilic", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ombilical", "contexte": "(le cordon)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "omble chevalier", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "omble de fontaine", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "omble de rivière", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ombrage", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "ombrage", "contexte": "(porter)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ombrageux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ombre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ombrelle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ombre", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "ombrelle", "contexte": "(l')", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "ombrer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ombres chinoises", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "omelette", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "omelette", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "omelette", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "omelette", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "omettre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "omission", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "omnibus", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "omnibus", "contexte": "(l')", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "omnipotence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "omnipotent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "omniprésent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "omniscient", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "omnivore", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "omoplate", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "omnivore", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "omoplate", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "on", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "on-dit", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "onagre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "onagre", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "onanisme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "once", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oncle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "onction", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "once", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "oncle", "contexte": "(l')", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "onction", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "onctueux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "onde", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "onde de chaleur", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "onde de choc", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "onde de froid", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "onde", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "onde de chaleur", "contexte": "(l')", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "onde de choc", "contexte": "(l')", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "onde de froid", "contexte": "(l')", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "ondes courtes", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "ondes moyennes", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "ondes sonores", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ondine", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ondoyer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ondulation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ondine", "contexte": "(l')", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "ondoyer", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "ondulation", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "ondulé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ondée", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ondée éstivale", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ongle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "onglet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "onglée", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "onguent", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ondée", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "ondée éstivale", "contexte": "(l')", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "ongle", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "onglet", "contexte": "(l')", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "onglée", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "onguent", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "onirique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "onomatopée", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "onze", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "onéreux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "onze", "contexte": "", "type": "mot", "themes": ["nombres"], "origine": "ia"}
+{"cle": "onéreux", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "op art", "contexte": "Peinture", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "opaque", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ophtalmie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ophtalmologiste", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ophtalmie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ophtalmologiste", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "opiner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "opinion", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "opiniâtreté", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "opiniâtreté", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "opiomane", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "opportun", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "opportunité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -15337,153 +15337,153 @@
 {"cle": "opprimer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "opprobre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "opter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "opticien", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "opticien", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "optimal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "optimisme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "optique", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "optique", "contexte": "(l'illusion d')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "optique", "contexte": "(le nerf)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "opulence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "opulent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "opuscule", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "opéra", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "opéra-bouffe", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "optique", "contexte": "(le nerf)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "opulence", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "opulent", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "opuscule", "contexte": "(l')", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "opéra", "contexte": "(l')", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "opéra-bouffe", "contexte": "(l')", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "opérable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "opérateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "opération", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "opération banquaire", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "opération boursière", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "opération banquaire", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "opération boursière", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "opération de sauvetage", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "opérationnel", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "or", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "or", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "or", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "or", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "or", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "or massif", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oracle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orage", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orage de grèle", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "orageux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oraison", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oraison funèbre", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oraison jaculatoire", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "or massif", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "oracle", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "orage", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "orage de grèle", "contexte": "(l')", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "orageux", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "oraison", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "oraison funèbre", "contexte": "(l')", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "oraison jaculatoire", "contexte": "(l')", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "oral", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orange", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "orange", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "orateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oratoire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "oratoire", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "orbe", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "orbite", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orchestre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orchestre à cordes", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "orchestre", "contexte": "(l')", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "orchestre à cordes", "contexte": "(l')", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "ordinaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ordinateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ordination", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ordination", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "ordonnance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ordonner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ordre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ordre de chevalerie", "contexte": "(l')", "type": "expression", "themes": ["armee"], "origine": "ia"}
-{"cle": "ordre du jour", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ordure", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ordre du jour", "contexte": "(l')", "type": "expression", "themes": ["ecole"], "origine": "ia"}
+{"cle": "ordure", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "ordurier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oreille", "contexte": "(avoir de l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oreille", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oreiller", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oreiller incliné", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oreillette", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oreillons", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oreillons", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "oreille", "contexte": "(avoir de l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oreille", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oreiller", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "oreiller incliné", "contexte": "(l')", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "oreillette", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oreillons", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oreillons", "contexte": "(les)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "ores", "contexte": "(d')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orfraie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orfèvre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orfèvrerie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "organe", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "orfraie", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "orfèvre", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "orfèvrerie", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "organe", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "organigramme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "organisateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "organisation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "organisation du temps", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "organisme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "organiste", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orgasme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orge", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orge perlé", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "orgeat", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orgelet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "organisme", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "organiste", "contexte": "(l')", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "orgasme", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "orge", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "orge perlé", "contexte": "(l')", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "orgeat", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "orgelet", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "orgie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orgue", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orgue de barbarie", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "orgueil", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orgueilleux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orient", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "orgue", "contexte": "(l')", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "orgue de barbarie", "contexte": "(l')", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "orgueil", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "orgueilleux", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "orient", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "orientable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "orientation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orientation professionnelle", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "orientation professionnelle", "contexte": "(l')", "type": "expression", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "orienté", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orifice", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oriflamme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "origan", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "orifice", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oriflamme", "contexte": "(l')", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "origan", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "originaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "originaire", "contexte": "(être)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "original", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "original", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "origine", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oripeaux", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ormaie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ormeau", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ornement", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ornementale", "contexte": "(la plante)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "oripeaux", "contexte": "(les)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "ormaie", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "orme", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "ormeau", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ornement", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "ornementale", "contexte": "(la plante)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "orner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ornithologie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ornières", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orographie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oronge", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orpailleur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orphelin", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orphelinat", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orphéon", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orque", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orteil", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orteil", "contexte": "(le gros)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orthodoxe", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orthographie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orthoponie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orthopédiste", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ortie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orvet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "orée", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "os", "contexte": "(il y a un)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "os", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "os de seiche", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "os frontal", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "os temporal", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "os à moelle", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "ornithologie", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ornières", "contexte": "(les)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "orographie", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "oronge", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "orpailleur", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "orphelin", "contexte": "(l')", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "orphelinat", "contexte": "(l')", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "orphéon", "contexte": "(l')", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "orque", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "orteil", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "orteil", "contexte": "(le gros)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "orthodoxe", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "orthographie", "contexte": "(l')", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "orthoponie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "orthopédiste", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "ortie", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "orvet", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "orée", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "os", "contexte": "(il y a un)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "os", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "os de seiche", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "os frontal", "contexte": "", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "os temporal", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "os à moelle", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "oscar", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oscillation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "osciller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oscillomètre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oseille", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "oseille", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "oser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "osier", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "osier", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "osmium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "osmose", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ossature", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "osselet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ossements", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "osseux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ossification", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ossuaire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ossature", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "osselet", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ossements", "contexte": "(les)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "osseux", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ossification", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ossuaire", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "ostensible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ostensoir", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ostensoir", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "ostentatoire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ostracisme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ostréiculture", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ostéologie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ostéomalacie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ostéoporose", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ostréiculture", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ostéologie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ostéomalacie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ostéoporose", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "otage", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "otite", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oto-rhino-laryngologiste", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "otite", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oto-rhino-laryngologiste", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "ou", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ouate", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ouate", "contexte": "(l')", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "ouaté", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oubli", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oubli de soi", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
@@ -15492,22 +15492,22 @@
 {"cle": "ouest", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ouf", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oui", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ouistiti", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ouragan", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ouistiti", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ouragan", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "oural (chaîne de montagnes)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ourdir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ourler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ourlet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ours", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ours", "contexte": "Mammalogie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ours blanc", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ours du matin", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "ours en peluche", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "oursin", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ourson", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ourdir", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "ourler", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "ourlet", "contexte": "(l')", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "ours", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ours", "contexte": "Mammalogie", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ours blanc", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ours du matin", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ours en peluche", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "oursin", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ourson", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "oust", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "outil", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "outil de jardinage", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "outil", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "outil de jardinage", "contexte": "(l')", "type": "expression", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "outiller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "outrage", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "outrage à la pudeur", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
@@ -15522,33 +15522,33 @@
 {"cle": "ouvert", "contexte": "(grand)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ouvertement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ouverture", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ouvrable", "contexte": "(le jour)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ouvrable", "contexte": "(le jour)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "ouvrage", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ouvrager", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ouvre-bouteilles", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ouvre-boîtes", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ouvreuse", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ouvrier", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ouvre-bouteilles", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "ouvre-boîtes", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "ouvreuse", "contexte": "(l')", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "ouvrier", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "ouvrir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ouèbe", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ouï-dire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ouïe", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ovaires", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ouïe", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "ovaires", "contexte": "(les)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "ovationner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ovipare", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ovulation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oxalide", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ovipare", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "ovulation", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "oxalide", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "oxydable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oxygène", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "oxygène", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "oxygène", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "oxygéner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "oïdium", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "oïdium", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "où", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "où", "contexte": "(pour)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pacage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pacemaker", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pacha", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pachyderme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pacage", "contexte": "(le)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "pacemaker", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "pacha", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "pachyderme", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "pacifier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pacifique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pacotilles", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
@@ -15556,55 +15556,55 @@
 {"cle": "pacte", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pacte d'alliance", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "pactiser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pactole", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pactole", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "paf", "contexte": "(être)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pagaies", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pagaies", "contexte": "(les)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "pagaille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paganisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paganisme", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "page", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "page", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "page web", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pageot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pageot", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "paginer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pagne", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pagne", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "paie", "contexte": "(la)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "paillard", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paillasse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paillasson", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paillasse", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "paillasson", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "paille", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "paille de fer", "contexte": "(la)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "paille de fer", "contexte": "(passer la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "paillettes", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paillis", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paillotte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pain", "contexte": "(le petit)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pain", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pain aux fruits", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain azyme", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain bis", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain blanc", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pain béni", "contexte": "(c'est du)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain béni", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain complet", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain d'épices", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain de campagne", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain de la bouche", "contexte": "(s'ôter le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain de seigle", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain de son", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain de sucre", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain dur", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain d’un kilo", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pain d’une livre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paillettes", "contexte": "(les)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "paillis", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "paillotte", "contexte": "(la)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "pain", "contexte": "(le petit)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain aux fruits", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain azyme", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain bis", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain blanc", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain béni", "contexte": "(c'est du)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "pain béni", "contexte": "(le)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "pain complet", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain d'épices", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain de campagne", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain de la bouche", "contexte": "(s'ôter le)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "pain de seigle", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain de son", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain de sucre", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain dur", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain d’un kilo", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain d’une livre", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "pain et à l'eau", "contexte": "(au)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain fariné", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain lavé", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain long", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain natté", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain rassis", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain rond", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain soufflé", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "pain fariné", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain lavé", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain long", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain natté", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain rassis", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain rond", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "pain soufflé", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "pain sur la planche", "contexte": "(avoir du)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pain à l'anis", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "pain à l'anis", "contexte": "(le)", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "pair", "contexte": "(aller de)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paire", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paire", "contexte": "(se faire la)", "type": "mot", "themes": [], "origine": "ia"}
@@ -15613,143 +15613,143 @@
 {"cle": "paisiblement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paix", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paix", "contexte": "(laisse moi en)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paix de l'âme", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "paix de l'âme", "contexte": "(la)", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "paix mondiale", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "paix à ses cendres", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pal", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paix à ses cendres", "contexte": "", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "pal", "contexte": "(le)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "palabre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palace", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palais", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palan", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "palace", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "palais", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "palan", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "pale", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paleron", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palette à pain", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "palfrenier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palissade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palissandre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paleron", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "palet", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "palette", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "palette à pain", "contexte": "(la)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "palfrenier", "contexte": "(le)", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "palier", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "palissade", "contexte": "(la)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "palissandre", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "palladium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palliatif", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "palliatif", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "pallier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palmarès", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palme", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "palmarès", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "palme", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "palmier", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
-{"cle": "palmé", "contexte": "(le pied)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palombe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palonnier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palourde", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "palmé", "contexte": "(le pied)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "palombe", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "palonnier", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "palourde", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "palpable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "palpeur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palpitant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palpitations", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "palpiter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paluche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paludisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paléolithique", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "palpitant", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "palpitations", "contexte": "(les)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "palpiter", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "paluche", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "paludisme", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "paléolithique", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "pamphlet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pamplemousse", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pamplemousse", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pampre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pamplemousse", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "pamplemousse", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "pampre", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "pan", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "panache", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panache de fumée", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "panache de fumée", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "panacher", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panacée", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "panacée", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "panade", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "panade", "contexte": "(être dans la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "panard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panaris", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "panaris", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "pancarte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pancréas", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pandémie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pancréas", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "pandémie", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "panel", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panicule", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panier de la ménagère", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "paner", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "panicule", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "panier", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panier", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panier de la ménagère", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "panier percé", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panier à bouteilles", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panier à linge", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panier à ouvrages", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panier à pain", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panier à papier", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panier à provisions", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panier à salade", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panier-repas", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paniers, pluriel de korb", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panique", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panière", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panne", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panne de courant", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panne sèche", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "panneau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panneau de déviation", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "panier à bouteilles", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panier à linge", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panier à ouvrages", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panier à pain", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panier à papier", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panier à provisions", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panier à salade", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panier-repas", "contexte": "(le)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "paniers, pluriel de korb", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panique", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "panière", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panne", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "panne de courant", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "panne sèche", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "panneau", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "panneau de déviation", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "panonceau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panoplie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panorama", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pansement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pansu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pantacourt", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pantalon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pantalon de sport", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "panoplie", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "panorama", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "panse", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "pansement", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "panser", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "pansu", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "pantacourt", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "pantalon", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "pantalon de sport", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
 {"cle": "pantalonade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pantin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pantois", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pantomime", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pantouflard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pantoufle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pantoufles", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "panure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pantouflard", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "pantoufle", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "pantoufles", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "panure", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "panégyrique", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paon du jour", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papa", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papauté", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pape", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pape", "contexte": "Alsace ; Catholicisme", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paon", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "paon du jour", "contexte": "(le)", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "papa", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "papal", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "papauté", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "pape", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "pape", "contexte": "Alsace ; Catholicisme", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "paperasserie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papeterie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papier alu", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier argenté", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier buvard", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier cadeau", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier calque", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier carbonne", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "papeterie", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier alu", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier argenté", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier buvard", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier cadeau", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier calque", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier carbonne", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "papier de musique", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier de soie", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier de toilette", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier goudronné", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier hygiénique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papier à dessin", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papier à lettres", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "papier de soie", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier de toilette", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier goudronné", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier hygiénique", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier à dessin", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papier à lettres", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "papier émeri", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
-{"cle": "papier-peint", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papiers d'affaires", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "papilles", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papillon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papillon nocturne", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "papier-peint", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "papiers d'affaires", "contexte": "(les)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "papilles", "contexte": "(les)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "papillon", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "papillon nocturne", "contexte": "(le)", "type": "expression", "themes": ["animaux"], "origine": "ia"}
 {"cle": "papillonner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papillote", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "papillote", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "papilloter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "papotage", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "papoter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papy-boum", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "papyrus", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paquebot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paquebot transatlantique", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "papy-boum", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "papyrus", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "paquebot", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "paquebot transatlantique", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "paquet", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paquet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paquet d'os", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "paquet de mer", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "paquet de nerfs", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "paquet postal", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "paquet postal", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "paquet-cadeau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paquetage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "par", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -15766,7 +15766,7 @@
 {"cle": "par nuées", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "par rangées", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "par tas", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "par tous les temps", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "par tous les temps", "contexte": "", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "par-ci par-là", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "par-delà", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "par-dessous", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -15775,96 +15775,96 @@
 {"cle": "par-devers", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parabole", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parachever", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parachute", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parachutiste", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parachute", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "parachutiste", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "parade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parader", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paradisiaque", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paradoxal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parages", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paragraphe", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paragraphe", "contexte": "(le)", "type": "mot", "themes": ["ecole"], "origine": "ia"}
 {"cle": "parallèle", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parallèle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parallèlement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parallèlisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paralysie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paralysie", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "paramètres", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parangon de vertu", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "paranormal", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paranoïa", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parapente", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parapet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paranoïa", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "parapente", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "parapet", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "paraphe", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "paraphrase", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parapluie", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parapluie", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parapluie", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "parasite", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parasite, profiteur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parasites", "contexte": "(sans)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parasol", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paratonnerre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paravent", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parasol", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "paratonnerre", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "paravent", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "paraître", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parbleu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parc", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parc d'attraction", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "parc de bébé", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "parc des expositions", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "parc naturel", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "parc à bestiaux", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "parc à huitres", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "parcage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parc", "contexte": "(le)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "parc d'attraction", "contexte": "(le)", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "parc de bébé", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "parc des expositions", "contexte": "(le)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "parc naturel", "contexte": "(le)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "parc à bestiaux", "contexte": "(le)", "type": "expression", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "parc à huitres", "contexte": "(le)", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "parcage", "contexte": "(le)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "parce que", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "parcelle", "contexte": "(la)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
-{"cle": "parceller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parchemin", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parceller", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "parchemin", "contexte": "(le)", "type": "mot", "themes": ["ecole"], "origine": "ia"}
 {"cle": "parcimonieux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parcmètre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parcmètre", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "parcourir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parcours", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parcours du combattant", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pardessus", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pardessus", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "pardessus bord", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "pardessus le marché", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "pardi", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pardon", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pardonner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pare-balle", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pare-boue", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pare-brise", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pare-chocs", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pare-feu", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pare-soleil", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "pardonner", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "pare-balle", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "pare-boue", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "pare-brise", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "pare-chocs", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "pare-feu", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "pare-soleil", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "pareil", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pareil au même", "contexte": "(du)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "pareillement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parent", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parentalité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parent", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "parentalité", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "parenthèse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parenté", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parenté éloignée", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "parenté", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "parenté éloignée", "contexte": "(la)", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "parer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paresseux", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paresseux", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "parfaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parfait", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parfaitement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parfois", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parfois, des fois", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parfum", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "pari", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paria", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parietal", "contexte": "(l'os)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parfum", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "pari", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "paria", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "parietal", "contexte": "(l'os)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "parigot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parisianisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parité", "contexte": "(la)", "type": "mot", "themes": ["nombres"], "origine": "ia"}
 {"cle": "parjure", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parking", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parking", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "parlant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parlement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parlementer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parler du nez", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "parler du nez", "contexte": "", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "parler en l'air", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "parler à coeur ouvert", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "parler à un sourd", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -15872,22 +15872,22 @@
 {"cle": "parlotte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parmi", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parodier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paroi", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paroi abdominale", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "paroi cellulaire", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "paroi de l'estomac", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "paroisse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "paroissien", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "paroi", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "paroi abdominale", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "paroi cellulaire", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "paroi de l'estomac", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "paroisse", "contexte": "(la)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "paroissien", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "parole", "contexte": "(donner sa)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parole", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parole d'honneur", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "paroles de réconfort", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "parolier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parolier", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "paroxysme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parpaing", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parquer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parqueter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parrain", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parpaing", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "parquer", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "parqueter", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "parrain", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "parrainage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parricide", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parsemer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -15898,17 +15898,17 @@
 {"cle": "part", "contexte": "(pour ma)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "part", "contexte": "(à)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "part entière", "contexte": "(à)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "part sociale", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "part sociale", "contexte": "(la)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "part égale", "contexte": "(à)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "partage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "partagé", "contexte": "(être)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "partance", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "partance", "contexte": "(en)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "partant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "partenaire", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "partenaire aux quilles", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "partenaire aux quilles", "contexte": "(le)", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "partenariat", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parterre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parterre de fleurs", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "parterre", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "parterre de fleurs", "contexte": "(le)", "type": "expression", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "parti", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parti", "contexte": "(tirer)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parti pris", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
@@ -15921,7 +15921,7 @@
 {"cle": "particularisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "particularité", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "particule", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "particule nobiliaire", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "particule nobiliaire", "contexte": "(la)", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "particulier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "particulier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "particulièrement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -15929,8 +15929,8 @@
 {"cle": "partie", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "partie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "partie", "contexte": "(être de la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "partie civile", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "partie du corps", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "partie civile", "contexte": "(la)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "partie du corps", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "partie essentielle", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "partie inférieure", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "partie prenante", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
@@ -15938,29 +15938,29 @@
 {"cle": "partiel", "contexte": "(le vote)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "partiellement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "partir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "partir (en voyage)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "partir (en voyage)", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "partir en courant", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "partisan", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "partition", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "partition", "contexte": "(la)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "partout", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "partout", "contexte": "(de)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "partouze", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parturiente", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parturiente", "contexte": "(la)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "parure", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "parution", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "parvenir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parvenu", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "parvis", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "parvenu", "contexte": "(le)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "parvis", "contexte": "(le)", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "paré", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pas", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pas", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pas", "contexte": "(marcher au)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pas", "contexte": "(n'est ce)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pas bête", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pas de charge", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pas de course", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pas de danse", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "pas de porte", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "pas de charge", "contexte": "(le)", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "pas de course", "contexte": "(le)", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "pas de danse", "contexte": "(le)", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "pas de porte", "contexte": "(le)", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "pas de vis", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "pas du tout", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "pas encore", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
@@ -15974,30 +15974,30 @@
 {"cle": "passable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "passade", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "passage", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passage clouté", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "passage clouté", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "passage interdit", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "passage souterrain", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "passage à niveau", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "passager", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passager", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passager avant", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "passager clandestin", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "passage à niveau", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "passager", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "passager", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "passager avant", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "passager clandestin", "contexte": "(le)", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "passant", "contexte": "(en)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "passant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "passation", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passavant", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "passavant", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "passe", "contexte": "(la mauvaise)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "passe", "contexte": "(le mot)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passe lacet", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "passe lacet", "contexte": "(le)", "type": "expression", "themes": ["vetements"], "origine": "ia"}
 {"cle": "passe-droit", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passe-montagne", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passe-partout", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "passe-montagne", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "passe-partout", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "passe-passe", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passe-temps", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "passe-temps", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "passefiler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passepoil", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "passepoil", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "passeport", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "passer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "passer", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "passer au crible", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "passer au travers", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "passer devant", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}

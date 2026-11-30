@@ -10999,47 +10999,47 @@
 {"cle": "hexagone", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hexaèdre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hiatus", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hibernation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hiberner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hibou", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hibernation", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "hiberner", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "hibou", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "hic", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hideur", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hier soir", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "hilarant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hilarité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hier", "contexte": "", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "hier soir", "contexte": "", "type": "expression", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "hilarant", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "hilarité", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "hippie", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hippisme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hippisme", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "hippocampe", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "hippodrome", "contexte": "(l')", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
-{"cle": "hippopotame", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hirondelle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hippopotame", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "hirondelle", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "hirsute", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hisser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "histoire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "histoire d' amour", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "histoire de l'art", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "histoire sainte", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "histoire sainte", "contexte": "(l')", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "histoires", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "historique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hiver", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hivernage", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hivernal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hiver", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "hivernage", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "hivernal", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "hiérarchie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hiératique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hiéroglyphes", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hobereau", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hoche-queue", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hoche-queue", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "hochement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hochement de tête", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "hochet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hold-up", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "holding", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "holding", "contexte": "(le)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "holmium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "holocauste", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "homard", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "homard", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "home", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "homard", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "homard", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "home", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "homicide", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hommage", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "homme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -11063,7 +11063,7 @@
 {"cle": "homélie", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "homéopathie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "homérique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hongre", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hongre", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "hongrie (pays européen)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "honneur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "honnir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11071,23 +11071,23 @@
 {"cle": "honorabilité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "honorable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "honoraire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "honoraires", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "honoraires", "contexte": "(les)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "honorer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "honte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "honteux", "contexte": "(être)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hoquet", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "horaire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hoquet", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "horaire", "contexte": "(l')", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "horde", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "horions", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "horizon", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "horions", "contexte": "(les)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "horizon", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "horizontal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "horloge", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "horloge comptoise", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "horloge de la gare", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "horloger", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "horlogerie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "horloge", "contexte": "", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "horloge comptoise", "contexte": "(l')", "type": "expression", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "horloge de la gare", "contexte": "(l')", "type": "expression", "themes": ["temps-et-calendrier"], "origine": "ia"}
+{"cle": "horloger", "contexte": "", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "horlogerie", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "hormis", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "horodateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "horodateur", "contexte": "(l')", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "horoscope", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "horreur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "horrible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11104,45 +11104,45 @@
 {"cle": "hors pair", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "hors service", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "hors série", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "horticulteur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "horticulteur", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "hospice", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hospitalisation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hospitalité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hostie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hostile", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hostilité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hotte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "houblon", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "houe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "houille", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "houille blanche", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "houle", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "houlette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hotte", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "houblon", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "houe", "contexte": "(la)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "houille", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "houille blanche", "contexte": "(la)", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "houle", "contexte": "(la)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "houlette", "contexte": "(la)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "houleux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "houpette", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "houppe", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hourdis", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hourdis", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "houpette", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "houppe", "contexte": "(la)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "hourdis", "contexte": "(le)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "hourdis", "contexte": "(les)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "houspiller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "housse", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "houx", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hublot", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "huche", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hue et à dia", "contexte": "(à)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "housse", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "houx", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "hublot", "contexte": "(le)", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "huche", "contexte": "(la)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "hue et à dia", "contexte": "(à)", "type": "expression", "themes": ["animaux"], "origine": "ia"}
 {"cle": "huer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "huile", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "huile d'olives", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "huile de colza", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "huile de foie de morue", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "huile de moteur", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "huile", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "huile d'olives", "contexte": "(l')", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "huile de colza", "contexte": "(l')", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "huile de foie de morue", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "huile de moteur", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "huile solaire", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "huilerie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "huilerie", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "huileux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "huis clos", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "huissier", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "huit", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "huitième", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hulotte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "huit", "contexte": "", "type": "mot", "themes": ["nombres"], "origine": "ia"}
+{"cle": "huitième", "contexte": "(le)", "type": "mot", "themes": ["nombres"], "origine": "ia"}
+{"cle": "hulotte", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "humain", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "humain", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "humaniser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11155,55 +11155,55 @@
 {"cle": "humer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "humeur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "humeur batailleuse", "contexte": "(d')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "humide", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "humidité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "humidité de l'air", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "humide", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "humidité", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "humidité de l'air", "contexte": "(l')", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "humiliation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "humour", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "humour noir", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "humérus", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hune", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hune", "contexte": "(la)", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "huppe", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
-{"cle": "huppe fascié", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "huppe fascié", "contexte": "(la)", "type": "expression", "themes": ["animaux"], "origine": "ia"}
 {"cle": "huppé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hure", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hure", "contexte": "(la)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "hurlement", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hurluberlu", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hussarde", "contexte": "(à la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hutte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "huître", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "huîtrière", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hutte", "contexte": "(la)", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
+{"cle": "huître", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "huîtrière", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "hybrider", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hydrater", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hydraulique", "contexte": "(la centrale)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hydravion", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hydrocarbure", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hydrocution", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hydrocéphale", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hydrater", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hydraulique", "contexte": "(la centrale)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "hydravion", "contexte": "(l')", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "hydrocarbure", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "hydrocution", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hydrocéphale", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "hydrogène", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hydrogène", "contexte": "Chimie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hydromel", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hydromel", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "hydrophile", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hydrophobe", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hydrothérapie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hygiène", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hygiène corporelle", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "hygrométrie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hymen", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hydrothérapie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hygiène", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hygiène corporelle", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hygrométrie", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "hymen", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "hypersensible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hypertension", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hypocondriaque", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hypocrisie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hypophise", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hypothèque", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hypertension", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hypocondriaque", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hypocrisie", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "hypophise", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hypothèque", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "hypothèse", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hypotrophie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hypotrophie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "hypsomètre", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hystérie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hyène", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hàlé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hystérie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hyène", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "hàlé", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "hâbleur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hâte", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hâte", "contexte": "(la)", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "hâte toi mais lentement", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "hâter", "contexte": "(se)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hâtif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11216,31 +11216,31 @@
 {"cle": "hégémonie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hélas", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "héler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hélice", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hélicoptère", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hélice", "contexte": "(l')", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "hélicoptère", "contexte": "(l')", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "héliogravure", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hélium", "contexte": "Chimie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hélénisme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hématie", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hématite", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hématome", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hématome", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "hémicycle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hémiplégie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hémiplégie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "hémisphère", "contexte": "(l)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hémoglobine", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hémophilie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hémorragie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hémorroïdes", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hépatique", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hépatite", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hémoglobine", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hémophilie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hémorragie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hémorroïdes", "contexte": "(les)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hépatique", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hépatite", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "héraldique", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hérisson", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "hérisson", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "hérissé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "héritage", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "héritiers", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "héron", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "héron", "contexte": "Ornithologie", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "héron cendré", "contexte": "(le)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "héritiers", "contexte": "(les)", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "héron", "contexte": "(le)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "héron", "contexte": "Ornithologie", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "héron cendré", "contexte": "(le)", "type": "expression", "themes": ["animaux"], "origine": "ia"}
 {"cle": "héros", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "héroïsme", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "héréditaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11252,22 +11252,22 @@
 {"cle": "hétérogénéité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hétéromorphe", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "hévé", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hêtraie", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hêtre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hôpital", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hôpital miltaire", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "hôpital pour enfants", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "hêtraie", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "hêtre", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "hôpital", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hôpital miltaire", "contexte": "", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "hôpital pour enfants", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "hôte d'honneur", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "hôtel", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "hôtel de la monnaie", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "hôtel", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "hôtel de la monnaie", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "hôtel de passe", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "hôtel de ville", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "hôtel particulier", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "hôtel de ville", "contexte": "(l')", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "hôtel particulier", "contexte": "(l')", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "hôtesse", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ibérique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ibéris", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ice-cream", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "iceberg", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ibéris", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "ice-cream", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "iceberg", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "ici", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ici", "contexte": "(d')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ici peu", "contexte": "(d')", "type": "expression", "themes": [], "origine": "ia"}
@@ -11275,7 +11275,7 @@
 {"cle": "ici-bas", "contexte": "(d')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ici-là", "contexte": "(d')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "iconoclaste", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "icône", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "icône", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "idem", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "identifiable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "identique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11297,8 +11297,8 @@
 {"cle": "idées noires", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "idées préconçues", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "idéologie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "if", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "igname", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "if", "contexte": "(l')", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
+{"cle": "igname", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "ignare", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ignifuger", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ignition", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -11307,9 +11307,9 @@
 {"cle": "ignorance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ignorant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ignorer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "iguane", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "iguane", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "il", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "il pleut", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "il pleut", "contexte": "", "type": "expression", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "il vous plaît", "contexte": "(s')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "ilien", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "illettré", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11326,10 +11326,10 @@
 {"cle": "illustré", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "illégal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "illégitime", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ilot", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ilot", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "ils", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "image", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "image sainte", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "image sainte", "contexte": "(l')", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "image, portrait", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imaginable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imaginaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11343,38 +11343,38 @@
 {"cle": "imbroglio", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imbu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imbu de sa personne", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "imbuvable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "imbuvable", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "imbécile", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imitateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imitation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imité", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immaculé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immaculée conception", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "immaculé", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "immaculée conception", "contexte": "(l')", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "immanent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immangeable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "immangeable", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "immanquable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immanquablement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immatriculation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immatriculation", "contexte": "(la plaque d')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "immatriculation", "contexte": "(l')", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "immatriculation", "contexte": "(la plaque d')", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "immature", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immatériel", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immense", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immensité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immerger", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "immerger", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "immergé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immettable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immeuble", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "immettable", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "immeuble", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "immigrant", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imminent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immiscer", "contexte": "(s')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immobile", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immobilier", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "immobilier", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "immobiliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immobilisme", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immodéré", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immolation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "immolation", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "immonde", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "immondices", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "immondices", "contexte": "(les)", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "immoral", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immortaliser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "immortel", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11393,18 +11393,18 @@
 {"cle": "impartial", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "impasse", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impassible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "impatience", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "impatience", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "impayable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impeccable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impensable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imperceptible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imperfection", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imperméabilisation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "imperméable", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "imperméable", "contexte": "(l')", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "impersonnel", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "impertinence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "impertinence", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "imperturbable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "impie", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "impie", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "impitoyable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "implacable", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "implantation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -11422,14 +11422,14 @@
 {"cle": "importer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "importun", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "importuner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "imposable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "imposable", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "imposant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imposer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imposer", "contexte": "(s')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imposer le silence", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "imposer les mains", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "impossibilité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "imposte", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "imposte", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "imposteur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impotent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impraticable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11438,9 +11438,9 @@
 {"cle": "impressionnable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impressionnant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "imprimante à jet d'encre", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "imprimerie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "imprimerie", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "improbable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "improductif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "improductif", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "impromptu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impropre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "improviste", "contexte": "(à l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -11458,23 +11458,23 @@
 {"cle": "impuni", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impunité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "imputation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "imputation", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "imputrécible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impénitent", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "impénétrable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impérativement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impératrice", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "impérissable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "impétigo", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "impétigo", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "impétueux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "impôt", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "impôt foncier", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "impôt sur l'alcool", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "impôt sur les bénéfices", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "impôts locaux", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "impôts sur la succession", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "impôts sur le revenu", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "impôts sur le salaire", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "impôt", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "impôt foncier", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "impôt sur l'alcool", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "impôt sur les bénéfices", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "impôts locaux", "contexte": "(les)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "impôts sur la succession", "contexte": "(les)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "impôts sur le revenu", "contexte": "(les)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "impôts sur le salaire", "contexte": "(les)", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "inabordable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inacceptable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inaccessible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11503,45 +11503,45 @@
 {"cle": "inauthentique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inavouable", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incalculable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incandescent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incantation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incandescent", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "incantation", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "incapable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incapacité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incarcérer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incarnation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incarnation", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "incarné", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incartade", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incartade", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "incassable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incendiaire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incendie", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incendie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incendiaire", "contexte": "(l')", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "incendie", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "incendie", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "incendier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incertain", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incertitude", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incessamment", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incessant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incessible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inceste", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inceste", "contexte": "(l')", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "inchangé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incidemment", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incidence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incident", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incinérateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incinérateur", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "incinération", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incinérer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inciser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inciser", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "incisif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incisive", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incisive", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "inciter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inclinaison", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inclinaison", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "inclination", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inclure", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inclusivement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incognito", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incohérent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incollable", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incollable", "contexte": "(l')", "type": "mot", "themes": ["nombres"], "origine": "ia"}
 {"cle": "incolore", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incommensurable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incommensurable", "contexte": "", "type": "mot", "themes": ["nombres"], "origine": "ia"}
 {"cle": "incommodant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incommode", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incommoder", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11555,7 +11555,7 @@
 {"cle": "inconciliable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inconditionnel", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inconduite", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inconfortable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inconfortable", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "incongru", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incongruité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inconnu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11564,11 +11564,11 @@
 {"cle": "inconscient", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inconsidéré", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inconsistance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inconsolable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inconsolable", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "inconstant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incontestable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incontesté", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incontinence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incontinence", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "incontrôlable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inconvenance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inconvenant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11578,52 +11578,52 @@
 {"cle": "incorrect", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incorrigible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incorruptible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "increvable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "increvable", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "incriminer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incroyable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incroyant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incroyant", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "incrustation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incruster", "contexte": "(s')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incrédule", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incrémenter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incubateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inculpation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inculpation pour meurtre", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "inculpation", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "inculpation pour meurtre", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "inculper", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inculquer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inculte", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "incunable", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incurable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incurable", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "incurie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "incursion", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "incursion", "contexte": "(l')", "type": "mot", "themes": ["armee"], "origine": "ia"}
 {"cle": "incurver", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indemne", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indemnisation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indemniser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indemnité de casse-croûte", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "indemnité de chômage", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "indemnité de déplacement", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "indemnité kilométrique", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "indemnisation", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "indemniser", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "indemnité de casse-croûte", "contexte": "(l')", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "indemnité de chômage", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "indemnité de déplacement", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "indemnité kilométrique", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "indescriptible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indestructible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "index", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indexation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "indexation", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "indic", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indicateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indicateur d'altitude", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "indicateur de direction", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "indicateur de niveau", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "indicateur de vitesse", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "indicateur d'altitude", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "indicateur de direction", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "indicateur de niveau", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "indicateur de vitesse", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "indicatif", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indication", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indice", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indicible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indifféremment", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indifférence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indigence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indigeste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indigestion", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indignation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "indifférence", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "indigence", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "indigeste", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "indigestion", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "indignation", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "indigne", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indigner", "contexte": "(s')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indigène", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -11636,7 +11636,7 @@
 {"cle": "indiscutable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indispensable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indisponible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indisposé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "indisposé", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "indisscociable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indissoluble", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indistinct", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11645,22 +11645,22 @@
 {"cle": "individu malpropre", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "individualiste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indivisible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indocile", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "indocile", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "indolent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indolore", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indomptable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "indolore", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "indomptable", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "indu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indubitable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "induire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "induire en erreur", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "indulgence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indulgent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "induration", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "industrie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "indulgence", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "indulgent", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "induration", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "industrie", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "indécent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indéchiffrable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indécis", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indécision", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "indécision", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "indécrottable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indéfendable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indéfini", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11668,12 +11668,12 @@
 {"cle": "indéformable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indélicat", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indélébile", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indémaillable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "indémaillable", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "indéniable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indépendace de caractère", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "indépendance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "indépendance d'esprit", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "indépendance d'idées", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "indépendace de caractère", "contexte": "(l')", "type": "expression", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "indépendance", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "indépendance d'esprit", "contexte": "(l')", "type": "expression", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "indépendance d'idées", "contexte": "(l')", "type": "expression", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "indéracinable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indéréglable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "indésirable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11708,14 +11708,14 @@
 {"cle": "infaisable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infalsifiable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infamie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infanterie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infanticide", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infantile", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infarctus", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "infanterie", "contexte": "(l')", "type": "mot", "themes": ["armee"], "origine": "ia"}
+{"cle": "infanticide", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "infantile", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "infarctus", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "infatigable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infatué", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infect", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infection", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "infatué", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "infect", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "infection", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "inferiorité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infernal", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infertile", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11725,14 +11725,14 @@
 {"cle": "infiltrer", "contexte": "(s')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infime", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infini", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infirme", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "infirme", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "infirmer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infirmerie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infirmière", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inflamation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inflamation du tendon", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "infirmerie", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "infirmière", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "inflamation", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "inflamation du tendon", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "inflammable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inflation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inflation", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "inflexible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inflexion", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infliger", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11740,7 +11740,7 @@
 {"cle": "influence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "influençable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infléchir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infographiste", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "infographiste", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "informateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "information", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "informatique", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -11750,40 +11750,40 @@
 {"cle": "infortune", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infortune", "contexte": "(le compagnon d')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infraction", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infraction au code de la route", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "infraction au code de la route", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "infranchissable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infrarouge", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infrastructure", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "infrarouge", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "infrastructure", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "infréquentable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infuser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infusion", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "infusion de camomille", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "infuser", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "infusion", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "infusion de camomille", "contexte": "(l')", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "infâme", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "infécond", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inférieur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ingouvernable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ingrat", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ingrédient", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ingurgiter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inguérissable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ingrédient", "contexte": "(l')", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "ingurgiter", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "inguérissable", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "ingénier", "contexte": "(s')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ingénierie", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "ingénieur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "ingénieur", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "ingénieux", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ingénue", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "ingénuité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ingérable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ingérence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "ingérer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inhabitable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inhabitable", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "inhabituel", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inhabité", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inhaler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inhibition", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inhabité", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "inhaler", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "inhibition", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "inhospitalier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inhumain", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inhumation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inhumer sans cérémonie", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "inhumation", "contexte": "(l')", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "inhumer sans cérémonie", "contexte": "", "type": "expression", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "inhérant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inimaginable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inimitable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11798,28 +11798,28 @@
 {"cle": "initiale", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "initialement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "initialiser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "initiation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "initiative", "contexte": "(avoir de l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "injecteur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "injection", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "initiation", "contexte": "(l')", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "initiative", "contexte": "(avoir de l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "injecteur", "contexte": "(l')", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "injection", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "injonction", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "injure", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "injustice", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "injustifié", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inlassable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "innervé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "innervé", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "innocence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "innocenter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "innocuité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "innombrable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "innombrable", "contexte": "", "type": "mot", "themes": ["nombres"], "origine": "ia"}
 {"cle": "innover", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inné", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inoculation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inoculation", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "inocupé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inodore", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inoffensif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inondable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inondation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inondable", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "inondation", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "inopiné", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inopportun", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inopérant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11828,18 +11828,18 @@
 {"cle": "inouï", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inoxydable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inqualifiable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inquiet", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inquiet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "inquiet", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "inquiet", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "inquisiteur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insaisissable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insalubre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insanité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insatiable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insatisfaction", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insatisfait", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inscription", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insecte", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insensibilisation locale", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "insatiable", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "insatisfaction", "contexte": "(l')", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "insatisfait", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "inscription", "contexte": "(l')", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "insecte", "contexte": "(l')", "type": "mot", "themes": ["animaux"], "origine": "ia"}
+{"cle": "insensibilisation locale", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "insensible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insensiblement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insensé", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11847,36 +11847,36 @@
 {"cle": "insigne", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insignifiant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insinuer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insipide", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "insipide", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "insister", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insolation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "insolation", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "insolence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insolite", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insoluble", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insolvable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insomnie", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "insolvable", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "insomnie", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "insondable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insonorisation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insonoriser", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insouciant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "insonorisation", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "insonoriser", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "insouciant", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "insoumis", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insoupçonnable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insoupçonné", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insoutenable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inspecteur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "inspection du trafic", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "inspection du travail", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "inspection du trafic", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "inspection du travail", "contexte": "", "type": "expression", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "inspiration", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "inspire confiance", "contexte": "(qui)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "instable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "installation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "installation portuaire", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "installer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "installation", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "installation portuaire", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "installer", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "instamment", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "instance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "instance", "contexte": "(être en)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "instance de justice", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "instant", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "instant", "contexte": "(l')", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "instantané", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "instantané", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "instar", "contexte": "(a l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -11884,40 +11884,40 @@
 {"cle": "instigateur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "instiller", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "instinct", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "instinct de destruction", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "instinct des affaires", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "instinct grégaire", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "instinct maternel", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "instinct sexuel", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "instinct de destruction", "contexte": "(l')", "type": "expression", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "instinct des affaires", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "instinct grégaire", "contexte": "(l')", "type": "expression", "themes": ["animaux"], "origine": "ia"}
+{"cle": "instinct maternel", "contexte": "(l')", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "instinct sexuel", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "instituer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "institut de beauté", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "institut de sondage", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "instituteur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "institution", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "institutrice", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "instructeur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "instructif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "instruction", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "instrument", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "instrument de mesure", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "instrument de musique", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "instrument à cordes", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "institut de sondage", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "instituteur", "contexte": "(l')", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "institution", "contexte": "(l')", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "institutrice", "contexte": "(l')", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "instructeur", "contexte": "(l')", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
+{"cle": "instructif", "contexte": "", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "instruction", "contexte": "(l')", "type": "mot", "themes": ["ecole"], "origine": "ia"}
+{"cle": "instrument", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "instrument de mesure", "contexte": "(l')", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
+{"cle": "instrument de musique", "contexte": "(l')", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "instrument à cordes", "contexte": "(l')", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "insu", "contexte": "(à l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insubmersible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "insubmersible", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "insubordination", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insuccès", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insuffisammment", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insuffisant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insuffler", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insulaire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "insulaire", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "insulter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insupportable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insurgé", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insurmontable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insurrection", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insécurité", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insémination", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "insémination artificielle", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "insémination", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "insémination artificielle", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "inséparable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "insérer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intact", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11927,10 +11927,10 @@
 {"cle": "intelligence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intelligible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intempestif", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "intempérance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "intempéries", "contexte": "(les)", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "intempérance", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
+{"cle": "intempéries", "contexte": "(les)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "intenable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "intendance", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "intendance", "contexte": "(l')", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "intense", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intenter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intention", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -11941,13 +11941,13 @@
 {"cle": "intercepter", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intercepter, amortir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interchangeable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "intercostale", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "intercostale", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "intercéder", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interdiction", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "interdiction d'atterrir", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "interdiction de construire", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "interdiction d'atterrir", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "interdiction de construire", "contexte": "(l')", "type": "expression", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "interdiction de fumer", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "interdiction de stationner", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "interdiction de stationner", "contexte": "(l')", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "interdiction de séjour", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "interdire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interdit", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -11959,18 +11959,18 @@
 {"cle": "interlocuteur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interlope", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interloqué", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "interlude", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "interlude", "contexte": "(l')", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "interminable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "intermittence", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "intermittence", "contexte": "(l')", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "intermédiaire", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "internat", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "internat", "contexte": "(l')", "type": "mot", "themes": ["ecole"], "origine": "ia"}
 {"cle": "international", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "internaute", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interne", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interner", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "internet", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interpellation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "interphone", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "interphone", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "interplanétaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interposer", "contexte": "(s')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interprète", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
@@ -11979,25 +11979,25 @@
 {"cle": "interrogation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interrogatoire contradictoire", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "interrompre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "interrupteur", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "interrupteur", "contexte": "(l')", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "interruption", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "interruption de grossesse", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
+{"cle": "interruption de grossesse", "contexte": "(l')", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "intersection", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "interstice", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "interurbain", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "interurbain", "contexte": "(l')", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "intervalle", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intervenir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intervertir", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "intestin", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "intestin", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "intime", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intimer", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intimider", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intitulé", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intolérable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "intolérant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "intolérant", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "intonation", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intouchable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "intoxication", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "intoxication", "contexte": "(l')", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "intraduisible", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intraitable", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intransigeant", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}

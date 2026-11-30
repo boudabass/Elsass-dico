@@ -7,6 +7,7 @@
 
 import type { FormeApercu, LemmeDetaille, VarianteDetaillee } from "@/lib/dictionnaire"
 import { prisma } from "@/lib/prisma"
+import { themeDuSlug, type Theme } from "@/lib/themes"
 import { FORME_AU_DICTIONNAIRE, FORME_PUBLIQUE, MOT_PUBLIC } from "@/lib/visibilite-serveur"
 import type { Prisma } from "@/generated/prisma/client"
 
@@ -45,6 +46,7 @@ export async function chargerLemmeDetaille(
             contexte: true,
             type: true,
             commune: { select: { id: true, nom: true, slug: true, departement: true } },
+            themes: { select: { themeSlug: true } },
             variantes: {
                 where: options.dictionnaire ? FORME_AU_DICTIONNAIRE : FORME_PUBLIQUE,
                 select: {
@@ -112,6 +114,12 @@ export async function chargerLemmeDetaille(
         contexte: lemme.contexte,
         type: lemme.type,
         commune: lemme.commune,
+        // Dans l'ordre de l'écran des thèmes, jamais dans l'ordre de la base.
+        themes: lemme.themes
+            .map((t) => themeDuSlug(t.themeSlug))
+            .filter((t): t is Theme => t !== undefined)
+            .sort((a, b) => a.ordre - b.ordre)
+            .map((t) => ({ slug: t.slug, nom: t.nom })),
         variantes,
     }
 }

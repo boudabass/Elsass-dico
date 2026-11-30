@@ -57,6 +57,7 @@ async function variantesDesCles(cles: string[]) {
                     contexte: true,
                     type: true,
                     commune: { select: { departement: true } },
+                    themes: { select: { themeSlug: true } },
                 },
             },
             temoignages: {
@@ -121,7 +122,7 @@ async function resumerFormes(cles: string[], filtre: FiltreDico = "tout"): Promi
     for (const b of brutes) {
         const v = parId.get(b.id)
         if (!v) continue
-        if (!correspondAuFiltre({ type: v.lemme.type as TypeTerme, contexte: v.lemme.contexte }, filtre)) continue
+        if (!correspondAuFiltre({ type: v.lemme.type as TypeTerme, contexte: v.lemme.contexte, themes: v.lemme.themes.map((t) => t.themeSlug) }, filtre)) continue
         titres.set(b.cle, [...(titres.get(b.cle) ?? []), b.titre])
 
         const { sources, villages } = temoinsDe(v.temoignages)

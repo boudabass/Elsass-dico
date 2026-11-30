@@ -118,6 +118,12 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   « publicly available »). Les scripts locaux qui touchent la base
   (`deriver.mts`, `importer-*.mts`, `exporter-contributions.mts`, mesures en
   lecture) exigent que John le rouvre le temps du script, puis le referme.
+- **Migration générée par une commande qui charge dotenv** (30/11) : la sortie
+  « ◇ injected env … » finit dans `migration.sql`, Postgres refuse le fichier,
+  le conteneur de dev boucle en 503, et la ligne d'échec dans
+  `_prisma_migrations` bloque ensuite tout `migrate deploy` (P3009), main
+  compris (même base). Relire le fichier avant commit ; réparer par
+  `prisma migrate resolve --rolled-back <nom>` (port 5444).
 - **Référencement** (30/11) : `robots.ts` ferme tout sur un hôte autre que la
   production (dev), `sitemap.ts` liste l'accueil puis les fiches publiques,
   adresses de production (`lib/site.ts`). Ne pas indexer dev.
@@ -169,10 +175,14 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   `scripts/supprimer-membre.mts` (anonymise, puis supprimer le compte Odoo).
 - Coolify via MCP : lecture seule.
 
-## État au 07/11/2026
+## État au 30/11/2026
 
 - Toutes les étapes de la refonte sont faites (dérivation, session, fiches
   publiques, admin, carte, contribution, jeu, deux sens).
+- **Thèmes** (« Parcourir par thème », `/themes`) : en ligne sur dev depuis le
+  30/11, base remplie (12 114 lignes sur 19 thèmes, 12 109 mots classés). Pas
+  encore sur main. Le bloc « Thèmes signalés » de l'admin ne s'affiche qu'avec
+  un signalement : pas encore vu à l'écran. Journal du 30/11 pour le détail.
 - **Lancement public fait** : annonce et pub depuis le 26/10, défi sur les
   réseaux depuis le 28/10 (`MET_DEFI_DICO_HEBDO`, dimanche et mercredi à
   17 h). Au 04/11 : 15 membres, 6 abonnés aux notifications.

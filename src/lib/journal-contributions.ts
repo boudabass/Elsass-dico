@@ -37,10 +37,17 @@ export const TYPES_MODERATION_JOURNAL = [
  *  et `forme` sont vides, `nouveauContexte` dit le contexte après le geste. */
 export const TYPES_CATEGORIE_JOURNAL = ["categorie_insulte_retiree"] as const
 
+/** Les thèmes (30/11/2026), à la suite des catégories. Un signalement d'un membre
+ *  (`theme_signale`) est anonyme dans le journal : `acteurId` ne sort pas. `theme_retire`
+ *  et `theme_garde` sont les gestes de l'admin sur un thème signalé. Chaque ligne porte
+ *  l'id de sa ligne en base, ce qui rend le rejeu idempotent. */
+export const TYPES_THEME_JOURNAL = ["theme_signale", "theme_retire", "theme_garde"] as const
+
 export type TypeLigneJournal =
     | (typeof TYPES_EVENEMENT_JOURNAL)[number]
     | (typeof TYPES_MODERATION_JOURNAL)[number]
     | (typeof TYPES_CATEGORIE_JOURNAL)[number]
+    | (typeof TYPES_THEME_JOURNAL)[number]
 
 /** Une ligne du fichier : anonyme (aucun membre), en clés naturelles.
  *
@@ -70,6 +77,8 @@ export interface LigneJournal {
     /** Seulement pour `categorie_insulte_retiree` : le contexte du mot APRÈS le geste
      *  (`lemme.contexte` donne celui d'AVANT). */
     nouveauContexte?: string
+    /** Seulement pour les lignes de thème : le slug du thème (`animaux`, …). */
+    theme?: string
 }
 
 export async function lignesDuJournal(prisma: PrismaClient): Promise<LigneJournal[]> {
@@ -169,7 +178,50 @@ export async function lignesDuJournal(prisma: PrismaClient): Promise<LigneJourna
         nouveauContexte: c.nouveauContexte,
     }))
 
-    return [...lignesEvenements, ...lignesModeration, ...lignesCategorie]
+    // Les thèmes, à la suite. Signalements et gestes ensemble, dans l'ordre où ils
+    // ont eu lieu : le rejeu d'un `theme_garde` ne ferme que les signalements qui le
+    // précèdent dans le fichier, comme en direct.
+    const signalements = await prisma.signalementTheme.findMany({
+        select: {
+            id: true, le: true, themeSlug: true,
+            lemme: { select: { cle: true, contexte: true, type: true, francais: true, parMembre: true } },
+        },
+    })
+    const gestes = await prisma.gesteTheme.findMany({
+        select: {
+            id: true, type: true, le: true, themeSlug: true,
+            lemme: { select: { cle: true, contexte: true, type: true, francais: true, parMembre: true } },
+        },
+    })
+    const enOrdre = [
+        ...signalements.map((s) => ({
+            le: s.le, id: s.id,
+            ligne: { id: s.id, type: "theme_signale" as const, lemme: s.lemme, theme: s.themeSlug },
+        })),
+        ...gestes.map((g) => ({
+            le: g.le, id: g.id,
+            ligne: { id: g.id, type: g.type === "retire" ? "theme_retire" as const : "theme_garde" as const, lemme: g.lemme, theme: g.themeSlug },
+        })),
+    ].sort((a, b) => a.le.getTime() - b.le.getTime() || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))
+
+    const lignesTheme: LigneJournal[] = enOrdre.map(({ le, ligne }) => ({
+        id: ligne.id,
+        type: ligne.type,
+        jour: le.toISOString().slice(0, 10),
+        lemme: {
+            cle: ligne.lemme.cle, contexte: ligne.lemme.contexte, type: ligne.lemme.type,
+            ...(ligne.lemme.parMembre ? { francais: ligne.lemme.francais, parMembre: true as const } : {}),
+        },
+        cleForme: "",
+        forme: "",
+        temoignageId: null,
+        commune: null,
+        ancienneForme: null,
+        nouvelleForme: null,
+        theme: ligne.theme,
+    }))
+
+    return [...lignesEvenements, ...lignesModeration, ...lignesCategorie, ...lignesTheme]
 }
 
 /** Le contenu exact du fichier. Trié et stable : deux exports sans nouveau

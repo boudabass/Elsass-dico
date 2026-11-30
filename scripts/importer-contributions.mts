@@ -45,6 +45,7 @@ import {
     TYPES_CATEGORIE_JOURNAL,
     TYPES_EVENEMENT_JOURNAL,
     TYPES_MODERATION_JOURNAL,
+    TYPES_THEME_JOURNAL,
     type LigneJournal,
 } from "./lib/journal.mts"
 
@@ -60,6 +61,7 @@ if (!existsSync(FICHIER_JOURNAL)) {
 const TYPES_EVENEMENT = new Set<string>(TYPES_EVENEMENT_JOURNAL)
 const TYPES_MODERATION = new Set<string>(TYPES_MODERATION_JOURNAL)
 const TYPES_CATEGORIE = new Set<string>(TYPES_CATEGORIE_JOURNAL)
+const TYPES_THEME = new Set<string>(TYPES_THEME_JOURNAL)
 
 const lignesLues: LigneJournal[] = readFileSync(FICHIER_JOURNAL, "utf-8")
     .split("\n").filter((l) => l.trim()).map((l) => JSON.parse(l))
@@ -67,11 +69,13 @@ const lignes = lignesLues.filter((l) => TYPES_EVENEMENT.has(l.type) || TYPES_MOD
 // Le retrait de la catégorie « insulte » (07/11/2026) : il ne porte pas de forme.
 // Il vise le mot sous son contexte FINAL, pour que le mot se recrée une seule fois.
 const categories = lignesLues.filter((l) => TYPES_CATEGORIE.has(l.type))
+// Les thèmes (30/11/2026) : signalements et gestes de l'admin, rejoués plus bas.
+const themes = lignesLues.filter((l) => TYPES_THEME.has(l.type))
 const lignesMot: LigneJournal[] = [
     ...lignes,
     ...categories.map((c) => ({ ...c, lemme: { ...c.lemme, contexte: c.nouveauContexte ?? "" } })),
 ]
-const typesInconnus = lignesLues.length - lignes.length - categories.length
+const typesInconnus = lignesLues.length - lignes.length - categories.length - themes.length
 
 const prisma = ouvrirBase()
 const SEP = "\u0000"
@@ -216,6 +220,41 @@ await parLots(categories, 1000, async (lot) => {
     categoriesRetirees += r.count
 })
 
+// --- Thèmes (30/11/2026) : signalements, puis gestes de l'admin, dans l'ordre du fichier ---
+// Un signalement est recréé sous l'id de sa ligne, anonyme : le journal ne dit pas qui.
+// Un geste ferme les signalements qui le précèdent dans le fichier, comme en direct, et
+// `theme_retire` retire le thème du mot. Chaque geste garde l'id de sa ligne : un rejeu
+// ne double rien. Séquentiel exprès : l'ordre compte.
+let themesSignales = 0
+let themesGeres = 0
+const themesIntrouvables: string[] = []
+for (const t of themes) {
+    const lemmeId = lemmes.get([t.lemme.cle, t.lemme.contexte, t.lemme.type].join(SEP))
+    if (!lemmeId || !t.theme) { themesIntrouvables.push(t.id); continue }
+    const quand = date(t)
+    if (t.type === "theme_signale") {
+        const r = await prisma.signalementTheme.createMany({
+            data: [{ id: t.id, lemmeId, themeSlug: t.theme, le: quand }], skipDuplicates: true,
+        })
+        themesSignales += r.count
+        continue
+    }
+    if (t.type === "theme_retire") {
+        await prisma.lemmeTheme.deleteMany({ where: { lemmeId, themeSlug: t.theme } })
+    }
+    await prisma.signalementTheme.updateMany({
+        where: { lemmeId, themeSlug: t.theme, traiteLe: null }, data: { traiteLe: quand },
+    })
+    const r = await prisma.gesteTheme.createMany({
+        data: [{
+            id: t.id, type: t.type === "theme_retire" ? "retire" : "garde",
+            lemmeId, themeSlug: t.theme, le: quand,
+        }],
+        skipDuplicates: true,
+    })
+    themesGeres += r.count
+}
+
 const etatDesFormes = new Map<string, { masquee?: boolean; valideeDefiLe?: Date | null }>()
 for (const l of moderations) {
     const id = varianteDe(l)!
@@ -240,7 +279,10 @@ console.log(`  événements créés          ${evenementsCrees}\t(${evenements.l
 console.log(`  gestes de l'admin créés   ${moderationsCreees}\t(${moderations.length} rejouables)`)
 console.log(`  formes remises à leur état  ${formesModerees}`)
 console.log(`  catégories insulte retirées ${categoriesRetirees}\t(${categories.length} dans le journal)`)
+console.log(`  signalements de thème      ${themesSignales}`)
+console.log(`  gestes de thème            ${themesGeres}\t(${themes.filter((t) => t.type !== "theme_signale").length} dans le journal)`)
 const manques = [
+    [themesIntrouvables.length, "geste(s) ou signalement(s) de thème sans mot retrouvé"],
     [lemmesIntrouvables.size, "lemme(s) introuvable(s)"],
     [variantesIntrouvables.size, "variante(s) de source introuvable(s)"],
     [communesIntrouvables.length, `village(s) introuvable(s) : ${communesIntrouvables.join(", ")}`],

@@ -1,5 +1,6 @@
 import type { MonVote } from "@/lib/contribution"
 import type { Sens } from "@/lib/sens"
+import { estUnSlugDeTheme } from "@/lib/themes"
 
 // Longueur maximale d'un terme libre envoyé à une recherche (audit du 11/10/2026).
 // Au-delà, la requête ne part pas en base : une chaîne de plusieurs milliers de
@@ -41,9 +42,23 @@ export function estTypeTermeValide(valeur: string): valeur is TypeTerme {
 // src/lib/filtre-dico-serveur.ts) doivent dire EXACTEMENT la même chose.
 
 export const FILTRES_DICO = ['tout', 'mot', 'expression', 'insulte', 'toponyme', 'prenom'] as const
-export type FiltreDico = typeof FILTRES_DICO[number]
+export type FiltreTypeDico = typeof FILTRES_DICO[number]
 
-export const LIBELLES_FILTRE_DICO: Record<FiltreDico, string> = {
+// --- Filtre par thème (30/11/2026) ----------------------------------------
+//
+// Un thème remplace le type dans la même valeur d'URL : `filtre=theme:animaux`.
+// Un seul filtre à la fois, comme pour les types. Un slug inconnu retombe sur « tout ».
+// Le prédicat `correspondAuFiltre()` et `conditionFiltre()` (filtre-dico-serveur.ts)
+// testent la même chose : `lemme.themes` (les slugs) d'un côté, `lemme_themes` de l'autre.
+export const PREFIXE_THEME = 'theme:'
+export type FiltreDico = FiltreTypeDico | `${typeof PREFIXE_THEME}${string}`
+
+/** Le slug du thème si le filtre en est un, sinon null. */
+export function themeDuFiltre(filtre: FiltreDico): string | null {
+    return filtre.startsWith(PREFIXE_THEME) ? filtre.slice(PREFIXE_THEME.length) : null
+}
+
+export const LIBELLES_FILTRE_DICO: Record<FiltreTypeDico, string> = {
     tout: 'Tout',
     mot: 'Mots',
     expression: 'Expressions',
@@ -55,11 +70,19 @@ export const LIBELLES_FILTRE_DICO: Record<FiltreDico, string> = {
 /** Une valeur d'URL inconnue ou absente retombe sur « tout » : un lien trafiqué
  *  ne doit ni casser l'écran ni filtrer sur une valeur qui n'existe pas. */
 export function lireFiltre(valeur: string | null | undefined): FiltreDico {
-    return (FILTRES_DICO as readonly string[]).includes(valeur ?? '') ? (valeur as FiltreDico) : 'tout'
+    if ((FILTRES_DICO as readonly string[]).includes(valeur ?? '')) return valeur as FiltreTypeDico
+    const slug = valeur?.startsWith(PREFIXE_THEME) ? valeur.slice(PREFIXE_THEME.length) : null
+    return slug !== null && estUnSlugDeTheme(slug) ? (valeur as FiltreDico) : 'tout'
 }
 
-export function correspondAuFiltre(lemme: { type: TypeTerme; contexte: string }, filtre: FiltreDico): boolean {
+/** `themes` : les slugs des thèmes du mot. Absent, il vaut « aucun thème ». */
+export function correspondAuFiltre(
+    lemme: { type: TypeTerme; contexte: string; themes?: readonly string[] },
+    filtre: FiltreDico,
+): boolean {
     if (filtre === 'tout') return true
+    const theme = themeDuFiltre(filtre)
+    if (theme !== null) return (lemme.themes ?? []).includes(theme)
     if (filtre === 'insulte') return lemme.contexte === 'insulte'
     return lemme.type === filtre
 }
@@ -73,7 +96,7 @@ export interface UniteAffichee {
 }
 
 const UNITE_FR_MOT: UniteAffichee = { un: 'mot', pl: 'mots', aucun: 'Aucun mot' }
-const UNITES_FR: Record<FiltreDico, UniteAffichee> = {
+const UNITES_FR: Record<FiltreTypeDico, UniteAffichee> = {
     tout: UNITE_FR_MOT,
     mot: UNITE_FR_MOT,
     expression: { un: 'expression', pl: 'expressions', aucun: 'Aucune expression' },
@@ -83,7 +106,7 @@ const UNITES_FR: Record<FiltreDico, UniteAffichee> = {
 }
 
 const UNITE_ALS_MOT: UniteAffichee = { un: 'mot alsacien', pl: 'mots alsaciens', aucun: 'Aucun mot alsacien' }
-const UNITES_ALS: Record<FiltreDico, UniteAffichee> = {
+const UNITES_ALS: Record<FiltreTypeDico, UniteAffichee> = {
     tout: UNITE_ALS_MOT,
     mot: UNITE_ALS_MOT,
     expression: { un: 'expression alsacienne', pl: 'expressions alsaciennes', aucun: 'Aucune expression alsacienne' },
@@ -92,8 +115,12 @@ const UNITES_ALS: Record<FiltreDico, UniteAffichee> = {
     prenom: { un: 'prénom alsacien', pl: 'prénoms alsaciens', aucun: 'Aucun prénom alsacien' },
 }
 
+const UNITE_FR_THEME: UniteAffichee = { un: 'mot', pl: 'mots', aucun: 'Aucun mot dans ce thème' }
+const UNITE_ALS_THEME: UniteAffichee = { un: 'mot alsacien', pl: 'mots alsaciens', aucun: 'Aucun mot alsacien dans ce thème' }
+
 export function uniteFiltre(filtre: FiltreDico, sens: Sens): UniteAffichee {
-    return sens === 'als' ? UNITES_ALS[filtre] : UNITES_FR[filtre]
+    if (themeDuFiltre(filtre) !== null) return sens === 'als' ? UNITE_ALS_THEME : UNITE_FR_THEME
+    return sens === 'als' ? UNITES_ALS[filtre as FiltreTypeDico] : UNITES_FR[filtre as FiltreTypeDico]
 }
 
 // --- Ce qui fonde une forme --------------------------------------------------
@@ -248,6 +275,8 @@ export interface LemmeDetaille {
     /** Un toponyme EST une commune : la fiche du mot et la page du village
      *  sont deux vues de la même chose. */
     commune: { id: number; nom: string; slug: string; departement: string } | null
+    /** Les thèmes du mot (0 à 2), dans l'ordre de l'écran. Jamais un village ni un prénom. */
+    themes: { slug: string; nom: string }[]
     variantes: VarianteDetaillee[]
 }
 

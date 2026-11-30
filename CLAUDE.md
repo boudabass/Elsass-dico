@@ -118,6 +118,12 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   « publicly available »). Les scripts locaux qui touchent la base
   (`deriver.mts`, `importer-*.mts`, `exporter-contributions.mts`, mesures en
   lecture) exigent que John le rouvre le temps du script, puis le referme.
+- **Migration générée par une commande qui charge dotenv** (30/11) : la sortie
+  « ◇ injected env … » finit dans `migration.sql`, Postgres refuse le fichier,
+  le conteneur de dev boucle en 503, et la ligne d'échec dans
+  `_prisma_migrations` bloque ensuite tout `migrate deploy` (P3009), main
+  compris (même base). Relire le fichier avant commit ; réparer par
+  `prisma migrate resolve --rolled-back <nom>` (port 5444).
 - **Référencement** (30/11) : `robots.ts` ferme tout sur un hôte autre que la
   production (dev), `sitemap.ts` liste l'accueil puis les fiches publiques,
   adresses de production (`lib/site.ts`). Ne pas indexer dev.

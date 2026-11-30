@@ -2456,7 +2456,7 @@
 {"cle": "blafard", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "blague", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "blague", "contexte": "(la)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
-{"cle": "blague plaisante", "contexte": "(la)", "type": "expression", "themes": ["caractere-et-sentiments"], "origine": "ia"}
+{"cle": "blague plaisante", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "blague à tabac", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "blagueur", "contexte": "(le)", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "blair", "contexte": "(le)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
@@ -2479,7 +2479,7 @@
 {"cle": "blasphémer", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
 {"cle": "blasé", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "blatte", "contexte": "(la)", "type": "mot", "themes": ["animaux"], "origine": "ia"}
-{"cle": "bled", "contexte": "(le)", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
+{"cle": "bled", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "blennorragie", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "blessure", "contexte": "(la)", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "blessure de couteau", "contexte": "(la)", "type": "expression", "themes": ["corps-et-sante"], "origine": "ia"}
@@ -2534,7 +2534,7 @@
 {"cle": "bogue", "contexte": "(le)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "bohrium", "contexte": "Chimie ; Métallurgie", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "bohémien", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "boire", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
+{"cle": "boire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "boire", "contexte": "(qui se laisse)", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "boire un alcool blanc", "contexte": "", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "boire à petits coups", "contexte": "", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
@@ -7833,7 +7833,7 @@
 {"cle": "enchères", "contexte": "(les)", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "enchérir", "contexte": "", "type": "mot", "themes": ["argent-et-commerce"], "origine": "ia"}
 {"cle": "enclave", "contexte": "(l')", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
-{"cle": "enclencher", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
+{"cle": "enclencher", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "enclencher une vitesse", "contexte": "", "type": "expression", "themes": ["transport"], "origine": "ia"}
 {"cle": "enclin", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "enclore", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
@@ -16326,7 +16326,7 @@
 {"cle": "personnellement", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "personnifier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "perspective", "contexte": "(la)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "perspective aérienne", "contexte": "(la)", "type": "expression", "themes": ["transport"], "origine": "ia"}
+{"cle": "perspective aérienne", "contexte": "(la)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "perspectives d'avenir", "contexte": "(les)", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "perspicace", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "persuader", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -24500,7 +24500,7 @@
 {"cle": "étape", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "état", "contexte": "(l')", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "état atmosphérique", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
-{"cle": "état civil", "contexte": "(l')", "type": "expression", "themes": ["argent-et-commerce"], "origine": "ia"}
+{"cle": "état civil", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "état d'esprit", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "état d'origine", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "état d'urgence", "contexte": "(l')", "type": "expression", "themes": [], "origine": "ia"}

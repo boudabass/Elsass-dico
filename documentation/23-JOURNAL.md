@@ -3835,3 +3835,9 @@ jeton long, sans détour). **Ne pas remettre le détour de renouvellement.**
   - **Décision de John (30/11), transmise par la session World** : **pas de pages publiques par mot**. Le dictionnaire reste réservé aux membres : John veut que les gens créent un compte, c'est bénéfique pour The Elsassisch à tous les niveaux. Ne plus le reproposer comme levier de référencement.
   - Le lien de `theelsassisch.com/univers` pointe maintenant vers l'accueil du Dico (avant : `/login`), corrigé par John.
   - En attente du feu vert de John : données structurées (WebSite + Organization sur l'accueil, DefinedTerm sur villages et prénoms ; pas de SearchAction, la recherche exige un compte).
+
+- **Données structurées (30/11/2026, feu vert de John)** :
+  - `components/donnees-structurees.tsx` : un bloc `application/ld+json`, `<` échappé. Bloc de données non exécuté : la CSP ne s'y applique pas, pas de nonce.
+  - **Accueil** : `WebSite` (Elsass Dico, « Dictionnaire alsacien-français », `fr` et `gsw`) publié par l'`Organization` The Elsassisch (logo `icone-512.png`). **Pas de `SearchAction`** : la recherche exige un compte.
+  - **Village** : `Place` (nom français, noms alsaciens en `alternateName`, département en `containedInPlace`). **Prénom** : `DefinedTerm` dans le `DefinedTermSet` Elsass Dico.
+  - Posé **sans compte seulement** : un membre connecté charge aussi les textes de membres, Google ne voit que les formes publiques. Vérifié sur dev : accueil, Altenheim (« Àltene ») et Marie (5 formes), chaque nom présent dans le bloc l'est aussi à l'écran.

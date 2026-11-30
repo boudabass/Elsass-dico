@@ -118,6 +118,9 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   « publicly available »). Les scripts locaux qui touchent la base
   (`deriver.mts`, `importer-*.mts`, `exporter-contributions.mts`, mesures en
   lecture) exigent que John le rouvre le temps du script, puis le referme.
+- **Référencement** (30/11) : `robots.ts` ferme tout sur un hôte autre que la
+  production (dev), `sitemap.ts` liste l'accueil puis les fiches publiques,
+  adresses de production (`lib/site.ts`). Ne pas indexer dev.
 - Le middleware renvoie 307 sur **toute** route sans session, même inexistante :
   un 307 ne prouve pas qu'une page est déployée.
 - Un fichier de `public/` lu sans cookie (`sw.js`, `webmanifest`, `topojson`)
@@ -215,7 +218,9 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   rendue statique perdrait son JavaScript.
 - **Export des contributions automatique** : workflow N8N
   `OP_EXPORT_CONTRIBUTIONS_DICO` actif (4 h), watch paths Coolify de dev
-  `**` + `!data/contributions/**`. Constaté le 04/11 : 3 commits `data:`
+  `**`, `!data/contributions/**`, `!documentation/**`, `!*.md` (les deux derniers
+  ajoutés par John le 07/11 : un push de doc seule ne redéploie plus dev, vérifié
+  avec 0c35f21). Constaté le 04/11 : 3 commits `data:`
   depuis le 29/10, aucun déploiement de dev derrière.
 - Base : ~26 540 lemmes, 42 563 variantes (dont 863 insultes de la source
   `dj_fabz`, intégrées le 09/10), 148 prénoms (source `projet_babel`
@@ -227,7 +232,7 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
 - **Page Contributions** (`/admin/contributions`, 04/11) : textes nouveaux,
   corrections et gestes de John, sans les votes. Masquer et réafficher,
   valider et annuler, chaque geste dans `moderations`, rejoué par le journal.
-  Vue par défaut « À décider » (07/11) : une carte par mot, seules les formes à décider, sans filtres.
+  Vue par défaut « À décider » (07/11, PR #115) : une carte par mot, seules les formes à décider, sans filtres.
   **Qui voit quoi** : tout passe par `lib/visibilite-serveur.ts`. Dictionnaire
   (connectés) = non masquée. Sans compte = non masquée et (de source ou
   validée). **Tirage du défi = sources seulement** (`formeSourceSql`) : une

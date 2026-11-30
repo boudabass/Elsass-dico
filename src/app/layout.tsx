@@ -9,6 +9,7 @@ import { LayoutWrapper } from "@/components/layout-wrapper";
 import { SensProvider } from "@/components/sens-provider";
 import { TiroirAccueil } from "@/components/tiroir-accueil";
 import { COOKIE_SENS, lireSens } from "@/lib/sens";
+import { URL_PRODUCTION } from "@/lib/site";
 import { marquerVu, sessionActuelle } from "@/lib/session-serveur";
 import { cookies } from "next/headers";
 
@@ -32,6 +33,9 @@ const azimut = localFont({
 });
 
 export const metadata: Metadata = {
+  // Les adresses relatives (canonique, images) se résolvent vers la production,
+  // y compris sur dev (30/11/2026).
+  metadataBase: new URL(URL_PRODUCTION),
   title: "Elsass Dico · Dictionnaire français-alsacien",
   description:
     "Le français-alsacien, village par village : tiré de sources écrites et des Alsaciens qui le parlent, jamais une traduction inventée. Un projet de The Elsassisch.",

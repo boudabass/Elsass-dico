@@ -5,10 +5,12 @@ import { redirect } from "next/navigation";
 import { motsVitrineAction } from "@/app/actions/accueil";
 import { RechercheAccueil } from "@/app/recherche-accueil";
 import { BadgeConfiance } from "@/components/badge-confiance";
+import { DonneesStructurees } from "@/components/donnees-structurees";
 import { chargerApercuAccueil, type ApercuCarte } from "@/lib/apercu-accueil";
 import { jourActuel, mancheOuverteDuJour, NB_MANCHES, numeroDefi } from "@/lib/jeu";
 import { sessionActuelle } from "@/lib/session-serveur";
 import { URL_INSCRIPTION_ODOO } from "@/lib/odoo";
+import { URL_PRODUCTION } from "@/lib/site";
 
 // Présentation publique, sans compte (doc 20, étape 3 — 13/09/2026). Un
 // visiteur qui arrive depuis Google ou un post du défi doit comprendre ce
@@ -55,6 +57,30 @@ export default async function AccueilPubliquePage() {
 
   return (
     <div className="min-h-ecran bg-background">
+      {/* Pas de SearchAction : la recherche exige un compte. */}
+      <DonneesStructurees
+        donnees={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": `${URL_PRODUCTION}/#site`,
+              name: "Elsass Dico",
+              alternateName: "Dictionnaire alsacien-français",
+              url: `${URL_PRODUCTION}/`,
+              inLanguage: ["fr", "gsw"],
+              publisher: { "@id": "https://www.theelsassisch.com/#organisation" },
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.theelsassisch.com/#organisation",
+              name: "The Elsassisch",
+              url: "https://www.theelsassisch.com/",
+              logo: `${URL_PRODUCTION}/icones/icone-512.png`,
+            },
+          ],
+        }}
+      />
       <header className="mx-auto flex w-full max-w-5xl items-center justify-between px-6 py-6 sm:px-10">
         <span className="font-display text-xl text-marque-rouge-texte">Elsass Dico</span>
         <Link

@@ -2,10 +2,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { CarteVariante } from "@/components/carte-variante";
+import { DonneesStructurees } from "@/components/donnees-structurees";
 import { FichePublique, InvitationPublique } from "@/components/fiche-publique";
 import { estConnecte } from "@/lib/session-serveur";
 import { chargerVillage, slugsVillagesAttestes } from "@/lib/villages";
 import { LIBELLES_DEPARTEMENT } from "@/lib/dictionnaire";
+import { URL_PRODUCTION } from "@/lib/site";
 
 // Fiche publique d'un village (doc 20, étape 3). Un toponyme EST une commune :
 // cette page n'est pas un second modèle, c'est le lemme rattaché à la commune
@@ -73,6 +75,20 @@ export default async function VillagePage({
 
   return (
     <FichePublique className="space-y-6" retour={retour}>
+      {/* Sans compte seulement : les formes chargées sont alors les formes
+          publiques, celles que Google voit. */}
+      {!connecte && (
+        <DonneesStructurees
+          donnees={{
+            "@context": "https://schema.org",
+            "@type": "Place",
+            name: village.nom,
+            ...(nbFormes ? { alternateName: village.lemme!.variantes.map((v) => v.forme) } : {}),
+            url: `${URL_PRODUCTION}/village/${village.slug}`,
+            containedInPlace: { "@type": "AdministrativeArea", name: departement },
+          }}
+        />
+      )}
       <header className="space-y-1">
         <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
           {departement}

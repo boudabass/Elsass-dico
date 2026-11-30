@@ -5,8 +5,6 @@
 -- Les 19 thèmes sont semés ici, avec le même slug que celui de l'URL
 -- `/themes/[slug]`. Un mot n'en prend jamais plus de deux (importer-themes.mts).
 
-◇ injected env (7) from .env.local // tip: ⌘ suppress logs { quiet: true }
-◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
 -- CreateEnum
 CREATE TYPE "origine_theme" AS ENUM ('source', 'ia', 'admin');
 

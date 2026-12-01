@@ -180,8 +180,10 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
 - Toutes les étapes de la refonte sont faites (dérivation, session, fiches
   publiques, admin, carte, contribution, jeu, deux sens).
 - **Thèmes** (« Parcourir par thème », `/themes`) : en ligne sur dev depuis le
-  30/11, base remplie (12 114 lignes sur 19 thèmes, 12 109 mots classés). Pas
-  encore sur main. Le bloc « Thèmes signalés » de l'admin ne s'affiche qu'avec
+  30/11, base remplie (12 114 lignes sur 19 thèmes, 12 109 mots classés).
+  **En production** : PR #118, merge `528bd90`, 30/11. Accès : liste « Par
+  thème… » et lien « Parcourir par thème » en haut du Dictionnaire, **pas dans
+  le menu** : John l'a cherché là. Le bloc « Thèmes signalés » de l'admin ne s'affiche qu'avec
   un signalement : pas encore vu à l'écran. Journal du 30/11 pour le détail.
 - **Lancement public fait** : annonce et pub depuis le 26/10, défi sur les
   réseaux depuis le 28/10 (`MET_DEFI_DICO_HEBDO`, dimanche et mercredi à
@@ -269,11 +271,14 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   un défi** (écarté par John). Rien à faire dans le Dico ; John a choisi le 04/11 (173 oui, 68 non) dans
   `documentation/insultes-inventaire/a-choisir.csv` (241 publiables sur 662,
   les autres n'ont qu'un mot à mot).
-- **Prochaine session** : rien d'imposé. Les sources faibles s'intègrent
-  comme `culture_alsace` (décision de John du 09/10), sans démarche préalable.
-- **Thèmes classés par IA** (décision de John, 16/10) : pilote de 300 mots
-  mis de côté, rien en base (`documentation/themes-pilote/`). L'IA ne lit
-  que le français. Reste à choisir la validation avant les 26 000 mots.
+- **Prochaine session (au 01/12)** : 1) « Thèmes » dans le menu : proposé à
+  John, ajout dans le menu de gauche sur ordinateur et lien gardé en haut du
+  Dictionnaire sur téléphone (5 onglets au plus), ou remplacer un onglet ; pas
+  encore tranché. 2) Nouvelles sources, avec leurs thèmes : OLCA (lexiques,
+  Strasbourg et Mulhouse, audio), Ledermann (Wayback), Elsadico, Sprischworter
+  (135 proverbes), Alsatext Mulhouse. **John décide seul des droits : n'en
+  jamais parler.** Les Drèckworter doublent `dj_fabz` : ne pas les compter
+  comme 2e source. 3) Réinspecter l'accueil dans Search Console vers le 14/12.
 - **Ouvert, plus long terme** : faire venir des locuteurs, mesure de
   convergence, aire du 57, attribution de la police Azimut (John), seuil
   « proche » de la contribution (≤ 2 lettres et ≤ 25 %).

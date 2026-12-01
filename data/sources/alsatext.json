@@ -1,0 +1,24 @@
+{
+  "code": "alsatext",
+  "nom": "alsatext, ressources linguistiques pour l'alsacien de la région de Mulhouse",
+  "url": "https://www.alsatext.eu/",
+  "type": "site",
+  "annee": null,
+  "licence": "CC BY-SA 4.0, attribution : alsatext",
+  "fiabilite": 3,
+  "notes": "Page Explications techniques : « Le contenu de ce site alsatext.eu est publié sous licence CC BY-SA 4.0 — attribution : alsatext ».\n\nSite alsatext.eu. Attribution affichée : « alsatext », sans nom de personne. Le site présente son lexique comme une collecte de mots de l'alsacien de la région de Mulhouse, écrite en ORTHAL. Les formes sont reprises telles quelles, sans recadrage.\n\nFiabilité 3 : un auteur déclare son propre corpus (« original corpus created by the author », dans la fiche du jeu de données alsatext68/gsw-FR_mulhouse_corpus sur Hugging Face, vers laquelle renvoie la page Explications techniques) mais ne se nomme pas. Entre 3 (auteur nommé) et 4 (sans provenance) : 3 retenu, parce que la provenance est déclarée.\n\nÉchelle de fiabilité (aucune grille écrite avant le 01/12/2026 ; reprise de la note de dj_fabz) : 1 = ouvrage de référence ; 2 = dictionnaire en ligne édité ou collaboratif ; 3 = site d'un auteur nommé ; 4 = page anonyme, sans provenance. Le champ ne sert qu'à l'affichage de /admin/sources : il n'entre dans aucun compte ni badge.",
+  "rubriques": [
+    {
+      "cle": "dictionnaire",
+      "libelle": "Dictionnaire alsacien de la région de Mulhouse (fichier alsatext_dict.xml)",
+      "statut": "extrait",
+      "type_terme": "mot, expression",
+      "url": "https://www.alsatext.eu/alsatext_dict.xml",
+      "region": "haut_rhin",
+      "format_ligne": "<num>…</num><als>…</als><fr>…</fr><de>…</de><en>…</en><cat>…</cat>… , un <wort> par ligne",
+      "volumetrie": 2601,
+      "emplacement": "data/raw/alsatext/alsatext_dict.xml",
+      "notes": "Fichier généré le 2026-10-27. <nbr_mots> annonce 2602, le fichier contient 2601 <wort> (num 1 à 2601). Parseur scripts/extract/alsatext/dictionnaire.py, qui produit data/attestations/alsatext__dictionnaire.jsonl : 2587 attestations. 3 omis : num 1514 « Schwüegera (pej.) » (note dans l'alsacien), num 1986 Hartmanswiller et num 1995 Mulhouse (noms de commune que la source ne rattache à rien). « griller / brûler » donne deux attestations (2 599 couples). 12 doublons (même français, même alsacien, contexte vide) fusionnés en une attestation : 2 587. Le gardé est le premier dans l'ordre du fichier, le fusionné vient après : num 411 (adv_inter) gardé = num 432 (conj_sub) fusionné : wenn = quand ; num 704 (nom) gardé = num 705 (nom) fusionné : Feria = vacances ; num 1081 (nom) gardé = num 1082 (nom) fusionné : Kàrta = carte ; num 1526 (nom) gardé = num 1527 (nom) fusionné : Schìff = bateau ; num 427 (conj_sub) gardé = num 2061 (partikel) fusionné : doch = quand même ; num 425 (conj_coord) gardé = num 2069 (partikel) fusionné : àwer = mais ; num 2122 (pron_inter) gardé = num 2130 (pron_pers) fusionné : wàs = quoi ; num 414 (adv_inter) gardé = num 2139 (pron_relat) fusionné : wo = où ; num 2150 (vi) gardé = num 2322 (vt) fusionné : brenna = brûler ; num 2180 (vi) gardé = num 2388 (vt) fusionné : gwìnna = gagner ; num 2407 (vt) gardé = num 2408 (vt) fusionné : kàuifa = acheter ; num 2290 (vrp) gardé = num 2520 (vt) fusionné : traffa = rencontrer. Les parenthèses du français (« dedans (dans quelque chose) ») restent dans francais, verbatim ; contexte est vide partout. region = haut_rhin pour toutes les lignes, par l'intitulé du site. <de>, <en>, genre et conjugaison non repris. Rejeu : JSONL identique. Brut copié octet pour octet, sha256 ca05b59246ad12e5e1751ce0589a5397c5f2b5f8f7723957a32a4ad04ee83738."
+    }
+  ]
+}

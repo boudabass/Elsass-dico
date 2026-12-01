@@ -1,0 +1,24 @@
+{
+  "code": "olca",
+  "nom": "Office pour la langue et la culture d'Alsace (OLCA), lexiques thématiques",
+  "url": "https://www.olcalsace.org/fr/lexiques",
+  "type": "site",
+  "annee": null,
+  "licence": "Tous les droits de reproduction sont réservés",
+  "fiabilite": 1,
+  "notes": "Office pour la langue et la culture d'Alsace : lexiques thématiques français-alsacien, un par domaine, publiés en tableaux (une ligne par mot, forme du Bas-Rhin et forme du Haut-Rhin, chacune avec la ville de son auteur).\n\nFiabilité 1 : ouvrage de référence, lexiques édités par un office public et leurs auteurs nommés.\n\nÉchelle de fiabilité (aucune grille écrite avant le 01/12/2026 ; reprise de la note de dj_fabz) : 1 = ouvrage de référence ; 2 = dictionnaire en ligne édité ou collaboratif ; 3 = site d'un auteur nommé ; 4 = page anonyme, sans provenance. Le champ ne sert qu'à l'affichage de /admin/sources : il n'entre dans aucun compte ni badge.\n\nMention de l'OLCA, à citer selon ses mentions légales : « Ce document provient du site Internet propriété de l'Office pour la Langue et les Cultures d'Alsace et de Moselle. Les droits de reproduction sont réservés et strictement limités ».\n\nInstantanés : chaque page vient de la Wayback Machine, instantané le plus proche du 09/08/2026 ; les instantanés vont du 13/03/2026 au 10/10/2026 selon la page. L'URL exacte est dans manifest.tsv (data/raw/olca/), et chaque référence d'attestation renvoie à la page brute.\n\nLexiques sans tableau HTML, pages gardées dans data/raw : artisans et équitation (PDF seulement, omis, à traiter à part) ; médecine (aucun instantané Wayback, page non téléchargée) ; automobile (adresse de la page distincte, non téléchargée).\n\nAuteurs par lexique, tels que relevés sur les pages :\n- lexique_courses (17 pages) : Paul-André Befort et Léon Daul ; créé et édité en partenariat avec COOP Alsace.\n- lexique_vin (21 pages) : Paul-André Befort et Léon Daul.\n- lexique_biere (6 pages) : auteurs non relevés sur la page d'accueil du lexique.\n- lexique_elu (2 pages) : auteurs non relevés sur la page d'accueil du lexique.\n- lexique_foot (2 pages) : Claude Fuchs et la Commission Histoire et Culture de la Ligue d'Alsace de Football.\n- lexique_inspensable_2024 (7 pages) : auteurs non relevés sur la page d'accueil du lexique.\n- lexique_livre (10 pages) : traduction de Danielle Crévenat-Werner et Barbara Hossenfelder ; créé en partenariat avec la Bibliothèque départementale du Bas-Rhin et la Bibliothèque alsatique du Crédit Mutuel.\n- lexique_meteo_2024 (11 pages) : Météo France et ATMO Grand Est, avec le concours de Jean-Luc Hagenmuller, Yves Hauss, Joseph Kleinpeter et Adrien Fernique.\n- lexique_nature (10 pages) : Yves Bisch ; créé et édité en partenariat avec l'A. (mention tronquée sur la page).\n- lexique_peche (5 pages) : auteurs non relevés sur la page d'accueil du lexique.\n- lexique_petite_enfance (13 pages) : auteurs non relevés sur la page d'accueil du lexique.\n- lexique_pharmacie (9 pages) : Raymond Bitsch, avec la collaboration du Professeur Raymond Matzen.\n- lexique_velo (8 pages) : auteurs non relevés sur la page d'accueil du lexique.\n\nParseur scripts/extract/olca/lexiques.py : produit data/attestations/olca__lexiques.jsonl (7 657 attestations). Les villes des auteurs (ville de chaque forme) vont dans data/raw/olca/villes.jsonl, hors attestations : 5 villes distinctes (Mulhouse, Strasbourg, Herrlisheim, Guebwiller, Saint-Louis), 1 890 lignes sans ville. Doublons : 764, listés dans data/raw/olca/doublons.txt (gardé = fusionné). Omises : 3 titres de section (« noms utiles pour faire les courses (A-L) », (M-R), (S-Z)) et 1 entrée sans français (foot). Les phrases de dialogue sont gardées en expression (144). Une même forme dans les deux colonnes donne une seule attestation, region commun.",
+  "rubriques": [
+    {
+      "cle": "lexiques",
+      "libelle": "Lexiques thématiques, pages de tableaux HTML (13 lexiques avec tableau)",
+      "statut": "extrait",
+      "type_terme": "mot, expression",
+      "url": "https://www.olcalsace.org/fr/lexiques",
+      "format_ligne": "<tr class=\"odd|even\"> : français (txt-mot), forme Bas-Rhin + ville (bas-rhin), forme Haut-Rhin + ville (haut-rhin), page",
+      "volumetrie": 7657,
+      "emplacement": "data/raw/olca/lexique_<nom>/pNN.htm (13 lexiques avec tableau, plus artisans et équitation sans tableau) + manifest.tsv",
+      "notes": "Parseur scripts/extract/olca/lexiques.py ; rejeu identique. Voir les notes de la source pour les auteurs, les instantanés et les omissions."
+    }
+  ],
+  "inventaire_complet": false
+}

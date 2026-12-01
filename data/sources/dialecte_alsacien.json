@@ -1,0 +1,24 @@
+{
+  "code": "dialecte_alsacien",
+  "nom": "Le Dialecte Alsacien (dialecte.alsacien.free.fr)",
+  "url": "http://dialecte.alsacien.free.fr/",
+  "type": "site",
+  "annee": null,
+  "licence": "non précisée, site personnel",
+  "fiabilite": 4,
+  "notes": "Site personnel « Le Dialecte Alsacien ». Aucun auteur nommé : la page d'accueil dit seulement « J'habite Strasbourg, et l'Alsacien est ma langue maternelle ». Le site n'est plus en ligne ; la copie vient de la Wayback Machine (capture du 07/12/2006).\n\nLe même site porte une page « Drèckworter » (gros mots) qui double la source dj_fabz : elle n'est pas reprise et ne compte jamais comme une deuxième source.\n\nStrasbourg ne vaut que pour l'auteur : aucune région n'est donnée par proverbe, region reste absente.\n\nFiabilité 4 : page personnelle sans auteur nommé, et aucune provenance donnée pour les proverbes.\n\nÉchelle de fiabilité (aucune grille écrite avant le 01/12/2026 ; reprise de la note de dj_fabz) : 1 = ouvrage de référence ; 2 = dictionnaire en ligne édité ou collaboratif ; 3 = site d'un auteur nommé ; 4 = page anonyme, sans provenance. Le champ ne sert qu'à l'affichage de /admin/sources : il n'entre dans aucun compte ni badge.",
+  "miroir": "https://web.archive.org/web/20061207062353/http://dialecte.alsacien.free.fr/proverbe/index.php",
+  "rubriques": [
+    {
+      "cle": "proverbes",
+      "libelle": "Proverbes - Sprischworter",
+      "statut": "extrait",
+      "type_terme": "proverbe",
+      "url": "https://web.archive.org/web/20061207062353/http://dialecte.alsacien.free.fr/proverbe/index.php",
+      "format_ligne": "<alsacien> <I>(<français>)</I>, proverbes séparés par <P>",
+      "volumetrie": 136,
+      "emplacement": "data/raw/dialecte_alsacien/proverbes.htm",
+      "notes": "136 proverbes dans la page. Parseur scripts/extract/dialecte_alsacien/proverbes.py, qui produit data/attestations/dialecte_alsacien__proverbes.jsonl : 135 attestations. 1 omis : P103, le français s'interrompt dans la source (« (ce qui atteint le coeur d'une mère ne »). La référence donne le rang du proverbe (#P1 à #P136), la page tenant sur une ligne. Rejeu du parseur : JSONL identique. Brut téléchargé sans le bandeau de l'archive (id_), sha256 6b0e18396235e742879f037f43128a06b22d2609f3ebec3a7754ab8c8c8fa7df."
+    }
+  ]
+}

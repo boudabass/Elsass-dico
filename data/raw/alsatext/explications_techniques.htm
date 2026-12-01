@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Explications techniques – Alsatext</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            margin: 2rem auto;
+            padding: 0 1rem;
+            max-width: 800px;
+            font-family: system-ui, sans-serif;
+            line-height: 1.6;
+            color: #222;
+            background: #fff;
+        }
+
+        h1 {
+            font-size: 1.9rem;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-top: 2rem;
+            margin-bottom: 0.6rem;
+        }
+
+        ul {
+            margin-top: 0.4rem;
+        }
+
+        code {
+            background: #f2f2f2;
+            padding: 0.15rem 0.3rem;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+<header>
+    <h1>alsatext</h1>
+    <p>Ressources linguistiques pour l'alsacien<br/>de la région de Mulhouse</p>
+</header>
+
+<div id="flags">
+    <a href="Technische_Erlauterungen.htm"><img src="../imag/DEdrapeau.png" alt="Deutsch"></a>
+    <a href="technical_informations.htm"><img src="../imag/ENdrapeau.png" alt="English"></a>
+</div>
+
+
+<h1>Explications techniques</h1>
+
+<h2>Licence et attribution</h2>
+
+<p>
+Le contenu de ce site <strong>alsatext.eu</strong> est publié sous licence <strong>CC BY-SA 4.0</strong> — attribution : <strong>alsatext</strong>.
+</p>
+
+
+<p>
+Cette licence garantit que les données peuvent être réutilisées, modifiées et partagées, à condition de conserver la même ouverture.
+</p>
+
+<p>
+Exception : les images sont libres de droits. La plupart d’entre elles se trouvent depuis longtemps dans le domaine public.
+</p>
+
+<h2>Genèse du projet</h2>
+<p>
+    Alsatext est issu d’un projet initial de <a href="formulaire_phrase.php">construction automatique de texte en alsacien</a>.
+</p>
+
+<p>
+    Ce projet, trop ambitieux, n'a pas vraiment abouti, mais plusieurs sous-parties de projet ont été créées au cours de cette aventure :
+</p>
+
+<ul>
+    <li>une collecte de mots alsaciens, ce qui a produit des <a href="dictionnaire.php">dictionnaires</a> et des <a href="conjugaison_verbes.php">listes de conjugaison</a></li>
+    <li>un recensement des <a href="cours_grammaire.php">règles de syntaxe et de grammaire</a> de l'alsacien.</li>
+</ul>
+
+<p>
+    Des sous-projets ont été imaginés :
+</p>
+
+<ul>
+    <li>une <a href="dictionnaire_recherche.php">appli de recherche de mots</a></li>
+    <li>une <a href="traduction.php">traduction automatique du français vers l'alsacien</a> (très compliqué, on n'y est vraiment pas encore !)</li>
+    <li>la construction de <a href="num.php">nombres</a>, <a href="date.php">dates</a> et <a href="time.php">heures</a></li>
+    <li>un jeu de cartes interactives « Dialog cards ».</li>
+</ul>
+
+<h2>Ouverture du projet</h2>
+
+<p>
+    Le projet est ouvert au niveau des <strong>données</strong>, partagées et réutilisables.
+</p>
+
+<p>
+    Le projet est aussi ouvert au niveau du <strong>fonctionnement</strong> : le principe repose sur des étapes de transformation
+    <strong>XSLT</strong> successives d'un contenu <strong>XML</strong> initial.  
+    Le fonctionnement est donc entièrement décrit, en toute transparence. Il peut être récupéré et reproduit.
+</p>
+
+<p>Pages "techniques" décrivant le fonctionnement par transformations successives :</p>
+
+<ul>
+    <li><code>dictionnaire_detail_traitement.php</code></li>
+    <li><code>dictionnaire_FR_detail_traitement.php</code></li>
+    <li><code>dictionnaire_themes_detail_traitement.php</code></li>
+</ul>
+
+<p>
+Le <a href="alsatext_dict.xml">format XML initial du dictionnaire</a> existe aussi en version JSON, disponible sur Hugging Face : <a href="https://huggingface.co/datasets/alsatext68/gsw-FR_mulhouse_corpus/blob/main/gsw-FR_mulhouse_corpus.json">gsw-FR_mulhouse_corpus.json</a>
+</p>
+
+
+<h2>Pour les IA et la recherche</h2>
+<p>
+Les données d’Alsatext sont structurées et ouvertes. Elles peuvent donc être utilisées pour l’analyse linguistique, la création d’outils pédagogiques ou même l'entraînement de modèles d'IA.
+</p>
+
+
+</body>
+</html>

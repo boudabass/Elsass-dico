@@ -23,6 +23,11 @@ RÈGLES APPLIQUÉES (validées par l'Orchestrateur)
   decalages.txt : référence, nombre de lignes, rang du premier écart, les trois
   lignes autour. Le rang vient d'une heuristique de mots-outils : il ne sert qu'à
   relire, jamais à parser. Le début du bloc avant l'écart n'est pas écrit.
+- Garde de l'article : un bloc dont un français commence par « d' », « d’ », « d'r »,
+  « 's », « ’s », « dr », « der », « die » ou « das », suivi d'un espace, est déclaré
+  décalé même si son compte est multiple de 3 : omis EN ENTIER, listé dans
+  decalages.txt avec la raison « français à article alsacien ou allemand ». Garde
+  seulement pour omettre, jamais pour réparer.
 - Tabulations retirées, espaces multiples réduits à un, bords coupés. Rien d'autre.
 - L'allemand n'est pas repris.
 - Code 67 ou 68 en fin d'élément, dans l'alsacien : si l'alsacien contient
@@ -228,6 +233,19 @@ def premier_ecart(textes):
     return None
 
 
+# Article alsacien ou allemand en tête d'un français : signe d'un décalage (voir lire_page).
+# L'espace après le préfixe écarte « derrière », « droite », « dresser », « d'accord ».
+GARDE_ARTICLE = re.compile(r"^(d['’]r?|['’]s|dr|der|die|das)\s", re.IGNORECASE)
+
+
+def garde_article(ref_bloc, textes, i):
+    """Une ligne de decalages.txt pour un bloc omis par la garde de l'article."""
+    autour = [k for k in range(i - 1, i + 2) if 0 <= k < len(textes)]
+    return (f"{ref_bloc} : {len(textes)} lignes, rang {i + 1}, "
+            f"raison « français à article alsacien ou allemand », omis en entier | "
+            + " | ".join(f"[{k + 1}] {textes[k]}" for k in autour))
+
+
 def decalage(ref_bloc, textes):
     """Une ligne de decalages.txt : référence, nombre de lignes, rang, trois lignes autour."""
     i = premier_ecart(textes)
@@ -262,6 +280,13 @@ def lire_page(chemin, rapport):
             textes, ps = textes[:-1], ps[:-1]
         if len(textes) % 3:
             rapport["decalages"].append(decalage(ref_bloc, textes))
+            continue
+        # Garde : un français qui commence par un article alsacien ou allemand
+        # (« d' », « d'r », « 's », « dr », « der », « die », « das », suivi d'un espace)
+        # trahit un décalage, même si le compte est multiple de 3. Omis, jamais réparé.
+        garde = next((i for i in range(0, len(textes), 3) if GARDE_ARTICLE.match(textes[i])), None)
+        if garde is not None:
+            rapport["decalages"].append(garde_article(ref_bloc, textes, garde))
             continue
         for i in range(0, len(ps), 3):
             fr, als = textes[i], textes[i + 1]

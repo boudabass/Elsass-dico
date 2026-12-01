@@ -93,8 +93,8 @@
 {"cle": "accident vasculaire cérébral (avc)", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "accomoder", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "accords mets/vins", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
-{"cle": "accordéon", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "accordéoniste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "accordéon", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "accordéoniste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "accouchement", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "accouchement par le siège", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "accouchement par voie naturelle", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
@@ -1724,7 +1724,7 @@
 {"cle": "cormoran", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "corne", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "corneille", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
-{"cle": "cornemuse", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "cornemuse", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "cornichons", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "cornouiller mâle", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "cornouiller sanguin", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
@@ -1941,7 +1941,7 @@
 {"cle": "cyclotourisme", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "cygne", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "cylindres", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "cymbale", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "cymbale", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "cynorhodon", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "cynorrhodon ou gratte-cul", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "cystite", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
@@ -3076,7 +3076,7 @@
 {"cle": "guichet", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "guide", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "guimauve", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
-{"cle": "guitare", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "guitare", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "gun", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "guêpe", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "gynécologue", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
@@ -3402,8 +3402,8 @@
 {"cle": "institut météorologique", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "instituteur", "contexte": "", "type": "mot", "themes": ["ecole"], "origine": "ia"}
 {"cle": "institutrice", "contexte": "", "type": "mot", "themes": ["ecole"], "origine": "ia"}
-{"cle": "instrument", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "instrument de musique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "instrument", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "instrument de musique", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "intelligence", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intelligent", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "intempéries", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
@@ -3597,7 +3597,7 @@
 {"cle": "l'ablette", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "l'abricot", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "l'absinthe", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
-{"cle": "l'accordéon, l'accordéoniste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "l'accordéon, l'accordéoniste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "l'acier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "l'acteur, l'actrice", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "l'adolescent", "contexte": "", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
@@ -3781,7 +3781,7 @@
 {"cle": "l'ordinateur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "l'oreille, les oreilles", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "l'orge", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
-{"cle": "l'orgue, l'organiste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "l'orgue, l'organiste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "l'orme", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "l'orteil, les orteils", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "l'ortie", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
@@ -3872,7 +3872,7 @@
 {"cle": "la barbue", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "la bartavelle", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "la batterie de cuisine, le couvert", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
-{"cle": "la batterie, le batteur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "la batterie, le batteur", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "la baudroie", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "la bavette", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "la belette", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
@@ -3994,7 +3994,7 @@
 {"cle": "la cigogne", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "la citerne à lisier", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "la citronnelle", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
-{"cle": "la clarinette, le, la clarinettiste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "la clarinette, le, la clarinettiste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "la cloche à fromage", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "la clé", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "la clémentine", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
@@ -4012,7 +4012,7 @@
 {"cle": "la consistance", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "la console de jeu", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "la consultation", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
-{"cle": "la contrebasse, le contrebassiste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "la contrebasse, le contrebassiste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "la convalescence", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "la coquille", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "la coquille (noix, noisette)", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -4021,7 +4021,7 @@
 {"cle": "la corbeille à pain", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "la coriandre", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "la corneille", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
-{"cle": "la cornemuse, le joueur de cornemuse", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "la cornemuse, le joueur de cornemuse", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "la corydale", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "la cosse", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "la couche", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -4115,7 +4115,7 @@
 {"cle": "la fille, la fillette", "contexte": "", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
 {"cle": "la fièvre", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "la flaque", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
-{"cle": "la flûte...traversière", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "la flûte...traversière", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "la foi rend bienheureux", "contexte": "", "type": "proverbe", "themes": [], "origine": "ia"}
 {"cle": "la foire aux vins", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "la fonte des neiges", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
@@ -4172,7 +4172,7 @@
 {"cle": "la grosse caisse", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "la grossesse et la naissance", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "la grêle", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
-{"cle": "la guitare, le, la guitariste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "la guitare, le, la guitariste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "la guérison", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "la guêpe", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "la gymnastique", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
@@ -4181,7 +4181,7 @@
 {"cle": "la génisse", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "la haie, les haies", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "la hanche, les hanches", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
-{"cle": "la harpe, le harpiste, la harpiste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "la harpe, le harpiste, la harpiste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "la herse", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "la hotte", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "la jachère", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
@@ -4592,14 +4592,14 @@
 {"cle": "le ballon dirigeable", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "le ballon à air chaud (montgolfière)", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "le ballon, la nacelle", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
-{"cle": "le bandonéon", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "le bandonéon", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "le bar", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le barbeau", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le bas-rhin", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "le basilic", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "le basket-ball, le ballon de", "contexte": "", "type": "expression", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "le bassin", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le basson, le, la bassoniste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "le basson, le, la bassoniste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "le bateau", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "le beau temps", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "le beau-frère", "contexte": "", "type": "mot", "themes": ["famille-et-gens"], "origine": "ia"}
@@ -4740,7 +4740,7 @@
 {"cle": "le chat sauvage", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le chaton...du noisetier...du saule", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "le chausson, les chaussons", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
-{"cle": "le chef d' orchestre la musique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "le chef d' orchestre la musique", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "le chef vous propose aujourd’hui…", "contexte": "", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "le chef vous recommande aujourd’hui…", "contexte": "", "type": "expression", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "le chemin, les chemins de montagne", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -4766,7 +4766,7 @@
 {"cle": "le citron", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "le citron vert", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "le clapier à lapins", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
-{"cle": "le clavecin, le, la claveciniste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "le clavecin, le, la claveciniste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "le climat", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "le cloporte", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le clou", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
@@ -4983,7 +4983,7 @@
 {"cle": "le hareng", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le hareng saur", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le haut-rhin", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le hautbois, l'hauboïste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "le hautbois, l'hauboïste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "le hersage", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "le hibou", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le hockey sur glace...sur gazon", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
@@ -5202,7 +5202,7 @@
 {"cle": "le peublier", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "le phare", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "le phylloxera", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le piano, le, la pianiste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "le piano, le, la pianiste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "le pic vert", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le pic épeiche", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le pied", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
@@ -5352,7 +5352,7 @@
 {"cle": "le saumon", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "le sauna", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "le saxifrage", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
-{"cle": "le saxophone, le, la saxophoniste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "le saxophone, le, la saxophoniste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "le scieur, la scierie", "contexte": "", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "le scooter", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "le sculpteur", "contexte": "", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
@@ -5559,7 +5559,7 @@
 {"cle": "les couleurs", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "les couleurs du fromage", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "les couverts", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
-{"cle": "les cymbales", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "les cymbales", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "les cépages alsaciens", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "les céréales", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "les desserts et confiseries", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
@@ -5587,7 +5587,7 @@
 {"cle": "les huiles", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "les ingrédients", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "les insectes", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
-{"cle": "les instruments de musique notre environnement en ville", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "les instruments de musique notre environnement en ville", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "les jardins", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "les jardins ouvriers", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "les jeux d'enfants", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -6301,7 +6301,7 @@
 {"cle": "museau et pied de porc", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "muselière", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "musette de ravitaillement", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
-{"cle": "musicien", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "musicien", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "musique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "musique populaire", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "mutage", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -6396,7 +6396,7 @@
 {"cle": "nausée", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "navet", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "navets blancs confits (salés)", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
-{"cle": "naître", "contexte": "", "type": "expression", "themes": ["famille-et-gens"], "origine": "ia"}
+{"cle": "naître", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "ne pas sauter de repas", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "neige", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "neige (bonhomme de ~ )", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
@@ -6607,7 +6607,7 @@
 {"cle": "organiser une dégustation", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "orge", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "orgelet", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
-{"cle": "orgue", "contexte": "", "type": "mot", "themes": ["religion-et-fetes"], "origine": "ia"}
+{"cle": "orgue", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "orgueil", "contexte": "", "type": "mot", "themes": ["caractere-et-sentiments"], "origine": "ia"}
 {"cle": "origine", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "origine, provenance", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
@@ -6962,7 +6962,7 @@
 {"cle": "photogravure", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "phrase", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "phylloxera", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "piano", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "piano", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "pic", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "pic de pollution", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
 {"cle": "pic vert", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
@@ -8808,7 +8808,7 @@
 {"cle": "trois-quarts", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "troisième", "contexte": "", "type": "mot", "themes": ["nombres"], "origine": "ia"}
 {"cle": "trombe d’eau", "contexte": "", "type": "mot", "themes": ["nature-et-meteo"], "origine": "ia"}
-{"cle": "trombone", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "trombone", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "tromperie", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "trompette", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "trompette de la mort", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
@@ -9110,8 +9110,8 @@
 {"cle": "vinifié par qui ?", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "violence", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "violette", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
-{"cle": "violon", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "violoniste", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "violon", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "violoniste", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "viorne obier", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "vipère", "contexte": "", "type": "mot", "themes": ["animaux"], "origine": "ia"}
 {"cle": "visage", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
@@ -9221,7 +9221,7 @@
 {"cle": "wagon-lit", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "week-end", "contexte": "", "type": "mot", "themes": ["temps-et-calendrier"], "origine": "ia"}
 {"cle": "wissembourg", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "xylophone", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "xylophone", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "yacht", "contexte": "", "type": "mot", "themes": ["transport"], "origine": "ia"}
 {"cle": "yaourt", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "yeux", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}

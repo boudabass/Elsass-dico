@@ -23459,7 +23459,7 @@
 {"cle": "violet", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "violette", "contexte": "(la)", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "violeur", "contexte": "(le)", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "violon", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
+{"cle": "violon", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "violoncelle", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "violoneux", "contexte": "(le)", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "violoniste", "contexte": "(le)", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}

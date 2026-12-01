@@ -14,6 +14,12 @@ ne retrouve pas sa clé dans la liste est compté et signalé.
 
     python scripts/fabriquer-ia-themes.py          # écrit, et affiche le bilan
     python scripts/fabriquer-ia-themes.py --verifier
+    python scripts/fabriquer-ia-themes.py --dossier nouvelles-sources
+
+`--dossier nouvelles-sources` (01/12/2026) : lit la liste et les lots de
+data/themes/nouvelles-sources/ (numérotés dans CETTE liste), sans pilote (il ne
+vaut que pour la liste de référence), et écrit data/themes/ia-nouvelles-sources.jsonl,
+que l'importeur lit comme ia.jsonl.
 
 Ce script ne touche pas à la base. Il ne vérifie pas le sens : c'est la relecture
 qui le fait (voir data/themes/README.md).
@@ -26,10 +32,13 @@ import re
 import sys
 
 RACINE = os.path.normpath(os.path.join(os.path.dirname(__file__), ".."))
-LISTE = os.path.join(RACINE, "data", "themes", "a-classer.jsonl")
-LOTS = os.path.join(RACINE, "data", "themes", "classement", "lot-*.tsv")
-PILOTE = os.path.join(RACINE, "documentation", "themes-pilote", "pilote-themes-v2.csv")
-SORTIE = os.path.join(RACINE, "data", "themes", "ia.jsonl")
+THEMES = os.path.join(RACINE, "data", "themes")
+DOSSIER = sys.argv[sys.argv.index("--dossier") + 1] if "--dossier" in sys.argv else None
+BASE = os.path.join(THEMES, DOSSIER) if DOSSIER else THEMES
+LISTE = os.path.join(BASE, "a-classer.jsonl")
+LOTS = os.path.join(BASE, "classement", "lot-*.tsv")
+PILOTE = None if DOSSIER else os.path.join(RACINE, "documentation", "themes-pilote", "pilote-themes-v2.csv")
+SORTIE = os.path.join(THEMES, f"ia-{DOSSIER}.jsonl" if DOSSIER else "ia.jsonl")
 
 # Les 19 slugs, dans l'ordre des numéros (même liste que src/lib/themes.ts).
 SLUGS = [
@@ -123,6 +132,8 @@ def lire_lots(n_lignes):
 def lire_pilote():
     """Renvoie [(cle, contexte, type, [numéros])] corrigés, et la liste des erreurs."""
     lignes, erreurs = [], []
+    if PILOTE is None:
+        return lignes, erreurs
     with open(PILOTE, encoding="utf-8-sig", newline="") as f:
         for ligne in csv.DictReader(f, delimiter=";"):
             francais = ligne["francais"].strip()

@@ -64,3 +64,27 @@ Ses lignes priment sur les lots quand elles retrouvent un lemme de `a-classer.js
 
 Chaque lot porte son plage de numéros dans son nom. Un lot complet a toutes ses
 lignes, de `N` à `N+999`. Ce qui n'est pas encore classé n'a pas de fichier.
+
+## Nouvelles sources (01/12/2026)
+
+Les lemmes apportés par les nouvelles sources (OLCA, Ledermann, Elsadico,
+Sprischworter, Alsatext) ne touchent PAS la liste de référence : elle reste figée,
+ses numéros désignent les mots des lots 1 à 25.
+
+- `nouvelles-sources/a-classer.jsonl` : les lemmes qui ne sont pas dans la liste
+  figée, numérotés de 1 à N dans CETTE liste.
+- `nouvelles-sources/classement/lot-NNNN.tsv` : même format que les lots (`numéro<TAB>thèmes`),
+  numéros de cette liste.
+- `ia-nouvelles-sources.jsonl` : fabriqué à partir du dossier, à plat dans `data/themes/`.
+  C'est lui que `scripts/importer-themes.mts` lit, comme `ia.jsonl`.
+
+Deux commandes :
+
+    pnpm exec tsx scripts/lister-lemmes-themes.mts --nouveaux
+    python scripts/fabriquer-ia-themes.py --dossier nouvelles-sources
+
+La première ne réécrit jamais la liste figée. Elle signale les lemmes de la liste
+figée qui n'existent plus sous la même clé (une nouvelle source qui fait passer un
+« mot » en « expression ») : leur thème ne retrouverait plus son mot. Un lemme figé
+qui disparaît est listé, jamais retiré automatiquement. La seconde n'utilise pas le
+pilote, qui ne vaut que pour la liste de référence.

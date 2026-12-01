@@ -180,8 +180,10 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
 - Toutes les étapes de la refonte sont faites (dérivation, session, fiches
   publiques, admin, carte, contribution, jeu, deux sens).
 - **Thèmes** (« Parcourir par thème », `/themes`) : en ligne sur dev depuis le
-  30/11, base remplie (12 114 lignes sur 19 thèmes, 12 109 mots classés). Pas
-  encore sur main. Le bloc « Thèmes signalés » de l'admin ne s'affiche qu'avec
+  30/11, base remplie (12 114 lignes sur 19 thèmes, 12 109 mots classés).
+  **En production** : PR #118, merge `528bd90`, 30/11. Accès : liste « Par
+  thème… » et lien « Parcourir par thème » en haut du Dictionnaire, **pas dans
+  le menu** : John l'a cherché là. Le bloc « Thèmes signalés » de l'admin ne s'affiche qu'avec
   un signalement : pas encore vu à l'écran. Journal du 30/11 pour le détail.
 - **Lancement public fait** : annonce et pub depuis le 26/10, défi sur les
   réseaux depuis le 28/10 (`MET_DEFI_DICO_HEBDO`, dimanche et mercredi à
@@ -232,10 +234,9 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   ajoutés par John le 07/11 : un push de doc seule ne redéploie plus dev, vérifié
   avec 0c35f21). Constaté le 04/11 : 3 commits `data:`
   depuis le 29/10, aucun déploiement de dev derrière.
-- Base : ~26 540 lemmes, 42 563 variantes (dont 863 insultes de la source
-  `dj_fabz`, intégrées le 09/10), 148 prénoms (source `projet_babel`
-  ajoutée le 11/10), 15 membres, 18 événements de contribution exportés au
-  03/11.
+- Base au 01/12, après le chargement des nouvelles sources : 36 026 lemmes,
+  60 218 variantes, 61 784 témoignages, 18 240 lemmes avec un thème, 11
+  sources. Détail dans le journal du 01/12.
 - **Boucle `ERR_TOO_MANY_REDIRECTS` à l'ouverture** (vue depuis le 10/10) :
   réglée par un seul jeton de 30 j (PR #110, merge `2ecad3e`), confirmé par
   John le 04/11. Cause exacte jamais établie.
@@ -269,11 +270,14 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   un défi** (écarté par John). Rien à faire dans le Dico ; John a choisi le 04/11 (173 oui, 68 non) dans
   `documentation/insultes-inventaire/a-choisir.csv` (241 publiables sur 662,
   les autres n'ont qu'un mot à mot).
-- **Prochaine session** : rien d'imposé. Les sources faibles s'intègrent
-  comme `culture_alsace` (décision de John du 09/10), sans démarche préalable.
-- **Thèmes classés par IA** (décision de John, 16/10) : pilote de 300 mots
-  mis de côté, rien en base (`documentation/themes-pilote/`). L'IA ne lit
-  que le français. Reste à choisir la validation avant les 26 000 mots.
+- **Nouvelles sources (01/12/2026)** : chargées le 01/12 (5 sources, thèmes
+  classés sur dev). Ordre et chiffres dans le journal du 01/12.
+- **Prochaine session (au 01/12)** : 1) « Thèmes » dans le menu : proposé à
+  John, ajout dans le menu de gauche sur ordinateur et lien gardé en haut du
+  Dictionnaire sur téléphone (5 onglets au plus), ou remplacer un onglet ; pas
+  encore tranché. 2) Seconde passe Ledermann, PDF OLCA. **John décide seul des
+  droits : n'en jamais parler.** Les Drèckworter doublent `dj_fabz` : ne pas les compter comme 2e
+  source. 3) Réinspecter l'accueil dans Search Console vers le 14/12.
 - **Ouvert, plus long terme** : faire venir des locuteurs, mesure de
   convergence, aire du 57, attribution de la police Azimut (John), seuil
   « proche » de la contribution (≤ 2 lettres et ≤ 25 %).

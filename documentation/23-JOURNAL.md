@@ -3850,3 +3850,56 @@ jeton long, sans détour). **Ne pas remettre le détour de renouvellement.**
   - **Vérifié à l'écran sur dev**, lecture seule, sans écriture en base : `/themes` (19 cases, nombres en face de chaque thème) ; `/themes/animaux` en A à Z (829 mots, 45 en A) ; le même thème au sens alsacien (65 mots en A) ; le filtre « Par thème » sur « Nombres » (algèbre, arithmétique en A) ; la fiche « abeille » : « Thème : Animaux » et le bouton « Ce n'est pas le bon thème » (non cliqué) ; `/themes` à 375 px dans une iframe : deux colonnes, barre du bas, aucun débordement horizontal.
   - **Pas vérifié** : le bloc « Thèmes signalés » de `/admin/contributions`. Il ne s'affiche que s'il existe un signalement (`return null` sinon). La page affichait « Rien à décider » sans ce bloc. Le signalement lui-même n'a pas été testé : la base est partagée avec la production, donc aucune écriture de test.
   - **Limite connue** : un mot créé par un membre n'a pas de thème. Après une reconstruction, un signalement anonymisé ne bloque pas la re-signalisation du même membre.
+  - **PR #118** (dev vers main), mergée par commit de merge `528bd90` le 30/11/2026, sur le oui de John. La migration était déjà appliquée sur la base partagée : le démarrage de main n'a rien eu à migrer. Merge fait par la session de conception : John avait vidé par erreur la session d'exécution juste avant.
+
+## Nouvelles sources et leurs thèmes (01/12/2026)
+
+- **Cinq sources ajoutées sur la branche `data`, rien en base.** Commits `4c00042..b047fe2` : `fa502b9` (elsadico, olca, alsatext, dialecte_alsacien : brut, parseurs, attestations), `3a12c38` (olca : règle d'expression, doublons écrits par le parseur), `657925d` (ledermann, 29 pages), `a87842a` (ledermann : légendes exclues, décalages listés), `b047fe2` (ledermann : garde de l'article alsacien ou allemand). Le chargement attend le port 5444 (voir la fin).
+  - **elsadico** (`elsadico.ami-hebdo.com`, fiabilité 2) : 3 699 entrées lues sur 26 lettres (199 pages, chaque lettre contrôlée contre son « N mots »), 18 doublons fusionnés, 3 681 attestations écrites. La nature de la page ne sert qu'au type (prénom, locution, le reste) et n'entre dans aucune colonne ; 366 entrées n'en ont pas.
+  - **olca** (`olcalsace.org/fr/lexiques`, fiabilité 1) : 15 lexiques en tableau HTML. 8 375 attestations écrites (mot 8 201, expression 174), 877 doublons fusionnés. Omis : 3 titres de section, 1 entrée sans français, et 6 lignes dont une cellule tient sur deux lignes (`inspensable_2024` p00 L1266, `meteo_2024` p08 L719, `nature` p00 L480, `vin` p19 L717 et L1314, `vin` p20 L469). Les villes des auteurs vont dans `data/raw/olca/villes.jsonl` (12 832 lignes, 7 villes, 1 889 sans ville), hors attestations.
+  - **alsatext** (`alsatext.eu`, fiabilité 3, région haut_rhin) : 2 601 mots lus (num 1 à 2601 ; le fichier annonce 2 602). 2 587 attestations écrites : 3 omis (num 1514, 1986, 1995), 12 doublons fusionnés. 2 599 couples avant fusion (« griller / brûler » en donne deux).
+  - **dialecte_alsacien** (proverbes, copie Wayback du 07/12/2006, fiabilité 4) : 136 proverbes lus, 135 attestations écrites, 1 omis (P103, texte interrompu dans la source). Aucun auteur nommé ; Strasbourg n'est donné que pour l'auteur, `region` reste vide. Les « Drèckworter » de la même page doublent `dj_fabz` : non repris, jamais comptés comme deuxième source.
+  - **ledermann** (`cercle-emile-storck.fr`, fiabilité 3) : 29 pages thématiques sur 30 listées (`le-quotidien.html` n'a pas d'instantané : omis et listé). 2 464 triplets lus, 2 365 attestations écrites (mot 2 345, expression 20), 100 doublons fusionnés. 128 blocs exclus (bandeaux du site, noms de légendes, et 41 légendes de photo d'une ou deux lignes), 1 légende de fin retirée.
+- **Ledermann : blocs décalés et garde.** 14 blocs omis en entier : 13 dont le compte de lignes n'est pas multiple de 3 (`data/raw/ledermann/decalages.txt`), et `le-corps-humain-et-ses-maux` L154 (51 lignes, 17 triplets dont 4 à article), omis par la garde. Ce bloc avait un compte multiple de 3 (51 lignes, 17 triplets) : le contrôle du compte ne l'a pas vu. Le bloc a été repéré au classement des thèmes : ses quatre français alsaciens ou allemands sont ressortis dans les lots 1 à 3 (lignes 1969 à 1971 et 2030 de la liste 8db5c91), puis la garde a été écrite. La garde est dans le parseur (`lire_page`, `GARDE_ARTICLE`) : un français qui commence par `d'`, `d’`, `d'r`, `'s`, `’s`, `dr`, `der`, `die` ou `das`, suivi d'un espace, fait déclarer le bloc décalé. L'espace écarte « derrière », « droite », « dresser ». La garde ne sert qu'à omettre, jamais à réparer.
+- **Codes de département dans l'alsacien** : un élément qui finit par `67` prend la région `bas_rhin`, par `68` la région `haut_rhin` ; le code est retiré, `graphie_origine` garde la ligne entière. Deux formes concernées : « 's Schwinahaxle 68 » et « Wäddele 67 », sur « le jarret de porc ».
+- **Recoupement elsadico et alsatext** : 85 couples identiques (français et alsacien identiques, minuscules et espaces ignorés), et 1 204 mots français communs. C'est un recoupement, pas une addition : chaque source garde son propre compte.
+- **Thèmes des nouvelles sources** (`data/themes/nouvelles-sources/`, dev : `e71f3b1`, `ab2de4b`, `265e09d`) :
+  - **Schéma** : `a-classer.jsonl` (9 482 lemmes, le numéro est la ligne), `classement/lot-0001.tsv` à `lot-0010.tsv` (`numéro<TAB>thème`, `-` = aucun), `data/themes/ia-nouvelles-sources.jsonl` produit par `scripts/fabriquer-ia-themes.py --dossier nouvelles-sources`, contrôlé par `--verifier`.
+  - **Résultat** : 9 482 sur 9 482 classés, 0 non classé, 6 132 avec un thème (64,7 %). Deux thèmes au plus permis (`data/themes/README.md`) ; aucune ligne n'en porte deux.
+  - **Règles** : celles de `data/themes/README.md` (français et contexte seulement, `-` dans le doute, deux thèmes au plus). Décision de la session : instruments et musiciens en Sport et loisirs, comme dans la référence (30/11).
+  - **Six lemmes passés de mot à expression** (`autour`, `bonjour`, `merci`, `midi`, `naître`, `quelques`) : ils reprennent leur thème de `ia.jsonl`. Seul `midi` en a un (Temps et calendrier) ; `naître` (expression) reste sans thème, comme dans la référence.
+  - **Référence et classement corrigés** (`265e09d`, puis commit suivant) : violon, violoncelle et violoneux passent de Vêtements à Sport et loisirs (`data/themes/classement/lot-0024.tsv`, lignes 23462 à 23464 ; `ia.jsonl` change sur ces trois lignes). Chanteurs et chanteuses (10 lignes des nouvelles sources : 1286, 4724 à 4732) et « Tambour » (8532, sans contexte) passent aussi en Sport et loisirs.
+- **Ce qui reste** : PDF OLCA `artisans`, `équitation` et `automobile` (à traiter à part) ; `le-quotidien` (Ledermann, sans instantané) ; seconde passe Ledermann (dictionnaire, dico p.2 à 4, animaux exotiques, lieux d'Alsace, spécialités, zahle, veh-watter, holz, noms d'oiseaux, proverbes p.1 à 5) ; les 6 lignes OLCA à cellule sur deux lignes ci-dessus.
+- **Chargement, à faire par John** (port 5444 ouvert le temps du script, puis refermé), dans cet ordre :
+  1. `pnpm exec tsx scripts/importer-data.mts` : attestations de la branche `data`.
+  2. `pnpm exec tsx scripts/deriver.mts`.
+  3. `pnpm exec tsx scripts/fusionner-jumeaux.mts` (dry-run par défaut), puis `--appliquer`.
+  4. `pnpm exec tsx scripts/exporter-contributions.mts`.
+  5. `pnpm exec tsx scripts/importer-themes.mts --verifier`, puis sans `--verifier` pour écrire.
+  6. `pnpm exec tsx scripts/importer-contributions.mts`.
+  Les comptes de lemmes et de variantes seront mesurés après ce chargement, pas avant.
+
+## Chargement des nouvelles sources (01/12/2026)
+
+Port 5444 ouvert par John le temps des scripts, puis à refermer. Tous les scripts sont sortis en exit 0, dans l'ordre ci-dessous.
+
+- **1. `importer-data.mts --ref origin/data`** : 11 sources retenues, 45 247 attestations lues. 7 absorbées par la clé unique (répétitions internes à une même source, jamais un recoupement). 390 anomalies en base, aucune chargée ce jour (`--anomalies` non fourni). Les fiches `freelang_alsacien` et `runneburger_benfeld` ne sont pas créées : aucune attestation.
+- **2. `deriver.mts`** : dérivé 36 018 lemmes, 60 205 variantes, 61 740 témoignages. En base : 36 032, 60 229 et 61 796. L'écart (14, 24, 56) vient des contributions des membres déjà en base, que `deriver.mts` n'efface pas.
+- **3. `fusionner-jumeaux.mts`** : dry-run, puis `--appliquer`. 6 couples mot / expression réunis en expression : `bonjour`, `merci`, `autour`, `midi`, `naître`, `quelques`. 6 fiches « mot » supprimées, 12 témoignages déplacés, 12 doublons de source supprimés, 0 retrait au journal, 0 variante déplacée.
+- **4. `exporter-contributions.mts`** : 78 événements dans `data/contributions/journal.jsonl`, commit `72e2f49`. Diff : les 12 lignes « pose » de `bonjour` et `merci` sont réécrites sans type « mot », 5 nouveaux événements de membres s'ajoutent. Aucune ligne perdue.
+- **5. `importer-themes.mts --verifier`, puis écriture** : 18 245 lignes `lemme_themes`. Un lemme introuvable : « midi » en « mot » (fusionné en « expression » par l'étape 3). Son thème vient de la ligne « expression » de `ia-nouvelles-sources.jsonl`, qui est trouvée.
+- **6. `importer-contributions.mts`** : 78 lignes lues, 0 créé (tout existait déjà : rejeu idempotent), 12 formes remises à leur état, 0 geste de thème.
+
+**Comptes après chargement** (mesure en lecture seule, script jetable supprimé) :
+- 36 026 lemmes : mot 28 156, expression 6 501, toponyme 1 084, prénom 150, proverbe 135.
+- 60 218 variantes, 61 784 témoignages.
+- 18 245 lignes de thèmes, 18 240 lemmes avec un thème.
+- 11 sources en base.
+
+**Vérifications après chargement** :
+- Page `/sources` de production (lecture) : les 5 nouvelles sources apparaissent avec leur nom et leur mention. Elsadico : « 2007 · © 2026 · Tous droits réservés ». OLCA : « Tous les droits de reproduction sont réservés ». alsatext : « CC BY-SA 4.0, attribution : alsatext ». Le Dialecte Alsacien : « non précisée, site personnel ». Ledermann : « non précisée, site associatif ». Aucun tiret long dans la page.
+- « la mer » a bien la variante « 's Meer » (mot).
+- « bonjour » et « merci » (contexte vide) n'existent plus en « mot » : ils sont en « expression ». **Une fiche « merci » en « mot » existe encore, avec le contexte « (sans) »** : c'est un autre lemme, que la fusion ne touchait pas.
+- Aucune variante « die Sprechstunde » ni « der Kardiologe » (le contrôle porte sur la forme entière et sur la sous-chaîne).
+
+**Compteur à ne pas annoncer** : « attestations ayant produit au moins une variante : 45 248 / 45 247 » (`deriver.mts`, ligne 467). Il compte les `attestationId` distincts des témoignages, et la valeur nulle (témoignages des membres) compte pour 1. Les 45 247 attestations sont toutes couvertes.

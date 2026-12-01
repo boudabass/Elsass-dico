@@ -271,14 +271,19 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   un défi** (écarté par John). Rien à faire dans le Dico ; John a choisi le 04/11 (173 oui, 68 non) dans
   `documentation/insultes-inventaire/a-choisir.csv` (241 publiables sur 662,
   les autres n'ont qu'un mot à mot).
+- **Nouvelles sources (01/12/2026)** : 5 sources ajoutées sur la branche
+  `data` (`b047fe2`), thèmes classés sur dev (`265e09d`). Chargement en
+  attente du port 5444 : ne pas annoncer de compte de lemmes ni de variantes
+  avant. Ordre et détail dans le journal du 01/12.
 - **Prochaine session (au 01/12)** : 1) « Thèmes » dans le menu : proposé à
   John, ajout dans le menu de gauche sur ordinateur et lien gardé en haut du
   Dictionnaire sur téléphone (5 onglets au plus), ou remplacer un onglet ; pas
-  encore tranché. 2) Nouvelles sources, avec leurs thèmes : OLCA (lexiques,
-  Strasbourg et Mulhouse, audio), Ledermann (Wayback), Elsadico, Sprischworter
-  (135 proverbes), Alsatext Mulhouse. **John décide seul des droits : n'en
-  jamais parler.** Les Drèckworter doublent `dj_fabz` : ne pas les compter
-  comme 2e source. 3) Réinspecter l'accueil dans Search Console vers le 14/12.
+  encore tranché. 2) Chargement des 5 nouvelles sources et de leurs thèmes,
+  dans l'ordre du journal (importer-data, deriver, fusionner-jumeaux,
+  exporter-contributions, importer-themes, importer-contributions), port 5444
+  ouvert une fois par John. **John décide seul des droits : n'en jamais
+  parler.** Les Drèckworter doublent `dj_fabz` : ne pas les compter comme 2e
+  source. 3) Réinspecter l'accueil dans Search Console vers le 14/12.
 - **Ouvert, plus long terme** : faire venir des locuteurs, mesure de
   convergence, aire du 57, attribution de la police Azimut (John), seuil
   « proche » de la contribution (≤ 2 lettres et ≤ 25 %).

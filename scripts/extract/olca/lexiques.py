@@ -20,7 +20,7 @@ Un tableau, une <tr class="odd|even"> par entrée, avec six cellules :
 Pagination : ?page=N sur le site, une page brute par numéro. Les lignes
 « section » (« noms utiles pour faire les courses (A-L) ») ne sont pas des
 entrées : elles sont omises et listées. Les phrases de dialogue (ponctuation
-finale) sont des couples écrits par l'auteur : elles sont gardées en expression.
+finale, au moins 3 mots) sont des couples écrits par l'auteur : elles sont gardées en expression.
 
 RÈGLES APPLIQUÉES (contrat data/README.md)
 ------------------------------------------
@@ -30,8 +30,11 @@ RÈGLES APPLIQUÉES (contrat data/README.md)
 - Une attestation par forme écrite : une pour le Bas-Rhin, une pour le Haut-Rhin.
   Si les deux formes sont identiques, une seule attestation, region = commun.
 - region : bas_rhin ou haut_rhin, d'après la colonne de la source. Jamais déduit.
-- type = mot, sauf phrase de dialogue (ponctuation finale) : expression.
+- type = expression si la forme française finit par . ? ! ou … ET compte au
+  moins 3 mots ; sinon mot. La section du lexique ne compte pas.
 - contexte = "".
+- Une cellule sur deux lignes (saut de ligne ou <br/>) n'est pas une forme
+  unique : la ligne ou la forme est omise et listée, jamais recollée.
 - graphie_origine = « français  forme » (deux espaces), après html.unescape.
 - reference = <lexique>/pNN.htm#L<n>, n = ligne physique de la <tr>.
 - villes : une ligne par forme écrite, dans data/raw/olca/villes.jsonl :
@@ -61,6 +64,7 @@ REPO = Path(__file__).resolve().parents[3]
 RAW = REPO / "data" / "raw" / "olca"
 OUT_LEX = REPO / "data" / "attestations" / "olca__lexiques.jsonl"
 OUT_VIL = REPO / "data" / "raw" / "olca" / "villes.jsonl"
+OUT_DOU = REPO / "data" / "raw" / "olca" / "doublons.txt"
 
 SOURCE_CODE = "olca"
 CONTEXTE = ""
@@ -77,6 +81,7 @@ PARA = re.compile(r"<p>(.*?)</p>", re.S)
 DIV = re.compile(r"<div>(.*?)</div>", re.S)
 SECTION = re.compile(r"\([A-Z]-[A-Z]\)\s*$")
 PHRASE = re.compile(r"[.?!…]\s*$")
+MIN_MOTS_PHRASE = 3
 
 
 def decoder_strict(brut):
@@ -84,14 +89,21 @@ def decoder_strict(brut):
     return html.unescape(brut).strip()
 
 
-def forme_et_ville(cellule):
-    """Renvoie (forme, ville) d'une cellule bas-rhin ou haut-rhin, ou None si absente."""
+def forme_et_ville(cellule, ref, rapport):
+    """Renvoie (forme, ville) d'une cellule bas-rhin ou haut-rhin, ou None si absente.
+
+    Une forme sur deux lignes (saut de ligne ou <br/> dans la cellule) n'est pas
+    une forme unique : elle est omise et listée, jamais recollée.
+    """
     if cellule is None:
         return None
     p = PARA.search(cellule)
     d = DIV.search(cellule)
     forme = decoder_strict(p.group(1)) if p else ""
     ville = decoder_strict(d.group(1)) if d else ""
+    if "\n" in forme or "<" in forme:
+        rapport["omises"].append(f"{ref} : forme sur deux lignes, omise : {forme!r}")
+        return "", ""
     return forme, ville
 
 
@@ -116,9 +128,12 @@ def lire_lexique(dossier, rapport):
             if SECTION.search(francais):
                 rapport["sections"].append(f"{ref} : {francais}")
                 continue
-            type_entree = "expression" if PHRASE.search(francais) else TYPE
-            bas = forme_et_ville(bas_m.group(1))
-            haut = forme_et_ville(haut_m.group(1))
+            if "\n" in francais or "<" in francais:
+                rapport["omises"].append(f"{ref} : français sur deux lignes, omis : {francais!r}")
+                continue
+            type_entree = "expression" if PHRASE.search(francais) and len(francais.split()) >= MIN_MOTS_PHRASE else TYPE
+            bas = forme_et_ville(bas_m.group(1), ref, rapport)
+            haut = forme_et_ville(haut_m.group(1), ref, rapport)
             formes = []
             if bas and bas[0]:
                 formes.append(("bas_rhin", bas[0]))
@@ -185,6 +200,9 @@ def main():
     with OUT_VIL.open("w", encoding="utf-8", newline="\n") as f:
         for v in villages:
             f.write(json.dumps(v, ensure_ascii=False) + "\n")
+    with OUT_DOU.open("w", encoding="utf-8", newline="\n") as f:
+        for d in rapport["doublons"]:
+            f.write(d + "\n")
 
     regions = Counter(e["region"] for e in lignes)
     print(f"lexiques : {len(dossiers)}")
@@ -201,6 +219,7 @@ def main():
         print(f"  omise : {x}")
     print(f"écrit : {OUT_LEX}")
     print(f"écrit : {OUT_VIL}")
+    print(f"écrit : {OUT_DOU}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,13 @@
+environnement.html#L150 : 110 lignes, rang du premier écart 43 (heuristique, à relire seulement) | [42] d' Tourìschte-Informàtion, | [43] das Fremdenverkehrsamt | [44] die Touristeninformation
+epices-condiments.html#L146 : 101 lignes, rang du premier écart 92 (heuristique, à relire seulement) | [91] d' Vanill | [92] die Vanille | [93] la verveine
+fleurs.html#L146 : 85 lignes, rang du premier écart 67 (heuristique, à relire seulement) | [66] 's hàsebrot, d' Berberìtz | [67] die Berberitze, der Sauerach | [68] le framboisier
+fruits-et-legumes.html#L142 : 185 lignes, rang du premier écart 131 (heuristique, à relire seulement) | [130] d' Arbs | [131] die Erbse | [132] le petit pois
+fruits-et-legumes.html#L153 : 25 lignes, rang du premier écart 17 (heuristique, à relire seulement) | [16] Le légume peut être ... | [17] Das Gemüse kann...sein | [18] 's Gmias kàt...sìe
+jardin-jardinage.html#L152 : 8 lignes, rang du premier écart 2 (heuristique, à relire seulement) | [1] plantes de nos contrées | [2] arbres et arbustes | [3] les jardins
+l-annee-les-mois-les-jours.html#L150 : 46 lignes, rang du premier écart 20 (heuristique, à relire seulement) | [19] d'r Tàgesàbruch | [20] die Morgendämmerung | [21] das Morgengrauen
+l-annee-les-mois-les-jours.html#L156 : 37 lignes, rang du premier écart 10 (heuristique, à relire seulement) | [9] das Johannisfest, | [10] das Johannisfeuer | [11] la fête du village
+la-ferme-les-animaux-le-materiel.html#L152 : 79 lignes, rang du premier écart 14 (heuristique, à relire seulement) | [13] la transhumance | [14] la montée, la descente | [15] 's Ufewàndle, 's Àwewàndle
+le-sport-les-jeux-les-loisirs.html#L150 : 124 lignes, rang du premier écart 28 (heuristique, à relire seulement) | [27] J.B.S Chardinrfel, d' ..., wìrfle, knoble | [28] der Spielwürfel, die ..., würfeln, knobeln | [29] les échecs,
+musique.html#L146 : 92 lignes, rang du premier écart 74 (heuristique, à relire seulement) | [73] l'orchestre symphonique | [74] das synphonische Orcherster | [75] l'orchestre tsigane
+outils.html#L150 : 77 lignes, rang du premier écart 14 (heuristique, à relire seulement) | [13] la tenaille | [14] die Bisszàng | [15] die Beißzange
+outils.html#L152 : 8 lignes, rang du premier écart 8 (heuristique, à relire seulement) | [7] outils, accessoires de jardinage | [8] la ferme

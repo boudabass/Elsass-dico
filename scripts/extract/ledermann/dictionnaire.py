@@ -13,10 +13,16 @@ français, alsacien, allemand. Un mot peut être coupé entre plusieurs <span>
 
 RÈGLES APPLIQUÉES (validées par l'Orchestrateur)
 ------------------------------------------------
-- Bandeaux et légendes du site : bloc exclu, listé dans exclus.txt.
-- Un bloc qui n'a pas un nombre de lignes multiple de 3 est omis EN ENTIER et
-  listé dans omis.txt (un décalage apparierait un français avec l'alsacien d'un
-  autre mot). Jamais réparé.
+- Bandeaux du site et légendes nommées : bloc exclu, listé dans exclus.txt.
+- Un bloc d'une ou deux lignes ne peut pas être un triplet : c'est une légende
+  de photo, bloc exclu, listé dans exclus.txt (raison « légende de photo »).
+- « photos R. Ledermann » en dernière ligne d'un bloc : cette ligne est retirée
+  avant le comptage, listée dans retirees.txt. Seulement celle-là.
+- Un bloc dont le nombre de lignes n'est pas un multiple de 3 est omis EN ENTIER
+  (un décalage apparierait un français avec l'alsacien d'un autre mot). Il va dans
+  decalages.txt : référence, nombre de lignes, rang du premier écart, les trois
+  lignes autour. Le rang vient d'une heuristique de mots-outils : il ne sert qu'à
+  relire, jamais à parser. Le début du bloc avant l'écart n'est pas écrit.
 - Tabulations retirées, espaces multiples réduits à un, bords coupés. Rien d'autre.
 - L'allemand n'est pas repris.
 - Code 67 ou 68 en fin d'élément, dans l'alsacien : si l'alsacien contient
@@ -52,6 +58,8 @@ OUT_EXCL = RAW / "exclus.txt"
 OUT_CODES = RAW / "codes.txt"
 OUT_PARENS = RAW / "parentheses.txt"
 OUT_BR = RAW / "br.txt"
+OUT_DECAL = RAW / "decalages.txt"
+OUT_RETIRE = RAW / "retirees.txt"
 
 SOURCE_CODE = "ledermann"
 MIN_MOTS_PHRASE = 3
@@ -70,6 +78,18 @@ LEGENDE = re.compile(
     r"^(photos R Ledermann|glossaire E Storck|École Émile Storck|Daniel Muringer sìngt Storck"
     r"|fenaison années 50 à Guebwiller)"
 )
+
+# Légende de photo en fin de bloc, retirée ligne à ligne (seule légende ainsi traitée).
+LEGENDE_FIN = re.compile(r"^(ph\.|photos)\s*R\.?\s*Ledermann$", re.IGNORECASE)
+
+# Heuristique de mots-outils pour repérer le premier écart d'un bloc décalé.
+# Elle ne sert qu'à relire decalages.txt, jamais au parsing.
+MOTS_DE = re.compile(
+    r"^(der|die|das|den|dem|des|ein|eine|einen|und|mit|oder|zum|zur|im|am|vom|von|auch|nicht|sich|bei|in|auf|für)\b"
+    r"|\b(der|die|das|den|dem|und|mit|oder|zum|zur|vom|eine|einen)\b", re.IGNORECASE)
+MOTS_FR = re.compile(
+    r"^(le|la|les|l'|l’|un|une|du|au|aux)\b|^(le|la|les|l'|l’|un|une)\s|\b(et|avec|ou|de la|du)\b",
+    re.IGNORECASE)
 
 VOID = {"br", "img", "hr", "meta", "link", "input", "source", "wbr"}
 
@@ -189,6 +209,36 @@ def emettre(fr, als, ref, rapport):
     return sorties
 
 
+def classe(s):
+    """DE, FR ou ? selon les mots-outils ; heuristique, à relire seulement."""
+    de, fr = bool(MOTS_DE.search(s)), bool(MOTS_FR.search(s))
+    if de and not fr:
+        return "DE"
+    if fr and not de:
+        return "FR"
+    return "?"
+
+
+def premier_ecart(textes):
+    """Index (0-based) de la première ligne hors de son rang, selon l'heuristique."""
+    for i, s in enumerate(textes):
+        c = classe(s)
+        if (c == "DE" and i % 3 != 2) or (c == "FR" and i % 3 != 0):
+            return i
+    return None
+
+
+def decalage(ref_bloc, textes):
+    """Une ligne de decalages.txt : référence, nombre de lignes, rang, trois lignes autour."""
+    i = premier_ecart(textes)
+    if i is None:
+        return f"{ref_bloc} : {len(textes)} lignes, rang du premier écart non détecté"
+    autour = [k for k in range(i - 1, i + 2) if 0 <= k < len(textes)]
+    return (f"{ref_bloc} : {len(textes)} lignes, rang du premier écart {i + 1} "
+            f"(heuristique, à relire seulement) | "
+            + " | ".join(f"[{k + 1}] {textes[k]}" for k in autour))
+
+
 def lire_page(chemin, rapport):
     arbre = Arbre()
     arbre.feed(chemin.read_text(encoding="utf-8", errors="replace"))
@@ -204,9 +254,14 @@ def lire_page(chemin, rapport):
         if textes[0] in BANDEAUX or LEGENDE.match(textes[0]):
             rapport["exclus"].append(f"{ref_bloc} : {textes[0]}")
             continue
-        if len(ps) % 3:
-            rapport["omis"].append(
-                f"{ref_bloc} : {len(ps)} lignes (pas un multiple de 3), bloc omis en entier : {textes[0]!r}")
+        if len(textes) <= 2:
+            rapport["exclus"].append(f"{ref_bloc} : légende de photo : {' / '.join(textes)}")
+            continue
+        if LEGENDE_FIN.match(textes[-1]):
+            rapport["retirees"].append(f"{ref_bloc} : « {textes[-1]} » retirée, dernière ligne du bloc")
+            textes, ps = textes[:-1], ps[:-1]
+        if len(textes) % 3:
+            rapport["decalages"].append(decalage(ref_bloc, textes))
             continue
         for i in range(0, len(ps), 3):
             fr, als = textes[i], textes[i + 1]
@@ -222,7 +277,8 @@ def lire_page(chemin, rapport):
 
 
 def main():
-    rapport = {"triplets": 0, "exclus": [], "omis": [], "codes": [], "parentheses": [], "br": [], "doublons": []}
+    rapport = {"triplets": 0, "exclus": [], "omis": [], "codes": [], "parentheses": [], "br": [], "doublons": [],
+               "decalages": [], "retirees": []}
     pages = sorted(RAW.glob("*.html"))
     if not pages:
         sys.exit(f"aucun brut trouvé : {RAW}")
@@ -245,7 +301,8 @@ def main():
             f.write(json.dumps(e, ensure_ascii=False) + "\n")
     for chemin, liste in ((OUT_DOU, rapport["doublons"]), (OUT_OMIS, rapport["omis"]),
                           (OUT_EXCL, rapport["exclus"]), (OUT_CODES, rapport["codes"]),
-                          (OUT_PARENS, rapport["parentheses"]), (OUT_BR, rapport["br"])):
+                          (OUT_PARENS, rapport["parentheses"]), (OUT_BR, rapport["br"]),
+                          (OUT_DECAL, rapport["decalages"]), (OUT_RETIRE, rapport["retirees"])):
         with chemin.open("w", encoding="utf-8", newline="\n") as f:
             for x in liste:
                 f.write(x + "\n")
@@ -255,7 +312,9 @@ def main():
     print(f"pages lues : {len(pages)}")
     print(f"triplets lus : {rapport['triplets']}")
     print(f"blocs exclus (bandeaux, légendes) : {len(rapport['exclus'])}")
-    print(f"omis (blocs non multiples de 3, triplets vides) : {len(rapport['omis'])}")
+    print(f"décalages (blocs non multiples de 3, à relire) : {len(rapport['decalages'])}")
+    print(f"légendes de fin de bloc retirées : {len(rapport['retirees'])}")
+    print(f"omis (triplets vides) : {len(rapport['omis'])}")
     print(f"formes à code 67/68 : {len(rapport['codes'])}")
     print(f"parenthèses de chiffres retirées au français : {len(rapport['parentheses'])}")
     print(f"doublons fusionnés : {len(rapport['doublons'])}")

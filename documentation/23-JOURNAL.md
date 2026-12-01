@@ -3878,3 +3878,28 @@ jeton long, sans détour). **Ne pas remettre le détour de renouvellement.**
   5. `pnpm exec tsx scripts/importer-themes.mts --verifier`, puis sans `--verifier` pour écrire.
   6. `pnpm exec tsx scripts/importer-contributions.mts`.
   Les comptes de lemmes et de variantes seront mesurés après ce chargement, pas avant.
+
+## Chargement des nouvelles sources (01/12/2026)
+
+Port 5444 ouvert par John le temps des scripts, puis à refermer. Tous les scripts sont sortis en exit 0, dans l'ordre ci-dessous.
+
+- **1. `importer-data.mts --ref origin/data`** : 11 sources retenues, 45 247 attestations lues. 7 absorbées par la clé unique (répétitions internes à une même source, jamais un recoupement). 390 anomalies en base, aucune chargée ce jour (`--anomalies` non fourni). Les fiches `freelang_alsacien` et `runneburger_benfeld` ne sont pas créées : aucune attestation.
+- **2. `deriver.mts`** : dérivé 36 018 lemmes, 60 205 variantes, 61 740 témoignages. En base : 36 032, 60 229 et 61 796. L'écart (14, 24, 56) vient des contributions des membres déjà en base, que `deriver.mts` n'efface pas.
+- **3. `fusionner-jumeaux.mts`** : dry-run, puis `--appliquer`. 6 couples mot / expression réunis en expression : `bonjour`, `merci`, `autour`, `midi`, `naître`, `quelques`. 6 fiches « mot » supprimées, 12 témoignages déplacés, 12 doublons de source supprimés, 0 retrait au journal, 0 variante déplacée.
+- **4. `exporter-contributions.mts`** : 78 événements dans `data/contributions/journal.jsonl`, commit `72e2f49`. Diff : les 12 lignes « pose » de `bonjour` et `merci` sont réécrites sans type « mot », 5 nouveaux événements de membres s'ajoutent. Aucune ligne perdue.
+- **5. `importer-themes.mts --verifier`, puis écriture** : 18 245 lignes `lemme_themes`. Un lemme introuvable : « midi » en « mot » (fusionné en « expression » par l'étape 3). Son thème vient de la ligne « expression » de `ia-nouvelles-sources.jsonl`, qui est trouvée.
+- **6. `importer-contributions.mts`** : 78 lignes lues, 0 créé (tout existait déjà : rejeu idempotent), 12 formes remises à leur état, 0 geste de thème.
+
+**Comptes après chargement** (mesure en lecture seule, script jetable supprimé) :
+- 36 026 lemmes : mot 28 156, expression 6 501, toponyme 1 084, prénom 150, proverbe 135.
+- 60 218 variantes, 61 784 témoignages.
+- 18 245 lignes de thèmes, 18 240 lemmes avec un thème.
+- 11 sources en base.
+
+**Vérifications après chargement** :
+- Page `/sources` de production (lecture) : les 5 nouvelles sources apparaissent avec leur nom et leur mention. Elsadico : « 2007 · © 2026 · Tous droits réservés ». OLCA : « Tous les droits de reproduction sont réservés ». alsatext : « CC BY-SA 4.0, attribution : alsatext ». Le Dialecte Alsacien : « non précisée, site personnel ». Ledermann : « non précisée, site associatif ». Aucun tiret long dans la page.
+- « la mer » a bien la variante « 's Meer » (mot).
+- « bonjour » et « merci » (contexte vide) n'existent plus en « mot » : ils sont en « expression ». **Une fiche « merci » en « mot » existe encore, avec le contexte « (sans) »** : c'est un autre lemme, que la fusion ne touchait pas.
+- Aucune variante « die Sprechstunde » ni « der Kardiologe » (le contrôle porte sur la forme entière et sur la sous-chaîne).
+
+**Compteur à ne pas annoncer** : « attestations ayant produit au moins une variante : 45 248 / 45 247 » (`deriver.mts`, ligne 467). Il compte les `attestationId` distincts des témoignages, et la valeur nulle (témoignages des membres) compte pour 1. Les 45 247 attestations sont toutes couvertes.

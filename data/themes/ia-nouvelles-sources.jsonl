@@ -1283,7 +1283,7 @@
 {"cle": "chansonnier", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "chanterelle", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
 {"cle": "chanterelle ou girolle", "contexte": "", "type": "mot", "themes": ["cuisine-et-nourriture"], "origine": "ia"}
-{"cle": "chanteur", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "chanteur", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "chanvre", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "chapeau", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "chapeau (~ melon)", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
@@ -4721,15 +4721,15 @@
 {"cle": "le champs, les champs", "contexte": "", "type": "mot", "themes": ["ferme-et-campagne"], "origine": "ia"}
 {"cle": "le change et les soins", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
 {"cle": "le chant, le chant, la chanson à texte", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le chanteur , la chanteuse de ballades", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le chanteur de charme", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le chanteur, la chanteuse", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le chanteur, la chanteuse d'opéra... lyrique", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le chanteur, la chanteuse de musique de chambre", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le chanteur, la chanteuse de rock", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le chanteur, la chanteuse de rue", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le chanteur, la chanteuse de variété", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
-{"cle": "le chanteur, la chanteuse pop", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "le chanteur , la chanteuse de ballades", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "le chanteur de charme", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "le chanteur, la chanteuse", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "le chanteur, la chanteuse d'opéra... lyrique", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "le chanteur, la chanteuse de musique de chambre", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "le chanteur, la chanteuse de rock", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "le chanteur, la chanteuse de rue", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "le chanteur, la chanteuse de variété", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
+{"cle": "le chanteur, la chanteuse pop", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "le chanvre", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
 {"cle": "le chapeau de paille", "contexte": "", "type": "mot", "themes": ["vetements"], "origine": "ia"}
 {"cle": "le chardon", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}
@@ -8529,7 +8529,7 @@
 {"cle": "tailleur de pierre (le)", "contexte": "", "type": "mot", "themes": ["metiers-et-travail"], "origine": "ia"}
 {"cle": "taire (se ~)", "contexte": "", "type": "expression", "themes": [], "origine": "ia"}
 {"cle": "talon", "contexte": "", "type": "mot", "themes": ["corps-et-sante"], "origine": "ia"}
-{"cle": "tambour", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
+{"cle": "tambour", "contexte": "", "type": "mot", "themes": ["sport-et-loisirs"], "origine": "ia"}
 {"cle": "tamis", "contexte": "", "type": "mot", "themes": ["maison-et-objets"], "origine": "ia"}
 {"cle": "tampon", "contexte": "", "type": "mot", "themes": [], "origine": "ia"}
 {"cle": "tanaisie", "contexte": "", "type": "mot", "themes": ["plantes-et-jardin"], "origine": "ia"}

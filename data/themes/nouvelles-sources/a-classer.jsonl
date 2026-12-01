@@ -1966,9 +1966,6 @@
 {"cle":"côté","contexte":"","type":"mot","francais":"côté"}
 {"cle":"côté ( de l'autre ~)","contexte":"","type":"expression","francais":"Côté ( de l'autre ~)"}
 {"cle":"côté (à ~de)","contexte":"","type":"expression","francais":"Côté (à ~de)"}
-{"cle":"d' fàcharzt , d'r speziàlìscht","contexte":"","type":"mot","francais":"d' Fàcharzt , d'r Speziàlìscht"}
-{"cle":"d' sprachstund","contexte":"","type":"mot","francais":"d' Sprachstund"}
-{"cle":"d'r harzdokter","contexte":"","type":"mot","francais":"d'r Harzdokter"}
 {"cle":"d'un poirier i ne tombe pas de pomme","contexte":"","type":"proverbe","francais":"d'un poirier i ne tombe pas de pomme"}
 {"cle":"d'une mouche il fait un éléphant","contexte":"","type":"proverbe","francais":"d'une mouche il fait un éléphant"}
 {"cle":"d'une oreille il n'entend rien, et il est sourd de l'autre","contexte":"","type":"proverbe","francais":"d'une oreille il n'entend rien, et il est sourd de l'autre"}
@@ -2027,7 +2024,6 @@
 {"cle":"dentifrice","contexte":"","type":"mot","francais":"dentifrice"}
 {"cle":"dents","contexte":"","type":"mot","francais":"dents"}
 {"cle":"depuis quand prenez-vous la pillule ?","contexte":"","type":"expression","francais":"Depuis quand prenez-vous la pillule ?"}
-{"cle":"der fràuiedokter","contexte":"","type":"mot","francais":"der Fràuiedokter"}
 {"cle":"dermatologue","contexte":"","type":"mot","francais":"dermatologue"}
 {"cle":"dernier","contexte":"","type":"mot","francais":"dernier"}
 {"cle":"dernier (le ~)","contexte":"","type":"mot","francais":"Dernier (le ~)"}
@@ -3758,7 +3754,6 @@
 {"cle":"l'iceberg","contexte":"","type":"mot","francais":"l'iceberg"}
 {"cle":"l'if","contexte":"","type":"mot","francais":"l'if"}
 {"cle":"l'indispensable en alsace","contexte":"","type":"mot","francais":"L'indispensable en Alsace"}
-{"cle":"l'infirmier, l'infirmière","contexte":"","type":"mot","francais":"l'infirmier, l'infirmière"}
 {"cle":"l'infrastructure routière","contexte":"","type":"mot","francais":"l'infrastructure routière"}
 {"cle":"l'infrastructure routière et fluviale","contexte":"","type":"mot","francais":"l'infrastructure routière et fluviale"}
 {"cle":"l'inondation","contexte":"","type":"mot","francais":"l'inondation"}
@@ -3794,7 +3789,6 @@
 {"cle":"l'os","contexte":"","type":"mot","francais":"l'os"}
 {"cle":"l'os à moelle","contexte":"","type":"mot","francais":"l'os à moelle"}
 {"cle":"l'os, les os","contexte":"","type":"mot","francais":"l'os, les os"}
-{"cle":"l'ostéopathe","contexte":"","type":"mot","francais":"l'ostéopathe"}
 {"cle":"l'otite","contexte":"","type":"mot","francais":"l'otite"}
 {"cle":"l'ouest","contexte":"","type":"mot","francais":"l'ouest"}
 {"cle":"l'ouragan","contexte":"","type":"mot","francais":"l'ouragan"}
@@ -4442,7 +4436,6 @@
 {"cle":"la salle à manger","contexte":"","type":"mot","francais":"la salle à manger"}
 {"cle":"la sandale, les sandales","contexte":"","type":"mot","francais":"la sandale, les sandales"}
 {"cle":"la santé vient en mangeant","contexte":"","type":"expression","francais":"La santé vient en mangeant"}
-{"cle":"la santé, être en bonne","contexte":"","type":"expression","francais":"la santé, être en bonne"}
 {"cle":"la sarcelle","contexte":"","type":"mot","francais":"la sarcelle"}
 {"cle":"la sarcelle d'été...d'hiver","contexte":"","type":"mot","francais":"la sarcelle d'été...d'hiver"}
 {"cle":"la sardine","contexte":"","type":"mot","francais":"la sardine"}
@@ -4454,7 +4447,6 @@
 {"cle":"la saumonette","contexte":"","type":"mot","francais":"la saumonette"}
 {"cle":"la sauterelle","contexte":"","type":"mot","francais":"la sauterelle"}
 {"cle":"la scabieuse","contexte":"","type":"mot","francais":"la scabieuse"}
-{"cle":"la scarlatine","contexte":"","type":"mot","francais":"la scarlatine"}
 {"cle":"la sculpture","contexte":"","type":"mot","francais":"la sculpture"}
 {"cle":"la seiche","contexte":"","type":"mot","francais":"la seiche"}
 {"cle":"la selle","contexte":"","type":"mot","francais":"la selle"}
@@ -4496,7 +4488,6 @@
 {"cle":"la tour de contrôle","contexte":"","type":"mot","francais":"la tour de contrôle"}
 {"cle":"la toureterelle","contexte":"","type":"mot","francais":"la toureterelle"}
 {"cle":"la tourterelle","contexte":"","type":"mot","francais":"la tourterelle"}
-{"cle":"la toux","contexte":"","type":"mot","francais":"la toux"}
 {"cle":"la tranche de pain","contexte":"","type":"mot","francais":"la tranche de pain"}
 {"cle":"la trompette-des-morts","contexte":"","type":"mot","francais":"la trompette-des-morts"}
 {"cle":"la trotinette","contexte":"","type":"mot","francais":"la trotinette"}
@@ -4685,7 +4676,6 @@
 {"cle":"le bûcheron, la dorêt","contexte":"","type":"mot","francais":"le bûcheron, la dorêt"}
 {"cle":"le bœuf","contexte":"","type":"mot","francais":"le bœuf"}
 {"cle":"le cabillaud","contexte":"","type":"mot","francais":"le cabillaud"}
-{"cle":"le cabinet","contexte":"","type":"mot","francais":"le cabinet"}
 {"cle":"le cabri","contexte":"","type":"mot","francais":"le cabri"}
 {"cle":"le cacao","contexte":"","type":"mot","francais":"le cacao"}
 {"cle":"le café","contexte":"","type":"mot","francais":"le café"}
@@ -4866,7 +4856,6 @@
 {"cle":"le cœur","contexte":"","type":"mot","francais":"le cœur"}
 {"cle":"le daim","contexte":"","type":"mot","francais":"le daim"}
 {"cle":"le demi-frère","contexte":"","type":"mot","francais":"le demi-frère"}
-{"cle":"le dentiste","contexte":"","type":"mot","francais":"le dentiste"}
 {"cle":"le derrière","contexte":"","type":"mot","francais":"le derrière"}
 {"cle":"le dictionnaire","contexte":"","type":"mot","francais":"le dictionnaire"}
 {"cle":"le digestif","contexte":"","type":"mot","francais":"le digestif"}
@@ -5098,7 +5087,6 @@
 {"cle":"le marteau","contexte":"","type":"mot","francais":"le marteau"}
 {"cle":"le martin-pêcheur","contexte":"","type":"mot","francais":"le martin-pêcheur"}
 {"cle":"le martinet","contexte":"","type":"mot","francais":"le martinet"}
-{"cle":"le masseur-kinésithérapeute","contexte":"","type":"mot","francais":"le masseur-kinésithérapeute"}
 {"cle":"le matériel","contexte":"","type":"mot","francais":"le matériel"}
 {"cle":"le matériel agricole","contexte":"","type":"mot","francais":"le matériel agricole"}
 {"cle":"le mauvais temps, le temps de chien","contexte":"","type":"mot","francais":"le mauvais temps, le temps de chien"}
@@ -5153,7 +5141,6 @@
 {"cle":"le myosotis","contexte":"","type":"mot","francais":"le myosotis"}
 {"cle":"le mètre","contexte":"","type":"mot","francais":"le mètre"}
 {"cle":"le médecin scolaire","contexte":"","type":"mot","francais":"le médecin scolaire"}
-{"cle":"le médecin...de famille","contexte":"","type":"mot","francais":"le médecin...de famille"}
 {"cle":"le mélèze","contexte":"","type":"mot","francais":"le mélèze"}
 {"cle":"le ménage","contexte":"","type":"mot","francais":"Le ménage"}
 {"cle":"le métro","contexte":"","type":"mot","francais":"le métro"}
@@ -5486,7 +5473,6 @@
 {"cle":"le verglas","contexte":"","type":"mot","francais":"le verglas"}
 {"cle":"le vermouth","contexte":"","type":"mot","francais":"le vermouth"}
 {"cle":"le verrat","contexte":"","type":"mot","francais":"le verrat"}
-{"cle":"le vertige","contexte":"","type":"mot","francais":"le vertige"}
 {"cle":"le veuf","contexte":"","type":"mot","francais":"le veuf"}
 {"cle":"le vieux bouc veut une jeune chèvre","contexte":"","type":"proverbe","francais":"le vieux bouc veut une jeune chèvre"}
 {"cle":"le vigneron","contexte":"","type":"mot","francais":"le vigneron"}
@@ -5659,7 +5645,6 @@
 {"cle":"les poissons d'eau douce","contexte":"","type":"mot","francais":"les poissons d'eau douce"}
 {"cle":"les poissons deau douce","contexte":"","type":"mot","francais":"les poissons deau douce"}
 {"cle":"les prairies","contexte":"","type":"mot","francais":"les prairies"}
-{"cle":"les professions paramédicales","contexte":"","type":"mot","francais":"les professions paramédicales"}
 {"cle":"les promenades, les sorties","contexte":"","type":"mot","francais":"Les promenades, les sorties"}
 {"cle":"les prévisions météoroliques","contexte":"","type":"mot","francais":"les prévisions météoroliques"}
 {"cle":"les quatre goûts","contexte":"","type":"mot","francais":"les quatre goûts"}
@@ -5687,7 +5672,6 @@
 {"cle":"les vendanges","contexte":"","type":"mot","francais":"Les vendanges"}
 {"cle":"les vendangeurs","contexte":"","type":"mot","francais":"les vendangeurs"}
 {"cle":"les verbes utiles","contexte":"","type":"mot","francais":"Les verbes utiles"}
-{"cle":"les vertiges","contexte":"","type":"mot","francais":"les vertiges"}
 {"cle":"les villes alsaciennes","contexte":"","type":"mot","francais":"Les villes alsaciennes"}
 {"cle":"les vinaigres","contexte":"","type":"mot","francais":"les vinaigres"}
 {"cle":"les volailles","contexte":"","type":"mot","francais":"les volailles"}

@@ -43,6 +43,18 @@ RÈGLES APPLIQUÉES (validées par l'Orchestrateur)
   fusionné » dans doublons.txt.
 - region : absente hors code 67/68 ; contexte = "".
 
+FORMATS DE LA SECONDE PASSE (02/12/2026)
+---------------------------------------
+- Pages GRAS (PAGES_GRAS) : chaque ligne est un <div style="text-align:JUSTIFY">.
+  Triplet = français en gras, alsacien en romain, allemand en italique. Le triplet
+  vient du style, jamais du rang. Ligne sans ce motif : hors-motif.txt, jamais
+  réparée. Glose « - » dans le français ou glose allemande dans l'alsacien : omis
+  et listé dans decalages.txt. Référence = fichier#L<ligne>.<indice de la ligne
+  styled> (le brut est minifié, plusieurs entrées partagent un numéro de ligne).
+- Pages HORS (PAGES_HORS) : pages qui ne sont pas des triplets, omises en entier,
+  avec la raison, dans pages-hors-triplets.txt. Jamais lues.
+- Toutes les autres pages : format ns-normal ci-dessus (rang de 3 par bloc).
+
 REJOUABILITÉ
 ------------
 Deux exécutions successives sur le même brut produisent un JSONL identique.
@@ -65,6 +77,8 @@ OUT_PARENS = RAW / "parentheses.txt"
 OUT_BR = RAW / "br.txt"
 OUT_DECAL = RAW / "decalages.txt"
 OUT_RETIRE = RAW / "retirees.txt"
+OUT_HORS_MOTIF = RAW / "hors-motif.txt"
+OUT_PAGES = RAW / "pages-hors-triplets.txt"
 
 SOURCE_CODE = "ledermann"
 MIN_MOTS_PHRASE = 3
@@ -97,6 +111,42 @@ MOTS_FR = re.compile(
     re.IGNORECASE)
 
 VOID = {"br", "img", "hr", "meta", "link", "input", "source", "wbr"}
+
+# Seconde passe (02/12/2026). Deux formats de plus, mêmes règles que le reste :
+# - GRAS : français en gras, alsacien en romain, allemand en italique, chacun dans
+#   son <div style="text-align:JUSTIFY">. Triplets reconnus au style, jamais au rang.
+# - HORS : pages qui ne sont pas des triplets (paires alsacien / français, tableaux,
+#   proverbes, toponymes en paires). Omises en entier et listées, jamais lues.
+PAGES_GRAS = {
+    "dico-p.-2.html",
+    "dico-p.-3.html",
+    "dico-p.-4.html",
+    "les-animaux-sauvages-gibier-oiseaux-poissons-et-insectes-exotiques.html",
+}
+PAGES_HORS = {
+    "dictionnaire.html": "mise en forme mixte : 125 lignes en bloc (rang décalé) et 243 lignes sans gras au français, pas de triplets fiables",
+    "lieux-d-alsace.html": "paires gras / romain sans allemand : toponymes à rapprocher des communes, à traiter à part",
+    "zahle.html": "tableau de nombres (1 à 9, paires de graphies), pas un triplet",
+    "dictons-proverbes-legendes.html": "proverbes et légendes en prose, pas un triplet",
+    "holz.html": "proverbes et textes en paires alsacien / français",
+    "veh-watter-famelie.html": "expressions en paires alsacien / français, 86 lignes",
+    "noms-d-oiseaux.html": "expressions en paires alsacien / français, 68 lignes",
+    "specialites-alsaciennes.html": "définitions et textes longs, pas un triplet",
+    "dictionnaire-toponymique.html": "dictionnaire toponymique du Florival, hors périmètre de la seconde passe",
+    "p.2.html": "proverbes en paires alsacien / français",
+    "p.2-traductions.html": "traductions en paires, hors triplets",
+    "p.3.html": "proverbes en paires alsacien / français",
+    "p.3-val-des-nonnes.html": "textes en paires, hors triplets",
+    "p.4.html": "proverbes en paires alsacien / français",
+    "p.4-temoignages.html": "témoignages en prose, hors triplets",
+    "p.5.html": "proverbes en paires alsacien / français",
+    "p.5-le-bonheur-alsacien.html": "texte en prose, hors triplets",
+}
+
+# Garde de contenu du format gras : un tiret de glose dans le français ou une
+# glose allemande dans l'alsacien trahit une entrée qui ne tient pas en triplet.
+GLOSE_FR = " - "
+GLOSE_DE = re.compile(r" - (der|die|das|den|dem|d['’]r|dr)", re.IGNORECASE)
 
 
 class Noeud:
@@ -257,6 +307,92 @@ def decalage(ref_bloc, textes):
             + " | ".join(f"[{k + 1}] {textes[k]}" for k in autour))
 
 
+class Gras(HTMLParser):
+    """Lignes <div style="text-align:JUSTIFY"> : texte, gras, italique, ligne du brut."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.pile, self.lignes = [], []
+        self.cur = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "div" and "justify" in (dict(attrs).get("style") or "").replace(" ", "").lower():
+            self.cur = {"txt": [], "b": 0, "i": 0, "ligne": self.getpos()[0]}
+            self.pile.append(("div", self.cur))
+            return
+        if self.cur is not None and tag in ("b", "strong"):
+            self.cur["b"] += 1
+        if self.cur is not None and tag in ("i", "em"):
+            self.cur["i"] += 1
+        if tag not in VOID:
+            self.pile.append((tag, None))
+
+    def handle_endtag(self, tag):
+        for k in range(len(self.pile) - 1, -1, -1):
+            if self.pile[k][0] == tag:
+                kind, c = self.pile[k]
+                del self.pile[k:]
+                if kind == "div" and c is not None:
+                    t = re.sub(r"\s+", " ", "".join(c["txt"]).replace("\xa0", " ")).strip()
+                    if t:
+                        self.lignes.append((t, c["b"] > 0, c["i"] > 0, c["ligne"]))
+                    self.cur = None
+                return
+
+    def handle_data(self, d):
+        if self.cur is not None:
+            self.cur["txt"].append(d)
+
+
+def triplets_gras(lignes, nom, rapport):
+    """Triplets français gras / alsacien romain / allemand italique, lus au style.
+
+    Une ligne qui ne tient pas le motif (ni français gras suivi d'un alsacien romain
+    et d'un allemand italique) est listée dans hors-motif.txt, jamais réparée.
+    Une lettre de section (« E », gras) est sautée. Le triplet vient du style,
+    pas du rang : un décalage ne peut pas apparier deux lignes d'entrées différentes.
+    """
+    i, n = 0, len(lignes)
+    while i < n:
+        t, gras, ital, ln = lignes[i]
+        # Le brut est une ligne minifiée : plusieurs entrées partagent un numéro de ligne.
+        # L'indice de la ligne styled rend la référence unique et rejouable.
+        ref = f"{nom}#L{ln}.{i}"
+        if gras and not ital and re.fullmatch(r"[A-ZÀ-ÖØ-Ý]", t):
+            i += 1
+            continue
+        if i + 2 < n and gras and not ital:
+            als = lignes[i + 1]
+            de = lignes[i + 2]
+            if not als[1] and not als[2] and de[2] and not de[1]:
+                rapport["gras_lignes"] += 1
+                garde = GARDE_ARTICLE.match(t)
+                if GLOSE_FR in t:
+                    rapport["decalages"].append(f"{ref} : « {t} » omis, tiret de glose dans le français")
+                elif garde:
+                    rapport["decalages"].append(f"{ref} : « {t} » omis, français à article alsacien ou allemand")
+                elif GLOSE_DE.search(als[0]):
+                    rapport["decalages"].append(f"{ref} : « {als[0]} » omis, glose allemande dans l'alsacien")
+                else:
+                    rapport["triplets"] += 1
+                    entrees_triplet = emettre(t, als[0], ref, rapport)
+                    rapport.setdefault("sortie", []).extend(entrees_triplet)
+                i += 3
+                continue
+        rapport["hors_motif"].append(f"{ref} : {t}")
+        i += 1
+
+
+def lire_page_gras(chemin, rapport):
+    p = Gras()
+    p.feed(chemin.read_text(encoding="utf-8", errors="replace"))
+    lignes = p.lignes
+    rapport["sortie"] = []
+    triplets_gras(lignes, chemin.name, rapport)
+    return rapport.pop("sortie")
+
+
+
 def lire_page(chemin, rapport):
     arbre = Arbre()
     arbre.feed(chemin.read_text(encoding="utf-8", errors="replace"))
@@ -303,13 +439,18 @@ def lire_page(chemin, rapport):
 
 def main():
     rapport = {"triplets": 0, "exclus": [], "omis": [], "codes": [], "parentheses": [], "br": [], "doublons": [],
-               "decalages": [], "retirees": []}
+               "decalages": [], "retirees": [], "hors_motif": [], "pages_hors": [], "gras_lignes": 0}
     pages = sorted(RAW.glob("*.html"))
     if not pages:
         sys.exit(f"aucun brut trouvé : {RAW}")
     tout = []
     for p in pages:
-        tout.extend(lire_page(p, rapport))
+        if p.name in PAGES_HORS:
+            rapport["pages_hors"].append(f"{p.name} : {PAGES_HORS[p.name]}")
+        elif p.name in PAGES_GRAS:
+            tout.extend(lire_page_gras(p, rapport))
+        else:
+            tout.extend(lire_page(p, rapport))
 
     vus, lignes = {}, []
     for e in tout:
@@ -327,7 +468,8 @@ def main():
     for chemin, liste in ((OUT_DOU, rapport["doublons"]), (OUT_OMIS, rapport["omis"]),
                           (OUT_EXCL, rapport["exclus"]), (OUT_CODES, rapport["codes"]),
                           (OUT_PARENS, rapport["parentheses"]), (OUT_BR, rapport["br"]),
-                          (OUT_DECAL, rapport["decalages"]), (OUT_RETIRE, rapport["retirees"])):
+                          (OUT_DECAL, rapport["decalages"]), (OUT_RETIRE, rapport["retirees"]),
+                          (OUT_HORS_MOTIF, rapport["hors_motif"]), (OUT_PAGES, rapport["pages_hors"])):
         with chemin.open("w", encoding="utf-8", newline="\n") as f:
             for x in liste:
                 f.write(x + "\n")

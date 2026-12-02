@@ -1,0 +1,16 @@
+dictionnaire-toponymique.html : dictionnaire toponymique du Florival, hors périmètre de la seconde passe
+dictionnaire.html : mise en forme mixte : 125 lignes en bloc (rang décalé) et 243 lignes sans gras au français, pas de triplets fiables
+dictons-proverbes-legendes.html : proverbes et légendes en prose, pas un triplet
+holz.html : proverbes et textes en paires alsacien / français
+lieux-d-alsace.html : paires gras / romain sans allemand : toponymes à rapprocher des communes, à traiter à part
+noms-d-oiseaux.html : expressions en paires alsacien / français, 68 lignes
+p.2-traductions.html : traductions en paires, hors triplets
+p.2.html : proverbes en paires alsacien / français
+p.3-val-des-nonnes.html : textes en paires, hors triplets
+p.3.html : proverbes en paires alsacien / français
+p.4-temoignages.html : témoignages en prose, hors triplets
+p.4.html : proverbes en paires alsacien / français
+p.5.html : proverbes en paires alsacien / français
+specialites-alsaciennes.html : définitions et textes longs, pas un triplet
+veh-watter-famelie.html : expressions en paires alsacien / français, 86 lignes
+zahle.html : tableau de nombres (1 à 9, paires de graphies), pas un triplet

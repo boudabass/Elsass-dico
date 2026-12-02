@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { BookOpen, Dices, Map, Search, ShieldCheck, User, type LucideIcon } from "lucide-react";
+import { BookOpen, Dices, LayoutGrid, Map, Search, ShieldCheck, User, type LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAuth } from "@/components/auth-provider";
 import { lireUrlOnglet } from "@/lib/cache-navigation";
@@ -34,13 +34,17 @@ import { lireUrlOnglet } from "@/lib/cache-navigation";
 // TÂCHE (Signaler, Proposer un mot) restent sans nav : on ne « navigue » pas
 // depuis eux, on les termine ou on les ferme.
 
-export type OngletRacine = "recherche" | "dictionnaire" | "carte" | "jeu" | "compte" | "admin";
+export type OngletRacine = "recherche" | "dictionnaire" | "themes" | "carte" | "jeu" | "compte" | "admin";
 
 type Onglet = { cle: OngletRacine; href: string; icone: LucideIcon; libelle: string };
 
 export const ONGLETS: Onglet[] = [
   { cle: "recherche", href: "/recherche", icone: Search, libelle: "Recherche" },
   { cle: "dictionnaire", href: "/dictionnaire", icone: BookOpen, libelle: "Dictionnaire" },
+  // 02/12/2026, décision de John : « Thèmes » dans le rail seulement (tablette et
+  // ordinateur). Sur téléphone, la barre du bas garde ses cinq onglets : le lien
+  // « Parcourir par thème » reste en haut du Dictionnaire.
+  { cle: "themes", href: "/themes", icone: LayoutGrid, libelle: "Thèmes" },
   { cle: "carte", href: "/carte", icone: Map, libelle: "Carte" },
   // Le jeu « Quel village dit ça ? » (25/09/2026). Pas de nom propre : il fait
   // partie du dico, l'onglet dit seulement ce qu'on y trouve.
@@ -121,9 +125,12 @@ export function AppNavShell({ actif }: { actif: OngletRacine }) {
         aria-label="Navigation"
         className="fixed inset-x-0 bottom-0 z-30 flex h-16 border-t border-border bg-background pb-[env(safe-area-inset-bottom)] md:hidden"
       >
-        {onglets.filter((o) => o.cle !== "admin").map((onglet) => {
+        {/* 02/12/2026 : « themes » est hors barre (rail seulement). Sur /themes, aucun
+            onglet de la barre n'était actif : le Dictionnaire, auquel la page
+            appartient, le reste pour ne pas perdre le repère. */}
+        {onglets.filter((o) => o.cle !== "admin" && o.cle !== "themes").map((onglet) => {
           const { cle, icone: Icone, libelle } = onglet;
-          const estActif = actif === cle;
+          const estActif = actif === cle || (actif === "themes" && cle === "dictionnaire");
           return (
             <Link
               key={cle}

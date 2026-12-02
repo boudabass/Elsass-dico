@@ -20,7 +20,7 @@ export default async function ThemePage({ params }: { params: Promise<{ slug: st
   const comptes = await comptesParTheme();
   const entete = (
     <>
-      <AppHeader variant="root" actif="dictionnaire" titre={theme.nom} />
+      <AppHeader variant="root" actif="themes" titre={theme.nom} />
       <div className="flex flex-wrap items-baseline justify-between gap-2 px-4 pt-3">
         <Link href="/themes" className="text-sm font-semibold text-sens-texte underline-offset-4 hover:underline">
           Tous les thèmes

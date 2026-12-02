@@ -3939,3 +3939,9 @@ Port 5444 ouvert par John le temps des scripts, puis à refermer. Tous les scrip
   - `/themes` : rail ordinateur, « Thèmes » actif, comptes par thème affichés.
 
 - **Ce qui reste** : `holz` et `veh-watter-famelie` non lisibles en paires (prose et définitions) ; les 25 lieux non rapprochés ; les PDF OLCA ; `le-quotidien` (pas d'instantané).
+
+## Une seule liste en haut du Dictionnaire (02/12/2026)
+
+- **Décision de John (02/12)** : l'en-tête du Dictionnaire était trop chargé. Il reste une seule liste déroulante, qui réunit les catégories (Tout, Mots, Expressions, Insultes, Villages, Prénoms) et les thèmes. Le lien « Parcourir par thème » et les pastilles sont supprimés. Le choix est le filtre lui-même : même valeur d'URL (`filtre=`), même prédicat côté serveur, rien ne change dans `lib/dictionnaire.ts`.
+- **Sur ordinateur**, les thèmes se parcourent aussi par le rail (« Thèmes »). **Sur téléphone**, il n'y a plus de lien vers `/themes` depuis le Dictionnaire : voulu. Les routes `/themes` restent.
+- Code : `src/components/dictionnaire-az.tsx`, bloc `!filtreFixe`. L'import de `themeDuFiltre` est retiré, celui de `Link` reste (d'autres liens de la page).

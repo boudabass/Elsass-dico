@@ -20,7 +20,6 @@ import {
   FILTRES_DICO,
   LIBELLES_FILTRE_DICO,
   entreParentheses,
-  themeDuFiltre,
   formeDictionnaire,
   lienForme,
   lireFiltre,
@@ -271,51 +270,29 @@ function DictionnaireContenu({ filtreFixe, cheminBase = "/dictionnaire", entete 
 
       <div className="border-b border-border">
         {!filtreFixe && (
-          <>
-            {/* Le choix d'un thème (30/11/2026) : même filtre que les catégories, donc
-                il change les lettres. Une seule valeur à la fois, comme pour les types. */}
-            <div className="flex items-center gap-2 px-4 pt-3">
-              <select
-                aria-label="Choisir un thème"
-                value={themeDuFiltre(filtre) ?? ""}
-                onChange={(e) => choisirFiltre(e.target.value ? (`theme:${e.target.value}` as FiltreDico) : "tout")}
-                className="h-9 min-w-0 flex-1 rounded-full border border-bordure-forte bg-background px-3 text-sm font-semibold text-foreground"
-              >
-                <option value="">Par thème…</option>
-                {THEMES.map((t) => (
-                  <option key={t.slug} value={t.slug}>{t.nom}</option>
+          // 02/12/2026, décision de John : une seule liste déroulante, qui réunit les
+          // catégories et les thèmes. Le choix est le filtre lui-même : il change les
+          // lettres, une seule valeur à la fois. Plus de lien « Parcourir par thème »
+          // ni de pastilles. Sur téléphone, il n'y a plus de lien vers /themes : voulu.
+          <div className="px-4 pt-3 pb-2">
+            <select
+              aria-label="Choisir ce qu'on affiche : une catégorie ou un thème"
+              value={filtre}
+              onChange={(e) => choisirFiltre(e.target.value as FiltreDico)}
+              className="h-9 w-full rounded-full border border-bordure-forte bg-background px-3 text-sm font-semibold text-foreground"
+            >
+              <optgroup label="Catégories">
+                {FILTRES_DICO.map((f) => (
+                  <option key={f} value={f}>{LIBELLES_FILTRE_DICO[f]}</option>
                 ))}
-              </select>
-              <Link href="/themes" className="shrink-0 text-sm font-semibold text-sens-texte underline-offset-4 hover:underline">
-                Parcourir par thème
-              </Link>
-            </div>
-
-            {/* Le filtre se lit avant l'alphabet : il change les lettres. Même
-                défilement horizontal que l'alphabet, sur mobile. Actif = contour
-                et fond de sens, pour se distinguer des pastilles pleines. */}
-            <div role="group" aria-label="Catégorie" className="flex gap-2 overflow-x-auto px-4 pb-2 pt-2">
-              {FILTRES_DICO.map((f) => {
-                const actif = filtre === f;
-                return (
-                  <button
-                    key={f}
-                    type="button"
-                    aria-pressed={actif}
-                    onClick={() => choisirFiltre(f)}
-                    className={cn(
-                      "flex h-9 shrink-0 items-center rounded-full border px-3.5 text-sm font-semibold transition-colors",
-                      actif
-                        ? "border-sens-500 bg-sens-50 text-sens-texte"
-                        : "border-bordure-forte text-foreground hover:bg-neutre-50",
-                    )}
-                  >
-                    {LIBELLES_FILTRE_DICO[f]}
-                  </button>
-                );
-              })}
-            </div>
-          </>
+              </optgroup>
+              <optgroup label="Thèmes">
+                {THEMES.map((t) => (
+                  <option key={t.slug} value={`theme:${t.slug}`}>{t.nom}</option>
+                ))}
+              </optgroup>
+            </select>
+          </div>
         )}
 
         <div className="flex gap-1.5 overflow-x-auto px-4 pb-1 pt-1">

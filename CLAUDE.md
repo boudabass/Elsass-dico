@@ -180,11 +180,13 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
 - Toutes les étapes de la refonte sont faites (dérivation, session, fiches
   publiques, admin, carte, contribution, jeu, deux sens).
 - **Thèmes** (« Parcourir par thème », `/themes`) : **En production** : PR #118,
-  merge `528bd90`, 30/11. Accès : liste « Par thème… » et lien « Parcourir par
-  thème » en haut du Dictionnaire, et « Thèmes » dans le rail ordinateur et
-  tablette (décision de John, 02/12). La barre du bas, sur téléphone, reste à
-  cinq onglets, sans Thèmes. Le bloc « Thèmes signalés » de l'admin ne s'affiche
-  qu'avec un signalement : pas encore vu à l'écran. Journal du 30/11 et du 02/12.
+  merge `528bd90`, 30/11. Accès : « Thèmes » dans le rail ordinateur et tablette
+  (décision de John, 02/12), et, en haut du Dictionnaire, une seule liste
+  déroulante qui réunit les catégories et les thèmes (décision de John, 02/12 ;
+  le lien « Parcourir par thème » et les pastilles ont disparu). La barre du bas,
+  sur téléphone, reste à cinq onglets, sans Thèmes. Le bloc « Thèmes signalés » de
+  l'admin ne s'affiche qu'avec un signalement : pas encore vu à l'écran. Journal
+  du 30/11 et du 02/12.
 - **Lancement public fait** : annonce et pub depuis le 26/10, défi sur les
   réseaux depuis le 28/10 (`MET_DEFI_DICO_HEBDO`, dimanche et mercredi à
   17 h). Au 04/11 : 15 membres, 6 abonnés aux notifications.
@@ -198,9 +200,11 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   (séries à 0). Ne plus changer `LANCEMENT` : les numéros publiés en
   dépendent.
 - **En production** : PR #108 (17/10), filtre du dictionnaire A-Z (Tout,
-  Mots, Expressions, Insultes, Villages, Prénoms, deux sens ; **insulte =
-  `contexte = 'insulte'`, pas un type**, prédicat `correspondAuFiltre()` et
-  son miroir SQL `conditionFiltre()` à garder identiques), barre du haut
+  Mots, Expressions, Insultes, Villages, Prénoms, deux sens ; depuis le 02/12, ces
+  catégories et les thèmes sont dans une seule liste déroulante, plus des
+  pastilles ; **insulte = `contexte = 'insulte'`, pas un type**, prédicat
+  `correspondAuFiltre()` et son miroir SQL `conditionFiltre()` à garder
+  identiques), barre du haut
   retirée sur mobile (Mon espace dans la barre du bas, Admin hors de la
   barre mobile : 5 onglets au plus), case « C'est une insulte » à la
   contribution, fiches jumelles mot/expression réunies en expression.

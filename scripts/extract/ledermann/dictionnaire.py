@@ -79,6 +79,8 @@ OUT_DECAL = RAW / "decalages.txt"
 OUT_RETIRE = RAW / "retirees.txt"
 OUT_HORS_MOTIF = RAW / "hors-motif.txt"
 OUT_PAGES = RAW / "pages-hors-triplets.txt"
+OUT_ARTICLE = RAW / "article.txt"
+OUT_LIEUX_NON = RAW / "lieux-non-rapproches.txt"
 
 SOURCE_CODE = "ledermann"
 MIN_MOTS_PHRASE = 3
@@ -125,28 +127,23 @@ PAGES_GRAS = {
 }
 PAGES_HORS = {
     "dictionnaire.html": "mise en forme mixte : 125 lignes en bloc (rang décalé) et 243 lignes sans gras au français, pas de triplets fiables",
-    "lieux-d-alsace.html": "paires gras / romain sans allemand : toponymes à rapprocher des communes, à traiter à part",
-    "zahle.html": "tableau de nombres (1 à 9, paires de graphies), pas un triplet",
+    "zahle.html": "tableau de nombres (1 à 9, paires de graphies), pas un triplet ni une paire",
+    "holz.html": "prose et définitions avec gras sur les mots, pas des paires alsacien / français",
+    "veh-watter-famelie.html": "prose et définitions avec gras sur les mots, pas des paires alsacien / français",
+    "noms-d-oiseaux.html": "menu de navigation, pas des paires",
+    "specialites-alsaciennes.html": "définitions (gras sur le mot, puis explication), pas des paires",
     "dictons-proverbes-legendes.html": "proverbes et légendes en prose, pas un triplet",
-    "holz.html": "proverbes et textes en paires alsacien / français",
-    "veh-watter-famelie.html": "expressions en paires alsacien / français, 86 lignes",
-    "noms-d-oiseaux.html": "expressions en paires alsacien / français, 68 lignes",
-    "specialites-alsaciennes.html": "définitions et textes longs, pas un triplet",
     "dictionnaire-toponymique.html": "dictionnaire toponymique du Florival, hors périmètre de la seconde passe",
-    "p.2.html": "proverbes en paires alsacien / français",
     "p.2-traductions.html": "traductions en paires, hors triplets",
-    "p.3.html": "proverbes en paires alsacien / français",
     "p.3-val-des-nonnes.html": "textes en paires, hors triplets",
-    "p.4.html": "proverbes en paires alsacien / français",
     "p.4-temoignages.html": "témoignages en prose, hors triplets",
-    "p.5.html": "proverbes en paires alsacien / français",
     "p.5-le-bonheur-alsacien.html": "texte en prose, hors triplets",
 }
 
 # Garde de contenu du format gras : un tiret de glose dans le français ou une
 # glose allemande dans l'alsacien trahit une entrée qui ne tient pas en triplet.
 GLOSE_FR = " - "
-GLOSE_DE = re.compile(r" - (der|die|das|den|dem|d['’]r|dr)", re.IGNORECASE)
+GLOSE_DE = re.compile(r" - (der|die|das|den|dem|d['’]r|dr)", re.IGNORECASE)
 
 
 class Noeud:
@@ -239,6 +236,25 @@ def forme(francais, alsacien, region, graphie_fr, ligne_complete, ref):
     return e
 
 
+# Article rejeté après le nom dans le brut (« compte, le ») : remis en ordre naturel.
+# Seulement pour le suffixe exact « , le », « , la », « , les » ou « , l' ». Le reste
+# du français, et l'alsacien, ne change pas.
+ARTICLE_FIN = re.compile(r"^(.+), (le|la|les|l')$")
+ARTICLE_TRACE = re.compile(r",\s*(le|la|les|l')", re.IGNORECASE)
+
+
+def inverser_article(fr, ref, rapport):
+    m = ARTICLE_FIN.match(fr)
+    if m and "," not in m.group(1) and m.group(1).strip():
+        art, reste = m.group(2), m.group(1).strip()
+        nouveau = f"{art}{reste}" if art == "l'" else f"{art} {reste}"
+        rapport["article"].append(f"{ref} : « {fr} » → « {nouveau} »")
+        return nouveau
+    if ARTICLE_TRACE.search(fr):
+        rapport["article_non"].append(f"{ref} : « {fr} » laissé tel quel (article hors suffixe exact)")
+    return fr
+
+
 def emettre(fr, als, ref, rapport):
     """Une ou plusieurs attestations pour un triplet ; un code 67/68 sépare les formes."""
     francais = fr
@@ -246,6 +262,7 @@ def emettre(fr, als, ref, rapport):
     if m:
         rapport["parentheses"].append(f"{ref} : « {francais} » → « {francais[:m.start()]} »")
         francais = francais[:m.start()]
+    francais = inverser_article(francais.strip(), ref, rapport)
     if not CODE.search(" " + als):
         return [forme(francais, als, None, fr, als, ref)]
     sorties = []
@@ -393,6 +410,254 @@ def lire_page_gras(chemin, rapport):
 
 
 
+
+# Pages en paires (seconde passe, 02/12/2026) : proverbes, listes de graphies.
+# Chaque paragraphe est une paire : alsacien en gras, français en romain, dans un
+# même <div class="ns-normal">. Lu au style, jamais au rang. Une page dont une
+# seule ligne ne tient pas le motif est omise EN ENTIER (alternance irrégulière),
+# et listée dans pages-hors-triplets.txt avec la ligne fautive.
+PAGES_PAIRES = {
+    "p.2.html": "proverbe",
+    "p.3.html": "proverbe",
+    "p.4.html": "proverbe",
+    "p.5.html": "proverbe",
+}
+
+
+class Paires(HTMLParser):
+    """Paragraphes ns-normal : segments (texte, gras) dans l'ordre du brut."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.pile, self.out, self.cur, self.gras = [], [], None, 0
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        st = (a.get("style") or "").replace(" ", "").lower()
+        if tag == "div":
+            c = None
+            if "ns-normal" in (a.get("class") or "").split():
+                c = {"runs": [], "ligne": self.getpos()[0]}
+                self.cur = c
+            self.pile.append(("div", c))
+            return
+        if tag == "br" and self.cur is not None:
+            self.cur["runs"].append(("\n", False))
+            return
+        if tag in VOID:
+            return
+        g = tag in ("b", "strong") or "font-weight:bold" in st or "font-weight:700" in st
+        self.pile.append((tag, g))
+        if g:
+            self.gras += 1
+
+    def handle_endtag(self, tag):
+        for k in range(len(self.pile) - 1, -1, -1):
+            if self.pile[k][0] == tag:
+                kind, c = self.pile[k]
+                del self.pile[k:]
+                if kind == "div":
+                    if c is not None:
+                        self.out.append((c["ligne"], c["runs"]))
+                        self.cur = None
+                elif c:
+                    self.gras -= 1
+                return
+
+    def handle_data(self, d):
+        if self.cur is not None and d:
+            self.cur["runs"].append((d.replace("\xa0", " "), self.gras > 0))
+
+
+def segments_paire(runs):
+    """Segments contigus de même style. Un run d'espaces seul ne coupe pas un segment."""
+    segs = []
+    for t, g in runs:
+        if not t.strip():
+            if segs:
+                segs[-1] = (segs[-1][0] + t, segs[-1][1])
+            continue
+        if segs and segs[-1][1] == g:
+            segs[-1] = (segs[-1][0] + t, g)
+        else:
+            segs.append((t, g))
+    return [(re.sub(r"\s+", " ", t), g) for t, g in segs if re.sub(r"\s+", " ", t).strip()]
+
+
+def lire_page_paires(chemin, nom, type_fixe, rapport):
+    p = Paires()
+    p.feed(chemin.read_text(encoding="utf-8", errors="replace"))
+    entrees = []
+    commence = False
+    for ln, runs in p.out:
+        segs = segments_paire(runs)
+        if not segs:
+            continue
+        texte = "".join(t for t, _ in segs).strip()
+        ref = f"{nom}#L{ln}"
+        tout_gras = all(g for _, g in segs)
+        # En-tête de section : une seule lettre en gras (A, B, C…).
+        if tout_gras and re.fullmatch(r"[A-ZÀ-ÖØ-Ý]", texte):
+            commence = True
+            continue
+        # Titres du site avant le premier vrai paragraphe : tout en gras, court.
+        if not commence and tout_gras and len(texte.split()) <= 4:
+            rapport["pages_hors"].append(f"{ref} : titre « {texte} » (entête, non lu)")
+            continue
+        motif = (len(segs) >= 2 and segs[0][1] and all(g is False for _, g in segs[1:]))
+        commence = True
+        als = "".join(t for t, g in segs if g).strip().rstrip(",;").strip()
+        fr = "".join(t for t, g in segs if not g).strip()
+        # Un point en tête du français est la fin de la phrase alsacienne : il y reste.
+        m = re.match(r"^([.!?…])\s*", fr)
+        if m:
+            als, fr = als + m.group(1), fr[m.end():]
+        fr = fr.lstrip(",;: ").strip()
+        # Une coupure au milieu d'un mot (gras « i », romain « l ») : irrégulière.
+        coupe = any(
+            g and not segs[k + 1][1] and segs[k][0][-1:].isalnum() and segs[k + 1][0][:1].isalnum()
+            for k, (_, g) in enumerate(segs[:-1])
+        )
+        if coupe or not motif or not als or not fr:
+            rapport.setdefault("alternance", []).append(f"{ref} : « {texte[:120]} » ne tient pas le motif gras / romain")
+            continue
+        rapport["triplets"] += 1
+        for e in emettre(fr, als, ref, rapport):
+            # Type : un seul mot en français = « mot » ; une phrase qui finit par
+            # . ! ? ou … = « proverbe » ; plusieurs mots sans ponctuation finale =
+            # « expression ».
+            if len(e["francais"].split()) == 1:
+                e["type"] = "mot"
+            elif re.search(r"[.!?…]$", e["francais"]):
+                e["type"] = "proverbe"
+            else:
+                e["type"] = "expression"
+            e["graphie_origine"] = texte
+            entrees.append(e)
+    for ligne in rapport.pop("alternance", []):
+        rapport["pages_hors"].append(f"{ligne}, paragraphe omis")
+    return entrees
+
+
+# Lieux d'Alsace (seconde passe, 02/12/2026). Chaque ligne française en gras est
+# suivie de son alsacien en romain. Un nom français n'est rapproché d'une commune
+# que si UNE SEULE commune du référentiel (data/communes/communes.json) correspond,
+# sur le nom seul (casse, tirets, espaces, « St » / « Saint »). Sinon : listé dans
+# lieux-non-rapproches.txt, rien en base. Une ligne hors motif est omise et listée.
+COMMUNES_JSON = REPO / "data" / "communes" / "communes.json"
+LIEUX_PAGES = {"lieux-d-alsace.html"}
+# Dernière entrée de la liste sur la page : après elle, ce sont les légendes de photos.
+LIEUX_FIN = "les Vosges, les Hautes-"
+DEPARTEMENT = {"57": ("Moselle", None), "67": ("Bas-Rhin", "bas_rhin"), "68": ("Haut-Rhin", "haut_rhin")}
+
+
+class LignesDiv(HTMLParser):
+    """Chaque <div> sans <div> enfant : une ligne, avec ses segments gras / romain."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.pile, self.out, self.gras, self.cur = [], [], 0, None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "div":
+            if self.cur is not None:
+                self.cur["fils"] = True
+            self.cur = {"runs": [], "ligne": self.getpos()[0], "fils": False}
+            self.pile.append(("div", self.cur))
+            return
+        if tag == "br" and self.cur is not None:
+            self.cur["runs"].append(("\n", False))
+            return
+        if tag in VOID:
+            return
+        st = (dict(attrs).get("style") or "").replace(" ", "").lower()
+        g = tag in ("b", "strong") or "font-weight:bold" in st
+        self.pile.append((tag, g))
+        if g:
+            self.gras += 1
+
+    def handle_endtag(self, tag):
+        for k in range(len(self.pile) - 1, -1, -1):
+            if self.pile[k][0] == tag:
+                kind, c = self.pile[k]
+                del self.pile[k:]
+                if kind == "div":
+                    if c is not None and not c["fils"]:
+                        self.out.append((c["ligne"], c["runs"]))
+                    self.cur = None
+                elif c:
+                    self.gras -= 1
+                return
+
+    def handle_data(self, d):
+        if self.cur is not None and d:
+            self.cur["runs"].append((d.replace("\xa0", " "), self.gras > 0))
+
+
+def cle_commune(nom):
+    """Clé de rapprochement : casse, tirets et espaces, « St » = « Saint »."""
+    t = re.sub(r"[\-\s]+", " ", nom.strip().lower())
+    t = re.sub(r"^st ", "saint ", t)
+    t = re.sub(r"^ste ", "sainte ", t)
+    return re.sub(r" st ", " saint ", t)
+
+
+def lire_page_lieux(chemin, nom, rapport):
+    communes = json.loads(COMMUNES_JSON.read_text(encoding="utf-8"))
+    index = {}
+    for c in communes:
+        index.setdefault(cle_commune(c["nom"]), []).append(c)
+    q = LignesDiv()
+    q.feed(chemin.read_text(encoding="utf-8", errors="replace"))
+    lignes = []
+    for ln, runs in q.out:
+        segs = segments_paire(runs)
+        if segs:
+            lignes.append((ln, segs))
+    entrees, i, fin = [], 0, False
+    while i < len(lignes):
+        ln, segs = lignes[i]
+        ref = f"{nom}#L{ln}.{i}"
+        texte = "".join(t for t, _ in segs).strip()
+        if texte.startswith("photos R Ledermann"):
+            rapport["exclus"].append(f"{ref} : {texte}")
+            i += 1
+            continue
+        est_fr = len(segs) == 1 and segs[0][1]
+        suivant = lignes[i + 1][1] if i + 1 < len(lignes) else None
+        if fin or not (est_fr and suivant and len(suivant) == 1 and not suivant[0][1]):
+            # Après la dernière entrée de la liste, ce sont les légendes de photos :
+            # elles ne sont pas des lieux. Avant, une ligne hors motif est omise seule.
+            motif_perdu = "après la liste, non lu" if fin else "hors motif gras / romain, omis"
+            rapport["pages_hors"].append(f"{ref} : « {texte[:120]} » {motif_perdu}")
+            i += 1
+            continue
+        fr = segs[0][0].strip()
+        als = suivant[0][0].strip()
+        candidates = index.get(cle_commune(fr), [])
+        if len(candidates) == 1:
+            c = candidates[0]
+            dep, region = DEPARTEMENT.get(c["departement"], (c["departement"], None))
+            e = {
+                "source_code": SOURCE_CODE,
+                "francais": c["nom"],
+                "alsacien": als,
+                "graphie_origine": f"{fr}  {als}",
+                "type": "toponyme",
+                "contexte": dep,
+                "reference": ref,
+            }
+            if region:
+                e["region"] = region
+            entrees.append(e)
+            if fr == LIEUX_FIN:
+                fin = True
+        else:
+            motif = "aucune commune" if not candidates else f"{len(candidates)} communes"
+            rapport["lieux_non"].append(f"{ref} : « {fr} » → {als} ({motif}, non rapproché)")
+        i += 2
+    return entrees
+
 def lire_page(chemin, rapport):
     arbre = Arbre()
     arbre.feed(chemin.read_text(encoding="utf-8", errors="replace"))
@@ -439,13 +704,17 @@ def lire_page(chemin, rapport):
 
 def main():
     rapport = {"triplets": 0, "exclus": [], "omis": [], "codes": [], "parentheses": [], "br": [], "doublons": [],
-               "decalages": [], "retirees": [], "hors_motif": [], "pages_hors": [], "gras_lignes": 0}
+               "decalages": [], "retirees": [], "hors_motif": [], "pages_hors": [], "gras_lignes": 0, "article": [], "article_non": [], "lieux_non": []}
     pages = sorted(RAW.glob("*.html"))
     if not pages:
         sys.exit(f"aucun brut trouvé : {RAW}")
     tout = []
     for p in pages:
-        if p.name in PAGES_HORS:
+        if p.name in LIEUX_PAGES:
+            tout.extend(lire_page_lieux(p, p.name, rapport))
+        elif p.name in PAGES_PAIRES:
+            tout.extend(lire_page_paires(p, p.name, PAGES_PAIRES[p.name], rapport))
+        elif p.name in PAGES_HORS:
             rapport["pages_hors"].append(f"{p.name} : {PAGES_HORS[p.name]}")
         elif p.name in PAGES_GRAS:
             tout.extend(lire_page_gras(p, rapport))
@@ -469,7 +738,9 @@ def main():
                           (OUT_EXCL, rapport["exclus"]), (OUT_CODES, rapport["codes"]),
                           (OUT_PARENS, rapport["parentheses"]), (OUT_BR, rapport["br"]),
                           (OUT_DECAL, rapport["decalages"]), (OUT_RETIRE, rapport["retirees"]),
-                          (OUT_HORS_MOTIF, rapport["hors_motif"]), (OUT_PAGES, rapport["pages_hors"])):
+                          (OUT_HORS_MOTIF, rapport["hors_motif"]), (OUT_PAGES, rapport["pages_hors"]),
+                          (OUT_ARTICLE, rapport["article"] + rapport["article_non"]),
+                          (OUT_LIEUX_NON, rapport["lieux_non"])):
         with chemin.open("w", encoding="utf-8", newline="\n") as f:
             for x in liste:
                 f.write(x + "\n")

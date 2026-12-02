@@ -1,16 +1,81 @@
 dictionnaire-toponymique.html : dictionnaire toponymique du Florival, hors périmètre de la seconde passe
 dictionnaire.html : mise en forme mixte : 125 lignes en bloc (rang décalé) et 243 lignes sans gras au français, pas de triplets fiables
 dictons-proverbes-legendes.html : proverbes et légendes en prose, pas un triplet
-holz.html : proverbes et textes en paires alsacien / français
-lieux-d-alsace.html : paires gras / romain sans allemand : toponymes à rapprocher des communes, à traiter à part
-noms-d-oiseaux.html : expressions en paires alsacien / français, 68 lignes
+holz.html : prose et définitions avec gras sur les mots, pas des paires alsacien / français
+lieux-d-alsace.html#L132.0 : « CB5.addElement(["search","ecpv-7wehu8ucj8-i8z72",{"colorList":"ff767d8f,e1e1e1","searchTxt":"Rechercher","searchingTxt": » hors motif gras / romain, omis
+lieux-d-alsace.html#L135.1 : « CB5.addElement(["navigation2","ecpv-84x602v1gy-8cbco",{"sVAlign":"down","widthType":"max","sMargin":"2","action":"insert » hors motif gras / romain, omis
+lieux-d-alsace.html#L139.2 : « Cercle Emile Storck » hors motif gras / romain, omis
+lieux-d-alsace.html#L139.3 : « Emile Storck Kreis » hors motif gras / romain, omis
+lieux-d-alsace.html#L139.4 : « Guebwiller » hors motif gras / romain, omis
+lieux-d-alsace.html#L148.5 : « Emile Storck » hors motif gras / romain, omis
+lieux-d-alsace.html#L154.36 : « la maison à colombages » hors motif gras / romain, omis
+lieux-d-alsace.html#L154.37 : « 's Fàchwarkhüss » hors motif gras / romain, omis
+lieux-d-alsace.html#L160.62 : « Wìnterlàndschàft » hors motif gras / romain, omis
+lieux-d-alsace.html#L160.63 : « Chapelle du Sehring Guebwiller » hors motif gras / romain, omis
+lieux-d-alsace.html#L162.64 : « Spotjohr » hors motif gras / romain, omis
+lieux-d-alsace.html#L164.65 : « Summer » hors motif gras / romain, omis
+lieux-d-alsace.html#L167.68 : « dragon terrassé devant le Dompeter d'Avolsheim » hors motif gras / romain, omis
+lieux-d-alsace.html#L171.70 : « Spotjohr ìm Rabbarg » hors motif gras / romain, omis
+noms-d-oiseaux.html : menu de navigation, pas des paires
 p.2-traductions.html : traductions en paires, hors triplets
-p.2.html : proverbes en paires alsacien / français
+p.2.html#L139 : titre « Cercle Emile Storck » (entête, non lu)
+p.2.html#L139 : titre « Emile Storck Kreis » (entête, non lu)
+p.2.html#L139 : titre « Guebwiller » (entête, non lu)
+p.2.html#L148 : titre « Emile Storck » (entête, non lu)
+p.2.html#L154 : titre « Alsace » (entête, non lu)
+p.2.html#L154 : titre « Elsàss » (entête, non lu)
+p.2.html#L154 : « A Heideàngscht hà, avoir une peur bleue » ne tient pas le motif gras / romain, paragraphe omis
+p.2.html#L154 : « Àlti Lieb roschtet nìt, vieilles amours sont éternelles, elles ne rouillent pas, elles sont inoxydables. » ne tient pas le motif gras / romain, paragraphe omis
+p.2.html#L154 : « Ar, sie draiht dure, il, elle pète les plombs, déraille. » ne tient pas le motif gras / romain, paragraphe omis
+p.2.html#L154 : « Ar, sie ìsch àls Kìnd z'heiß gebàde wure, petit(e) Il, elle a été baigné(e) avec de l'eau trop chaude. » ne tient pas le motif gras / romain, paragraphe omis
+p.2.html#L154 : « Ar, sie làuift ìm Ràd wenn Vollmon ìsch, il tourne dans la roue quand la lune est pleine, cette roue rappelle la roue qu » ne tient pas le motif gras / romain, paragraphe omis
+p.2.html#L154 : « p.1, p.3, p.4, Veh, Watter, Fàmelie, Rund um's Holz, Schìmpfwärter » ne tient pas le motif gras / romain, paragraphe omis
 p.3-val-des-nonnes.html : textes en paires, hors triplets
-p.3.html : proverbes en paires alsacien / français
+p.3.html#L139 : titre « Cercle Emile Storck » (entête, non lu)
+p.3.html#L139 : titre « Emile Storck Kreis » (entête, non lu)
+p.3.html#L139 : titre « Guebwiller » (entête, non lu)
+p.3.html#L148 : titre « Emile Storck » (entête, non lu)
+p.3.html#L154 : « Bi-n-ra güate Hewàmm gìts kè Krìppel, avec une bonne sage-femme pas d'enfant malformé ou taré, souvent on sacrifiait l'e » ne tient pas le motif gras / romain, paragraphe omis
+p.3.html#L154 : « Dàs ìsch mìr Wurscht, je m'en fiche, je m'en bats les c... » ne tient pas le motif gras / romain, paragraphe omis
+p.3.html#L154 : « D' Nàtür geht ewer d' Lehr,  d' Nàtür ìsch ewer d'r Lehr,  la nature est un maitre d'apprentissage, sachez l'observer. » ne tient pas le motif gras / romain, paragraphe omis
+p.3.html#L154 : « D' Kìrch ìm Dorf loh, laisser l'église dans le village, faire un compromis. » ne tient pas le motif gras / romain, paragraphe omis
+p.3.html#L154 : « Drèikashoch, haut comme trois pommes, en Alsace on est haut comme trois fromages » ne tient pas le motif gras / romain, paragraphe omis
+p.3.html#L154 : « Dìrr wie-n-a Bohnestacke, sec comme un hareng. » ne tient pas le motif gras / romain, paragraphe omis
+p.3.html#L154 : « Ebber ìm Stìch lo, laisser quelqu'un en carafe, l'abandonner. » ne tient pas le motif gras / romain, paragraphe omis
+p.3.html#L154 : « Fàhre wie-n-a Hanker, Ar fàhrt wie-n-a Hanker, rouler comme un bourreau, il rouler à tombeau ouvert, sans se soucier des » ne tient pas le motif gras / romain, paragraphe omis
+p.3.html#L154 : « Ìch pfiff druf, je m'en balance. » ne tient pas le motif gras / romain, paragraphe omis
+p.3.html#L154 : « p.1, p.2, p.4, Veh, Watter, Fàmelie, Rund um's Holz, Schìmpfwärter » ne tient pas le motif gras / romain, paragraphe omis
 p.4-temoignages.html : témoignages en prose, hors triplets
-p.4.html : proverbes en paires alsacien / français
-p.5.html : proverbes en paires alsacien / français
-specialites-alsaciennes.html : définitions et textes longs, pas un triplet
-veh-watter-famelie.html : expressions en paires alsacien / français, 86 lignes
-zahle.html : tableau de nombres (1 à 9, paires de graphies), pas un triplet
+p.4.html#L139 : titre « Cercle Emile Storck » (entête, non lu)
+p.4.html#L139 : titre « Emile Storck Kreis » (entête, non lu)
+p.4.html#L139 : titre « Guebwiller » (entête, non lu)
+p.4.html#L148 : titre « Emile Storck » (entête, non lu)
+p.4.html#L154 : « Ìn jedem Nàrr gfàllt sini Kàpp. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Ìn d' Bàuimschüal geh. Faire l'école buissonnière. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Krànke Mensch, hàlwe Mensch. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Ma müass màche àss d' Kìrch ìm Dorf bliebt. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Mit ìhm ìsch nìt güat Kìrsche zasse, il est mauvais coucheur. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Pràwiahre geht ewers Studiare. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Umkehrt ìsch àui gfàhre! » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Untrem Decktebett sìn àlli einig, pas de désaccord sous la couette. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Wage eim Bàuim schlägt ma dr Wàld nìt kàhl. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Wàs d' Müater ìn's Harz trìfft, geht ìm Vàter nìt heecher àss 's Knie. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Wenn a àlti Schiir Fiir fàngt, flàckert si glich. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Wenn da àlt wìt ware, so blib vorne vu da Wiwer awag un hìnte vu da Rässer. Si tu veux devenir vieux, reste loin du deva » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « Wenn d'r Kopf awag ìsch, hàt dr Àrsch fiirowe. » ne tient pas le motif gras / romain, paragraphe omis
+p.4.html#L154 : « p.1, p.2, p.4, p.5 Veh, Watter, Fàmelie, Rund um's Holz, Schìmpfwärter » ne tient pas le motif gras / romain, paragraphe omis
+p.5.html#L139 : titre « Cercle Emile Storck » (entête, non lu)
+p.5.html#L139 : titre « Emile Storck Kreis » (entête, non lu)
+p.5.html#L139 : titre « Guebwiller » (entête, non lu)
+p.5.html#L148 : titre « Emile Storck » (entête, non lu)
+p.5.html#L154 : « Wie d'Àlte sìnge, so zwìtschre d' Junge. » ne tient pas le motif gras / romain, paragraphe omis
+p.5.html#L154 : « Wer's glàuibt wurd Seelig. » ne tient pas le motif gras / romain, paragraphe omis
+p.5.html#L154 : « Sources: » ne tient pas le motif gras / romain, paragraphe omis
+p.5.html#L154 : « Elsässische Dorfbilder by Joseph Leftz - Ed. Sutter Woerth » ne tient pas le motif gras / romain, paragraphe omis
+p.5.html#L154 : « Proverbes d'Alsace by H.J. Troxler - Ed Bastberg » ne tient pas le motif gras / romain, paragraphe omis
+p.5.html#L154 : « 1000 échantillons du vocabulaire alsacien by H. Walter - Journal l'Alsace » ne tient pas le motif gras / romain, paragraphe omis
+p.5.html#L154 : « En Alsace Traditions et Soins aux grandes étapes de la vie. by Fr. Sarg - Oberlin » ne tient pas le motif gras / romain, paragraphe omis
+p.5.html#L154 : « Fonds de l'auteur » ne tient pas le motif gras / romain, paragraphe omis
+specialites-alsaciennes.html : définitions (gras sur le mot, puis explication), pas des paires
+veh-watter-famelie.html : prose et définitions avec gras sur les mots, pas des paires alsacien / français
+zahle.html : tableau de nombres (1 à 9, paires de graphies), pas un triplet ni une paire

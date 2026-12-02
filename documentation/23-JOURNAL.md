@@ -3945,3 +3945,7 @@ Port 5444 ouvert par John le temps des scripts, puis à refermer. Tous les scrip
 - **Décision de John (02/12)** : l'en-tête du Dictionnaire était trop chargé. Il reste une seule liste déroulante, qui réunit les catégories (Tout, Mots, Expressions, Insultes, Villages, Prénoms) et les thèmes. Le lien « Parcourir par thème » et les pastilles sont supprimés. Le choix est le filtre lui-même : même valeur d'URL (`filtre=`), même prédicat côté serveur, rien ne change dans `lib/dictionnaire.ts`.
 - **Sur ordinateur**, les thèmes se parcourent aussi par le rail (« Thèmes »). **Sur téléphone**, il n'y a plus de lien vers `/themes` depuis le Dictionnaire : voulu. Les routes `/themes` restent.
 - Code : `src/components/dictionnaire-az.tsx`, bloc `!filtreFixe`. L'import de `themeDuFiltre` est retiré, celui de `Link` reste (d'autres liens de la page).
+
+## Libellé « Afficher : » devant la liste du Dictionnaire (03/12/2026)
+
+- Retour de John sur la liste unique : on voyait « Tout » sans savoir à quoi ça sert. Un libellé « Afficher : » est posé devant la liste (relié par `htmlFor`), et l'option « tout » se lit « Tout le dictionnaire » dans cette liste seulement ; `LIBELLES_FILTRE_DICO` ne change pas. L'`aria-label` est retiré, le libellé visible le remplace.

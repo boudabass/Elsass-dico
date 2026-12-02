@@ -14,7 +14,7 @@ export default async function ThemesPage() {
 
   return (
     <div className="flex min-h-ecran flex-col pb-16 md:pb-0 md:pl-20 lg:pl-56">
-      <AppHeader variant="root" actif="dictionnaire" titre="Par thème" />
+      <AppHeader variant="root" actif="themes" titre="Par thème" />
 
       <main className="flex-1 px-4 pb-8 pt-4">
         <p className="text-base text-foreground">

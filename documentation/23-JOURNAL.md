@@ -3903,3 +3903,39 @@ Port 5444 ouvert par John le temps des scripts, puis à refermer. Tous les scrip
 - Aucune variante « die Sprechstunde » ni « der Kardiologe » (le contrôle porte sur la forme entière et sur la sous-chaîne).
 
 **Compteur à ne pas annoncer** : « attestations ayant produit au moins une variante : 45 248 / 45 247 » (`deriver.mts`, ligne 467). Il compte les `attestationId` distincts des témoignages, et la valeur nulle (témoignages des membres) compte pour 1. Les 45 247 attestations sont toutes couvertes.
+
+## Seconde passe Ledermann, menu Thèmes (02/12/2026)
+
+- **Seconde passe Ledermann, branche `data`.** Commits `ce61e8f` (format gras, pages hors triplets, `le-quotidien`) et `3f266b1` (article inversé, paires, lieux d'Alsace). Le référentiel `data/communes/communes.json` reste sur `dev` : il n'est pas sur `data`.
+  - **Total Ledermann : 3 027 attestations.** 2 739 au format triplet, 285 paires, 3 lieux. Par type : 2 719 mots, 34 expressions, 271 proverbes, 3 toponymes.
+  - **Pages en paires** (`p.2` à `p.5`), lues au style : gras pour le français, romain pour l'alsacien. Un point en tête du français passe côté alsacien. Une coupure dans un mot, avec français absent, fait omettre le paragraphe.
+  - **Types des paires** (règle de John, 02/12) : français qui finit par `.`, `!` ou `?` = `proverbe` ; plusieurs mots sans ponctuation finale = `expression` ; un seul mot = `mot`. Compte : 271 proverbes, 10 expressions, 4 mots (285).
+  - **Pages omises** : 81 lignes dans `pages-hors-triplets.txt`. Entières (11) : `holz`, `veh-watter-famelie` (prose et définitions avec gras sur les mots), `noms-d-oiseaux` (menu), `specialites-alsaciennes` (définitions), `zahle` (tableau de chiffres), `dictons-proverbes-legendes` (prose), `dictionnaire.html` (mise en forme mixte, pas de triplets fiables), `dictionnaire-toponymique.html` (hors périmètre), `p.2-traductions`, `p.3-val-des-nonnes`, `p.4-temoignages` (prose ou paires hors triplets). Dans `p.2` à `p.5`, 56 paragraphes omis (12, 14, 18, 12). Dans `lieux-d-alsace.html`, 14 lignes.
+  - **Article inversé** : `article.txt` porte 60 lignes d'inversion (« fabrique, la » devient « la fabrique »). 59 sont changées dans le JSONL. Une est une fusion : « offense, l' » rejoint « l'offense », déjà présent. 5 sont laissées telles quelles, cas ambigus : « frein (s), le, les », « comptable, le, la », « chasse, la, chasseur, le », « pasteur, le , la », « perception, la , centre des impôts, le ». Les 227 autres lignes du fichier sont des entrées sans article en suffixe, laissées telles quelles.
+  - **Lieux d'Alsace** : une ligne française en gras suivie de son alsacien en romain. Rapprochée d'une commune seulement si une seule commune porte ce nom. 3 rapprochés (Colmar, Mulhouse, Strasbourg), type `toponyme`, contexte = département. 25 non rapprochés, listés dans `lieux-non-rapproches.txt`, rien en base.
+
+- **Atlas OLCA (PDF) : abandonnés.** Un essai de mise en colonnes par position, page par page, avec garde stricte. La garde a échoué sur les trois PDF lus (artisans, équitation, automobile) : rien ajouté. Cause : les entrées françaises tiennent sur plusieurs lignes, et l'alsacien et l'allemand sont empilés sans correspondance régulière. À reprendre à part, si John le veut.
+
+- **Thèmes de la seconde passe.** `data/themes/seconde-passe/a-classer.jsonl` : 500 lemmes (mot 231, expression 14, proverbe 255), hors liste figée et hors `nouvelles-sources/`. Classement `lot-0001.tsv` : 320 avec au moins un thème (64,0 %), 180 sans (dans le doute, aucun thème). `ia-seconde-passe.jsonl` fabriqué par `fabriquer-ia-themes.py --dossier seconde-passe` ; `importer-themes.mts` lit tous les `.jsonl` à plat de `data/themes/`, sans changement de code. Six lemmes figés n'existent plus sous leur clé (autour, bonjour, merci, midi, naître, quelques) : connu, fusion des jumeaux du 01/12, rien retiré.
+
+- **Chargement en base** (port 5444 ouvert par John le temps des scripts, puis refermé). Tous les scripts sont sortis en exit 0.
+  1. `importer-data.mts --ref origin/data` : 45 916 lignes lues, 45 909 attestations écrites, 11 sources, 7 absorbées par la clé unique. 390 anomalies, aucune chargée. Non créées faute d'attestation : `freelang_alsacien`, `runneburger_benfeld`.
+  2. `deriver.mts` : dérivé 36 518 lemmes, 60 965 variantes, 62 546 témoignages ; en base 36 526, 60 979, 62 591. Écart (+8, +14, +45) dû aux contributions des membres, comme le 01/12.
+  3. `fusionner-jumeaux.mts` : dry-run puis `--appliquer` : aucune fiche jumelle, rien à fusionner.
+  4. `exporter-contributions.mts` : 82 événements, 4 lignes de plus dans le journal, 0 retirée. Commit sur `dev`, poussé une seconde fois.
+  5. `importer-themes.mts --verifier`, puis écriture : 18 565 thèmes posés (18 245 + 320). `midi` introuvable en « mot », jamais créé (comme le 01/12).
+  6. `importer-contributions.mts` : 82 lignes lues, 0 créé (rejeu idempotent), 14 formes remises à leur état, 0 geste de thème.
+
+- **Comptes en base après chargement** (lecture seule) : 36 526 lemmes (36 026 le 01/12), 60 979 variantes (60 218), 62 591 témoignages (61 784), 18 560 lemmes avec un thème (18 240), 18 565 lignes `lemme_themes`.
+
+- **Incident : `data/themes/a-classer.jsonl` écrasé** (arbre de travail, 02/12). Une copie du lister, sans son patch, a écrit dans la liste figée. Restauré depuis `dev`, diff vide, aucun commit touché. Règle : toute copie d'un script qui écrit un fichier figé vérifie chaque remplacement (assertion) avant de lancer, et sa sortie pointe hors des fichiers figés.
+
+- **Menu Thèmes, décision de John (02/12)** : « Thèmes » dans le rail ordinateur et tablette seulement (`d14065c`). La barre du bas garde ses cinq onglets. Sur `/themes`, l'onglet Dictionnaire de la barre du bas reste en surbrillance. Mise en production : dans la PR dev → main de ce jour, avec le reste.
+
+- **Vérifié à l'écran sur dev (02/12, lecture seule, par la nav)** :
+  - `/village/strasbourg-67482` : trois formes Ledermann (Stroßburg, Stroßburi, Steckleburi), chacune « 1 source ». Le slug est `nom-code` ; `/village/strasbourg` seul répond « Cette page n'existe pas ».
+  - Recherche « piège » : « Se laisser prendre au piège » (proverbe), fiche « Ìn d' Fàll tàppe », 1 source (Ledermann).
+  - Recherche « compte » : « le compte » (Mot, Argent et commerce), alsacien « 's Konto », 1 source (Ledermann). L'article est devant, pas « compte, le ».
+  - `/themes` : rail ordinateur, « Thèmes » actif, comptes par thème affichés.
+
+- **Ce qui reste** : `holz` et `veh-watter-famelie` non lisibles en paires (prose et définitions) ; les 25 lieux non rapprochés ; les PDF OLCA ; `le-quotidien` (pas d'instantané).

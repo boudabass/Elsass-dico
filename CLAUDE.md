@@ -175,16 +175,16 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   `scripts/supprimer-membre.mts` (anonymise, puis supprimer le compte Odoo).
 - Coolify via MCP : lecture seule.
 
-## État au 30/11/2026
+## État au 02/12/2026
 
 - Toutes les étapes de la refonte sont faites (dérivation, session, fiches
   publiques, admin, carte, contribution, jeu, deux sens).
-- **Thèmes** (« Parcourir par thème », `/themes`) : en ligne sur dev depuis le
-  30/11, base remplie (12 114 lignes sur 19 thèmes, 12 109 mots classés).
-  **En production** : PR #118, merge `528bd90`, 30/11. Accès : liste « Par
-  thème… » et lien « Parcourir par thème » en haut du Dictionnaire, **pas dans
-  le menu** : John l'a cherché là. Le bloc « Thèmes signalés » de l'admin ne s'affiche qu'avec
-  un signalement : pas encore vu à l'écran. Journal du 30/11 pour le détail.
+- **Thèmes** (« Parcourir par thème », `/themes`) : **En production** : PR #118,
+  merge `528bd90`, 30/11. Accès : liste « Par thème… » et lien « Parcourir par
+  thème » en haut du Dictionnaire, et « Thèmes » dans le rail ordinateur et
+  tablette (décision de John, 02/12). La barre du bas, sur téléphone, reste à
+  cinq onglets, sans Thèmes. Le bloc « Thèmes signalés » de l'admin ne s'affiche
+  qu'avec un signalement : pas encore vu à l'écran. Journal du 30/11 et du 02/12.
 - **Lancement public fait** : annonce et pub depuis le 26/10, défi sur les
   réseaux depuis le 28/10 (`MET_DEFI_DICO_HEBDO`, dimanche et mercredi à
   17 h). Au 04/11 : 15 membres, 6 abonnés aux notifications.
@@ -234,9 +234,9 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   ajoutés par John le 07/11 : un push de doc seule ne redéploie plus dev, vérifié
   avec 0c35f21). Constaté le 04/11 : 3 commits `data:`
   depuis le 29/10, aucun déploiement de dev derrière.
-- Base au 01/12, après le chargement des nouvelles sources : 36 026 lemmes,
-  60 218 variantes, 61 784 témoignages, 18 240 lemmes avec un thème, 11
-  sources. Détail dans le journal du 01/12.
+- Base au 02/12, après le chargement de la seconde passe Ledermann : 36 526
+  lemmes, 60 979 variantes, 62 591 témoignages, 18 560 lemmes avec un thème
+  (18 565 lignes `lemme_themes`), 11 sources. Détail dans le journal du 02/12.
 - **Boucle `ERR_TOO_MANY_REDIRECTS` à l'ouverture** (vue depuis le 10/10) :
   réglée par un seul jeton de 30 j (PR #110, merge `2ecad3e`), confirmé par
   John le 04/11. Cause exacte jamais établie.
@@ -272,12 +272,12 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   les autres n'ont qu'un mot à mot).
 - **Nouvelles sources (01/12/2026)** : chargées le 01/12 (5 sources, thèmes
   classés sur dev). Ordre et chiffres dans le journal du 01/12.
-- **Prochaine session (au 01/12)** : 1) « Thèmes » dans le menu : proposé à
-  John, ajout dans le menu de gauche sur ordinateur et lien gardé en haut du
-  Dictionnaire sur téléphone (5 onglets au plus), ou remplacer un onglet ; pas
-  encore tranché. 2) Seconde passe Ledermann, PDF OLCA. **John décide seul des
-  droits : n'en jamais parler.** Les Drèckworter doublent `dj_fabz` : ne pas les compter comme 2e
-  source. 3) Réinspecter l'accueil dans Search Console vers le 14/12.
+- **Prochaine session (au 02/12)** : 1) Réinspecter l'accueil dans Search
+  Console vers le 14/12. 2) Ce qui reste de Ledermann : proverbes `holz` et
+  `veh-watter-famelie` non lisibles en paires, 25 lieux d'Alsace non rapprochés,
+  PDF OLCA abandonnés (à reprendre à part si John le veut). **John décide seul
+  des droits : n'en jamais parler.** Les Drèckworter doublent `dj_fabz` : ne pas
+  les compter comme 2e source.
 - **Ouvert, plus long terme** : faire venir des locuteurs, mesure de
   convergence, aire du 57, attribution de la police Azimut (John), seuil
   « proche » de la contribution (≤ 2 lettres et ≤ 25 %).

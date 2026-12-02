@@ -3949,3 +3949,4 @@ Port 5444 ouvert par John le temps des scripts, puis à refermer. Tous les scrip
 ## Libellé « Afficher : » devant la liste du Dictionnaire (03/12/2026)
 
 - Retour de John sur la liste unique : on voyait « Tout » sans savoir à quoi ça sert. Un libellé « Afficher : » est posé devant la liste (relié par `htmlFor`), et l'option « tout » se lit « Tout le dictionnaire » dans cette liste seulement ; `LIBELLES_FILTRE_DICO` ne change pas. L'`aria-label` est retiré, le libellé visible le remplace.
+- Second retour de John (03/12) : « Afficher : Tout le dictionnaire » ne dit toujours pas qu'on peut choisir une catégorie ou un thème. Le libellé passe au-dessus de la liste, sur sa propre ligne : « Choisis une catégorie ou un thème : » (relié par `htmlFor`). La liste prend toute la largeur, l'option par défaut reste « Tout le dictionnaire ».

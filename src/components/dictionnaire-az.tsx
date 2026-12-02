@@ -274,18 +274,20 @@ function DictionnaireContenu({ filtreFixe, cheminBase = "/dictionnaire", entete 
           // catégories et les thèmes. Le choix est le filtre lui-même : il change les
           // lettres, une seule valeur à la fois. Plus de lien « Parcourir par thème »
           // ni de pastilles. Sur téléphone, il n'y a plus de lien vers /themes : voulu.
-          // 03/12/2026, retour de John : on voyait « Tout » sans savoir à quoi ça sert.
-          // Un libellé « Afficher : » devant la liste, et « Tout le dictionnaire » pour
-          // l'option « tout ». Le libellé de LIBELLES_FILTRE_DICO reste « Tout » ailleurs.
-          <div className="flex items-center gap-2 px-4 pb-2 pt-3">
-            <label htmlFor="choix-affichage" className="shrink-0 text-sm font-semibold text-foreground">
-              Afficher :
+          // 03/12/2026, retours de John : on voyait « Tout » sans savoir à quoi ça sert,
+          // puis « Afficher : Tout le dictionnaire » ne disait pas qu'on peut choisir une
+          // catégorie ou un thème. Le libellé est donc au-dessus de la liste, sur sa propre
+          // ligne ; l'option « tout » se lit « Tout le dictionnaire ». Le libellé de
+          // LIBELLES_FILTRE_DICO reste « Tout » ailleurs.
+          <div className="px-4 pb-2 pt-3">
+            <label htmlFor="choix-affichage" className="mb-1.5 block text-sm font-semibold text-foreground">
+              Choisis une catégorie ou un thème :
             </label>
             <select
               id="choix-affichage"
               value={filtre}
               onChange={(e) => choisirFiltre(e.target.value as FiltreDico)}
-              className="h-9 min-w-0 flex-1 rounded-full border border-bordure-forte bg-background px-3 text-sm font-semibold text-foreground"
+              className="h-9 w-full rounded-full border border-bordure-forte bg-background px-3 text-sm font-semibold text-foreground"
             >
               <optgroup label="Catégories">
                 {FILTRES_DICO.map((f) => (

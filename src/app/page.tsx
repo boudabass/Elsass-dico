@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { Fragment } from "react";
 import { motsVitrineAction } from "@/app/actions/accueil";
 import { RechercheAccueil } from "@/app/recherche-accueil";
 import { BadgeConfiance } from "@/components/badge-confiance";
@@ -11,6 +12,7 @@ import { jourActuel, mancheOuverteDuJour, NB_MANCHES, numeroDefi } from "@/lib/j
 import { sessionActuelle } from "@/lib/session-serveur";
 import { URL_INSCRIPTION_ODOO } from "@/lib/odoo";
 import { URL_PRODUCTION } from "@/lib/site";
+import { compterVillagesAttestes, villagesLesPlusNommes } from "@/lib/villages";
 
 // Présentation publique, sans compte (doc 20, étape 3 — 13/09/2026). Un
 // visiteur qui arrive depuis Google ou un post du défi doit comprendre ce
@@ -42,10 +44,12 @@ export default async function AccueilPubliquePage() {
   if (session) redirect("/recherche");
 
   const jour = jourActuel();
-  const [vitrine, apercu, manche] = await Promise.all([
+  const [vitrine, apercu, manche, villagesVitrine, nbVillages] = await Promise.all([
     motsVitrineAction(),
     chargerApercuAccueil(),
     mancheOuverteDuJour(jour),
+    villagesLesPlusNommes(12),
+    compterVillagesAttestes(),
   ]);
   const numero = numeroDefi(jour);
   // fr-FR sépare les milliers par une espace fine insécable (U+202F), que la
@@ -200,6 +204,26 @@ export default async function AccueilPubliquePage() {
           <div className="mt-4 flex justify-center">
             <RechercheAccueil />
           </div>
+          <p className="mt-5 text-[15px] leading-relaxed text-muted-foreground">
+            {villagesVitrine.map((v, i) => (
+              <Fragment key={v.slug}>
+                {i > 0 && " · "}
+                <Link
+                  href={`/village/${v.slug}`}
+                  className="rounded-sm font-medium text-foreground underline-offset-4 hover:text-marque-rouge-texte hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  {v.nom}
+                </Link>
+              </Fragment>
+            ))}
+            {" · "}
+            <Link
+              href="/villages"
+              className="rounded-sm font-medium text-marque-rouge-texte underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              Voir les {nombre(nbVillages)} villages
+            </Link>
+          </p>
         </section>
 
         {/* Avec ton compte : l'app, montrée avec ses vraies données. */}

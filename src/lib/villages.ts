@@ -5,8 +5,9 @@
 // unique) vu depuis l'autre bout. Une commune n'a donc au plus qu'un lemme.
 
 import { chargerLemmeDetaille, type OptionsFiche } from "@/lib/lemmes"
-import { FORME_AU_DICTIONNAIRE, FORME_PUBLIQUE } from "@/lib/visibilite-serveur"
+import { FORME_AU_DICTIONNAIRE, FORME_PUBLIQUE, formePubliqueSql } from "@/lib/visibilite-serveur"
 import { prisma } from "@/lib/prisma"
+import type { Prisma } from "@/generated/prisma/client"
 import type { LemmeDetaille } from "@/lib/dictionnaire"
 import type { PointCarte, PointsCarte } from "@/app/actions/carte"
 
@@ -54,16 +55,58 @@ export async function chargerVillage(slug: string, options: OptionsFiche = {}): 
     }
 }
 
+/** Le critère d'une fiche indexable, en un seul endroit : la commune a au moins
+ *  une forme publique (source ou validée). Tout ce qui liste les villages
+ *  publics (sitemap, `generateStaticParams`, page /villages, accueil) passe
+ *  par ici. */
+const COMMUNES_ATTESTEES: Prisma.CommuneWhereInput = {
+    lemmes: { some: { variantes: { some: FORME_PUBLIQUE } } },
+}
+
+export interface VillageIndexable {
+    slug: string
+    nom: string
+    departement: string
+}
+
+/** Les villages indexables avec leur nom français et leur département, pour la
+ *  page /villages. Exactement l'ensemble de `slugsVillagesAttestes()`. */
+export async function villagesAttestes(): Promise<VillageIndexable[]> {
+    return prisma.commune.findMany({
+        where: COMMUNES_ATTESTEES,
+        select: { slug: true, nom: true, departement: true },
+    })
+}
+
 /** Les communes qui ont au moins une forme publique (source ou validée) : celles que
  *  `generateStaticParams` pré-rend, les seules indexables (doc 20, étape 3).
  *  819 sur 1 605 au 13/09/2026 (cf. 21-REPRISE.md) ; les autres restent
  *  joignables à l'URL, rendues à la demande, en `noindex`. */
 export async function slugsVillagesAttestes(): Promise<string[]> {
     const communes = await prisma.commune.findMany({
-        where: { lemmes: { some: { variantes: { some: FORME_PUBLIQUE } } } },
+        where: COMMUNES_ATTESTEES,
         select: { slug: true },
     })
     return communes.map((c) => c.slug)
+}
+
+/** Le nombre de villages indexables, affiché tel quel (accueil, /villages). */
+export async function compterVillagesAttestes(): Promise<number> {
+    return prisma.commune.count({ where: COMMUNES_ATTESTEES })
+}
+
+/** Les `n` villages qui ont le plus de formes publiques, pour l'accueil. Calcul
+ *  en base, déterministe : à égalité, le nom puis le slug départagent. */
+export async function villagesLesPlusNommes(n: number): Promise<{ slug: string; nom: string }[]> {
+    return prisma.$queryRaw<{ slug: string; nom: string }[]>`
+        SELECT c.slug, c.nom
+        FROM communes c
+        JOIN lemmes l ON l.commune_id = c.id
+        JOIN variantes v ON v.lemme_id = l.id
+        WHERE ${formePubliqueSql("v")}
+        GROUP BY c.id, c.slug, c.nom
+        ORDER BY count(v.id) DESC, c.nom ASC, c.slug ASC
+        LIMIT ${n}`
 }
 
 /** Les villages qui ont une forme attestée de leur propre nom, pour la carte.

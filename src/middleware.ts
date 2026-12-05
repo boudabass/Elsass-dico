@@ -82,13 +82,19 @@ function estCompteFacultatif(chemin: string): boolean {
     return COMPTE_FACULTATIF.some((prefixe) => chemin === prefixe || chemin.startsWith(`${prefixe}/`))
 }
 
+// Pages publiques à égalité stricte, jamais en préfixe. `/` est le début de
+// tout chemin, y compris `/admin` ; `/villages` ne doit pas ouvrir
+// `/villages-x`. `/` devient la présentation publique le 13/09/2026 (doc 20,
+// étape 3). `/villages` : la liste des villages indexables (05/12/2026).
+const PUBLIC_EXACTE = ["/", "/villages"]
+
 function estPublic(chemin: string): boolean {
     // Comparaison STRICTE pour la racine, jamais en préfixe : `/` est le
     // début de tout chemin, y compris `/admin`. La glisser dans `PUBLIC`
     // avec le même `startsWith` que les autres entrées rendrait toute l'app
     // publique. `/` devient la présentation publique le 13/09/2026 (doc 20,
     // étape 3) — la recherche authentifiée déménage vers `/recherche`.
-    if (chemin === "/") return true
+    if (PUBLIC_EXACTE.includes(chemin)) return true
     return PUBLIC.some((prefixe) => chemin === prefixe || chemin.startsWith(prefixe))
 }
 

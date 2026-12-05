@@ -43,7 +43,7 @@ déjà tranchée.** Index : `documentation/README.md`.
 - **Accès** : compte obligatoire, créé sur theelsassisch.com (Odoo, SSO de tout
   l'univers), jamais depuis le dico. Retour après inscription vers
   `/application`, jamais vers un projet. Rôles : membre, admin.
-- **Public sans compte** : `/` (présentation), `/village/[slug]`,
+- **Public sans compte** : `/` (présentation), `/villages` (liste, 05/12), `/village/[slug]`,
   `/prenom/[slug]`, `/sources`, et `/jeu` (défi du jour, sans rien enregistrer).
   Le dictionnaire reste réservé aux membres.
 - **Aucun service extérieur à l'exécution.** Une bibliothèque dans le bundle et
@@ -175,7 +175,7 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   `scripts/supprimer-membre.mts` (anonymise, puis supprimer le compte Odoo).
 - Coolify via MCP : lecture seule.
 
-## État au 02/12/2026
+## État au 05/12/2026
 
 - Toutes les étapes de la refonte sont faites (dérivation, session, fiches
   publiques, admin, carte, contribution, jeu, deux sens).
@@ -238,9 +238,10 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   ajoutés par John le 07/11 : un push de doc seule ne redéploie plus dev, vérifié
   avec 0c35f21). Constaté le 04/11 : 3 commits `data:`
   depuis le 29/10, aucun déploiement de dev derrière.
-- Base au 02/12, après le chargement de la seconde passe Ledermann : 36 526
-  lemmes, 60 979 variantes, 62 591 témoignages, 18 560 lemmes avec un thème
-  (18 565 lignes `lemme_themes`), 11 sources. Détail dans le journal du 02/12.
+- Base au 05/12, après la troisième passe Ledermann (holz, veh-watter-famelie,
+  lieux non rapprochés) : 36 646 lemmes, 61 115 variantes, 62 728 témoignages,
+  18 626 lemmes avec un thème (18 641 lignes `lemme_themes`), 11 sources. Détail
+  dans le journal du 05/12.
 - **Boucle `ERR_TOO_MANY_REDIRECTS` à l'ouverture** (vue depuis le 10/10) :
   réglée par un seul jeton de 30 j (PR #110, merge `2ecad3e`), confirmé par
   John le 04/11. Cause exacte jamais établie.
@@ -276,10 +277,9 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   les autres n'ont qu'un mot à mot).
 - **Nouvelles sources (01/12/2026)** : chargées le 01/12 (5 sources, thèmes
   classés sur dev). Ordre et chiffres dans le journal du 01/12.
-- **Prochaine session (au 02/12)** : 1) Réinspecter l'accueil dans Search
-  Console vers le 14/12. 2) Ce qui reste de Ledermann : proverbes `holz` et
-  `veh-watter-famelie` non lisibles en paires, 25 lieux d'Alsace non rapprochés,
-  PDF OLCA abandonnés (à reprendre à part si John le veut). **John décide seul
+- **Prochaine session (au 05/12)** : 1) Réinspecter l'accueil dans Search
+  Console vers le 14/12. 2) Ledermann est fini sauf les PDF OLCA et les pages
+  de prose (à reprendre à part si John le veut). **John décide seul
   des droits : n'en jamais parler.** Les Drèckworter doublent `dj_fabz` : ne pas
   les compter comme 2e source.
 - **Ouvert, plus long terme** : faire venir des locuteurs, mesure de

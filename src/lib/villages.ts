@@ -7,6 +7,7 @@
 import { chargerLemmeDetaille, type OptionsFiche } from "@/lib/lemmes"
 import { FORME_AU_DICTIONNAIRE, FORME_PUBLIQUE } from "@/lib/visibilite-serveur"
 import { prisma } from "@/lib/prisma"
+import type { Prisma } from "@/generated/prisma/client"
 import type { LemmeDetaille } from "@/lib/dictionnaire"
 import type { PointCarte, PointsCarte } from "@/app/actions/carte"
 
@@ -54,16 +55,62 @@ export async function chargerVillage(slug: string, options: OptionsFiche = {}): 
     }
 }
 
+/** Le critère d'une fiche indexable, en un seul endroit : la commune a au moins
+ *  une forme publique (source ou validée). Tout ce qui liste les villages
+ *  publics (sitemap, `generateStaticParams`, page /villages, accueil) passe
+ *  par ici. */
+const COMMUNES_ATTESTEES: Prisma.CommuneWhereInput = {
+    lemmes: { some: { variantes: { some: FORME_PUBLIQUE } } },
+}
+
+export interface VillageIndexable {
+    slug: string
+    nom: string
+    departement: string
+}
+
+/** Les villages indexables avec leur nom français et leur département, pour la
+ *  page /villages. Exactement l'ensemble de `slugsVillagesAttestes()`. */
+export async function villagesAttestes(): Promise<VillageIndexable[]> {
+    return prisma.commune.findMany({
+        where: COMMUNES_ATTESTEES,
+        select: { slug: true, nom: true, departement: true },
+    })
+}
+
 /** Les communes qui ont au moins une forme publique (source ou validée) : celles que
  *  `generateStaticParams` pré-rend, les seules indexables (doc 20, étape 3).
  *  819 sur 1 605 au 13/09/2026 (cf. 21-REPRISE.md) ; les autres restent
  *  joignables à l'URL, rendues à la demande, en `noindex`. */
 export async function slugsVillagesAttestes(): Promise<string[]> {
     const communes = await prisma.commune.findMany({
-        where: { lemmes: { some: { variantes: { some: FORME_PUBLIQUE } } } },
+        where: COMMUNES_ATTESTEES,
         select: { slug: true },
     })
     return communes.map((c) => c.slug)
+}
+
+/** Le nombre de villages indexables, affiché tel quel (accueil, /villages). */
+export async function compterVillagesAttestes(): Promise<number> {
+    return prisma.commune.count({ where: COMMUNES_ATTESTEES })
+}
+
+/** Les `n` villages les plus peuplés parmi les indexables, pour l'accueil. Le
+ *  classement par nombre de formes donnait des petits villages à égalité
+ *  (ordre alphabétique) : la population, elle, dit quels villages on connaît.
+ *  Les communes sans population passent après. À égalité, le nom puis le slug
+ *  départagent, pour rester déterministe. */
+export async function villagesLesPlusPeuples(n: number): Promise<{ slug: string; nom: string }[]> {
+    return prisma.commune.findMany({
+        where: COMMUNES_ATTESTEES,
+        select: { slug: true, nom: true },
+        orderBy: [
+            { population: { sort: "desc", nulls: "last" } },
+            { nom: "asc" },
+            { slug: "asc" },
+        ],
+        take: n,
+    })
 }
 
 /** Les villages qui ont une forme attestée de leur propre nom, pour la carte.

@@ -15,6 +15,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         { url: `${URL_PRODUCTION}/`, changeFrequency: "daily", priority: 1 },
         { url: `${URL_PRODUCTION}/jeu`, changeFrequency: "daily", priority: 0.8 },
         { url: `${URL_PRODUCTION}/sources`, changeFrequency: "monthly", priority: 0.3 },
+        { url: `${URL_PRODUCTION}/villages`, changeFrequency: "weekly", priority: 0.7 },
         ...villages.map((slug) => ({ url: `${URL_PRODUCTION}/village/${slug}`, priority: 0.6 })),
         ...prenoms.map((slug) => ({ url: `${URL_PRODUCTION}/prenom/${slug}`, priority: 0.5 })),
     ]

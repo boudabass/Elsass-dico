@@ -1,19 +1,42 @@
 dictionnaire-toponymique.html : dictionnaire toponymique du Florival, hors périmètre de la seconde passe
 dictionnaire.html : mise en forme mixte : 125 lignes en bloc (rang décalé) et 243 lignes sans gras au français, pas de triplets fiables
 dictons-proverbes-legendes.html : proverbes et légendes en prose, pas un triplet
-holz.html : prose et définitions avec gras sur les mots, pas des paires alsacien / français
+holz.html#L139.0 : « Cercle Emile Storck » bandeau du site, hors dictionnaire
+holz.html#L139.1 : « Emile Storck Kreis » bandeau du site, hors dictionnaire
+holz.html#L139.2 : « Guebwiller » bandeau du site, hors dictionnaire
+holz.html#L148.3 : « Emile Storck » bandeau du site, hors dictionnaire
+holz.html#L154.13 : « Rund um's Holz, autour du bois » titre de section, non lu
+holz.html#L154.19 : « As ìsch a Holzäpfel, d'r Holzäpfel » gras sans romain, hors triplets
+holz.html#L154.20 : « Le pommier sauvage, Wildapfel, Malus sylvestris est le seul fruitier originaire de nos régions tempérées, il se développ » prose, le gras n'ouvre pas la div, hors triplets
+holz.html#L154.27 : coupe avant « ,le tablier » (relecture 05/12) : « Il pue comme un tablier de tonnelier,le tablier en cuir imprégné par la fumée de la chaufferette utilisée pour le cintrage des douelles dégageait une odeur très forte, et on ne changeait pas de tablier tous les jours. » → « Il pue comme un tablier de tonnelier »
+holz.html#L154.35 : « De manière moins prosaïque l'expression rappelle des traditions de marins et de mineurs, les premiers avant de s'enrôler » prose, le gras n'ouvre pas la div, hors triplets
+holz.html#L154.43 : « Cette expression, fait allusion au chemin forestier destiné au transport des grumes depuis la zone de coupe jusquà la ro » prose, le gras n'ouvre pas la div, hors triplets
+holz.html#L154.47 : « Ma müass d' Baim biage solàng sie jung sìn » même alsacien que holz.html#L154.37 dans la page : retirée
+holz.html#L154.48 : « Ma sagt nìt àm Àscht wu ma druf sìtz » même alsacien que holz.html#L154.38 dans la page : retirée
+holz.html#L154.49 : « Nìt üs Holz see » même alsacien que holz.html#L154.39 dans la page : retirée
+holz.html#L154.50 : « Uf a growe Klotz gheert a growe Keil » même alsacien que holz.html#L154.40 dans la page : retirée
+holz.html#L154.52 : « Uf'm Holzwag see » même alsacien que holz.html#L154.42 dans la page : retirée
+holz.html#L154.53 : « Cette expression, fait allusion au chemin forestier destiné au transport des grumes depuis la zone de coupe jusquà la ro » prose, le gras n'ouvre pas la div, hors triplets
+holz.html#L154.54 : « Üs ma Widebàuim kàt ma kè Nussbàuimkàschte màche » même alsacien que holz.html#L154.44 dans la page : retirée
+holz.html#L154.55 : « Wer nìt uf d'r Bàuim klatert, kèijt àui nìt àwe » même alsacien que holz.html#L154.45 dans la page : retirée
+holz.html#L154.56 : « Wie ma ìn dr Wàld schrèit so schàllts zruck » même alsacien que holz.html#L154.46 dans la page : retirée
+holz.html#L154.58 : coupe avant «  : lors  » (relecture 05/12) : « Il faut privilégier le tronc plutôt que la branche : lors daccouchements difficiles les sages-femmes préféraient sauver la vie de la parturiente (le tronc) au détriment de l'enfant à naître (la branche). » → « Il faut privilégier le tronc plutôt que la branche »
+holz.html#L154.62 : « p.1, p.2, p.3, p.4, Veh, Watter, Fàmelie, Schìmpfwärter » pied de page, non lu
 lieux-d-alsace.html#L132.0 : « CB5.addElement(["search","ecpv-7wehu8ucj8-i8z72",{"colorList":"ff767d8f,e1e1e1","searchTxt":"Rechercher","searchingTxt": » hors motif gras / romain, omis
 lieux-d-alsace.html#L135.1 : « CB5.addElement(["navigation2","ecpv-84x602v1gy-8cbco",{"sVAlign":"down","widthType":"max","sMargin":"2","action":"insert » hors motif gras / romain, omis
 lieux-d-alsace.html#L139.2 : « Cercle Emile Storck » hors motif gras / romain, omis
 lieux-d-alsace.html#L139.3 : « Emile Storck Kreis » hors motif gras / romain, omis
 lieux-d-alsace.html#L139.4 : « Guebwiller » hors motif gras / romain, omis
 lieux-d-alsace.html#L148.5 : « Emile Storck » hors motif gras / romain, omis
+lieux-d-alsace.html#L154.10 : « l' Alsacien(ne), les Alsaciens » → d'r d' Elsasser(e), d' Elsasser : l' Alsacien(ne), les Alsaciens → d'r d' Elsasser(e) : écartée à la relecture
 lieux-d-alsace.html#L154.36 : « la maison à colombages » hors motif gras / romain, omis
 lieux-d-alsace.html#L154.37 : « 's Fàchwarkhüss » hors motif gras / romain, omis
+lieux-d-alsace.html#L154.38 : « le Mont Saint-Odile sainte Odile patronne de l'Alsace » → d'r Odilia- Odìliabarg, Odilia...Odìliabari : Mont Saint-Odile : illisible, écartée à la relecture
 lieux-d-alsace.html#L160.62 : « Wìnterlàndschàft » hors motif gras / romain, omis
 lieux-d-alsace.html#L160.63 : « Chapelle du Sehring Guebwiller » hors motif gras / romain, omis
 lieux-d-alsace.html#L162.64 : « Spotjohr » hors motif gras / romain, omis
 lieux-d-alsace.html#L164.65 : « Summer » hors motif gras / romain, omis
+lieux-d-alsace.html#L164.66 : « Scheene grüaß üs'm Blüemathàl » → Friaihjohr : Scheene grüaß → Friaihjohr : mauvaise lecture, écartée à la relecture
 lieux-d-alsace.html#L167.68 : « dragon terrassé devant le Dompeter d'Avolsheim » hors motif gras / romain, omis
 lieux-d-alsace.html#L171.70 : « Spotjohr ìm Rabbarg » hors motif gras / romain, omis
 noms-d-oiseaux.html : menu de navigation, pas des paires
@@ -77,5 +100,34 @@ p.5.html#L154 : « 1000 échantillons du vocabulaire alsacien by H. Walter - Jou
 p.5.html#L154 : « En Alsace Traditions et Soins aux grandes étapes de la vie. by Fr. Sarg - Oberlin » ne tient pas le motif gras / romain, paragraphe omis
 p.5.html#L154 : « Fonds de l'auteur » ne tient pas le motif gras / romain, paragraphe omis
 specialites-alsaciennes.html : définitions (gras sur le mot, puis explication), pas des paires
-veh-watter-famelie.html : prose et définitions avec gras sur les mots, pas des paires alsacien / français
+veh-watter-famelie.html#L139.0 : « Cercle Emile Storck » bandeau du site, hors dictionnaire
+veh-watter-famelie.html#L139.1 : « Emile Storck Kreis » bandeau du site, hors dictionnaire
+veh-watter-famelie.html#L139.2 : « Guebwiller » bandeau du site, hors dictionnaire
+veh-watter-famelie.html#L148.3 : « Emile Storck » bandeau du site, hors dictionnaire
+veh-watter-famelie.html#L154.4 : « 's liawe Veh, nos amis les animaux » titre de section, non lu
+veh-watter-famelie.html#L154.8 : point final retiré (relecture 05/12) : « le dégonflé. »
+veh-watter-famelie.html#L154.9 : « Ar, sie Hilt wie-n-a Schlosshund, il Il, elle chiale comme un veau. » écartée à la relecture : même alsacien que veh-watter-famelie.html#L154.19, qui porte le français propre
+veh-watter-famelie.html#L154.10 : coupe avant « , quand à l'allemand » (relecture 05/12) : « il, elle a un chat dans la gorge, quand à l'allemand il a une grenouille dans la gorge, einen Frosch im Hals. » → « il, elle a un chat dans la gorge »
+veh-watter-famelie.html#L154.24 : point final retiré (relecture 05/12) : « Une grosse légume. »
+veh-watter-famelie.html#L154.25 : point final retiré (relecture 05/12) : « Un drôle de zèbre. »
+veh-watter-famelie.html#L154.27 : coupe avant « , on dit qu'autre fois » (relecture 05/12) : « Ne pas acheter le chat dans un sac, ou s'assurer de la qualité du produit, on dit qu'autre fois les jeunes gens appliquaient ce dicton à la lettre en ayant des relations sexuelles avant le mariage. » → « Ne pas acheter le chat dans un sac, ou s'assurer de la qualité du produit »
+veh-watter-famelie.html#L154.30 : « D' Kràppe stache ànànder d'Àuige nìt üs. » gras sans romain, hors triplets
+veh-watter-famelie.html#L154.33 : « D'r Vögel kennt m'r àn da Fadre. » gras sans romain, hors triplets
+veh-watter-famelie.html#L154.39 : « 's Danke sott ma da Rässer lo, sie han a greßre Kopf, » gras sans romain, hors triplets
+veh-watter-famelie.html#L154.50 : coupe avant «  : il ne pouvait » (relecture 05/12) : « la vache "chie" des langes, quoi d'étonnant si elle mange les langes : il ne pouvait en être autrement » → « la vache "chie" des langes, quoi d'étonnant si elle mange les langes »
+veh-watter-famelie.html#L154.54 : coupe apres « chevaux... » (relecture 05/12) : « Avec lui on peut voler des chevaux...le vol de chevaux était sévèrement puni, il fallait avoir pleine confiance en son complice. » → « Avec lui on peut voler des chevaux... »
+veh-watter-famelie.html#L154.61 : « Wenn ma d' Geis àhnìmmt, müass ma sie àui hiate. » gras sans romain, hors triplets
+veh-watter-famelie.html#L154.64 : « Zwìsche Fiir un , entre chien et loup. » écartée à la relecture : alsacien tronqué dans la source
+veh-watter-famelie.html#L154.66 : « Rund um's Watter, autour du temps » titre de section, non lu
+veh-watter-famelie.html#L154.70 : « As ìsch kàlt ìn Àfrik, d' Neger schwìtze, il fait froid en Afrique, les africains "nègres" transpirent : se disait par g » écartée à la relecture : « nègres » dans le français : ne se publie pas sous la marque (signalé à John)
+veh-watter-famelie.html#L154.71 : coupe avant « , selon une vieille croyance » (relecture 05/12) : « tu éviteras les chênes, tu chercheras les hêtres, selon une vieille croyance le hêtre n'attirerait pas ou peu la foudre. » → « tu éviteras les chênes, tu chercheras les hêtres »
+veh-watter-famelie.html#L154.72 : « Dunnderts ìn d'r hole Wàld, wurds noch amol kàlt., la forêt hivernale creuse, hol, sans feuillage. Cette expression fait » écartée à la relecture : le romain explique un mot, il ne traduit pas le proverbe
+veh-watter-famelie.html#L154.73 : « D'r Rosschìnder blost. Au temps des labours non mécanisés, les chevaux peinaient contre le vent du nord, d'r Rosschìnder » écartée à la relecture : le romain explique un mot, il ne traduit pas le proverbe
+veh-watter-famelie.html#L154.74 : « Fliage hüffewies d'Kràbbe, so kummt de winter ge dàppe » même alsacien que veh-watter-famelie.html#L154.41 dans la page : retirée
+veh-watter-famelie.html#L154.79 : « Sànkt Màrtin sìtzt mìt Dànk Scho uf d'r Ofebànk, saint Matin est assis avec reconaissance sur la banquette du poêle (le  » écartée à la relecture : même entrée que holz.html#L154.41, dans deux pages
+veh-watter-famelie.html#L154.85 : « Wenn d' Brame stache ìsch Gwìtter ìm Àzug » même alsacien que veh-watter-famelie.html#L154.59 dans la page : retirée
+veh-watter-famelie.html#L154.90 : « d' Fàmelie » titre de section, non lu
+veh-watter-famelie.html#L154.92 : « Ja do, Schweschter! Ìsch dàs di Mànn? D'r Vàter hockt ìn Anse un d' Müatter ìn Hàgenàui.. » écartée à la relecture : gras seul : la traduction est sur la div suivante, écartée
+veh-watter-famelie.html#L154.93 : « Ma pauvre sœur c'est là ton mari ? Le père est en prison à Ensisheim et la mère à Haguenau (Maison centrale pour femmes  » prose, le gras n'ouvre pas la div, hors triplets
+veh-watter-famelie.html#L154.95 : « p.1, p.2, p.3, p.4, rund um's Holz, Schìmpfwärter » pied de page, non lu
 zahle.html : tableau de nombres (1 à 9, paires de graphies), pas un triplet ni une paire

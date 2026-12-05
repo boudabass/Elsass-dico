@@ -54,6 +54,11 @@ FORMATS DE LA SECONDE PASSE (02/12/2026)
 - Pages HORS (PAGES_HORS) : pages qui ne sont pas des triplets, omises en entier,
   avec la raison, dans pages-hors-triplets.txt. Jamais lues.
 - Toutes les autres pages : format ns-normal ci-dessus (rang de 3 par bloc).
+- TROISIÈME PASSE (05/12/2026) : holz et veh-watter-famelie sont lues en divs
+  ns-normal (gras = alsacien, romain = français, PAGES_NS). Les lieux non
+  rapprochés (lieux-non-rapproches.txt) sont chargés en mot ou expression
+  (LIEUX_NON_CHARGES). Coupes, retraits de point et écarts de la relecture :
+  tables par référence (NS_COUPES, NS_POINT_RETIRE, NS_ECARTEES, LIEUX_NON_ECARTES).
 
 REJOUABILITÉ
 ------------
@@ -128,8 +133,6 @@ PAGES_GRAS = {
 PAGES_HORS = {
     "dictionnaire.html": "mise en forme mixte : 125 lignes en bloc (rang décalé) et 243 lignes sans gras au français, pas de triplets fiables",
     "zahle.html": "tableau de nombres (1 à 9, paires de graphies), pas un triplet ni une paire",
-    "holz.html": "prose et définitions avec gras sur les mots, pas des paires alsacien / français",
-    "veh-watter-famelie.html": "prose et définitions avec gras sur les mots, pas des paires alsacien / français",
     "noms-d-oiseaux.html": "menu de navigation, pas des paires",
     "specialites-alsaciennes.html": "définitions (gras sur le mot, puis explication), pas des paires",
     "dictons-proverbes-legendes.html": "proverbes et légendes en prose, pas un triplet",
@@ -539,6 +542,240 @@ def lire_page_paires(chemin, nom, type_fixe, rapport):
     return entrees
 
 
+# Troisième passe (05/12/2026) : holz et veh-watter-famelie, pages en divs ns-normal.
+# Une div = une entrée : le gras en tête est l'alsacien, le romain qui suit le
+# français. Lue au gras, jamais au rang. Le français se coupe à la première fin de
+# phrase ; les coupes, retraits de point et écarts de la relecture de l'Orchestrateur
+# (05/12) sont dans les tables ci-dessous, PAR RÉFÉRENCE. Une référence de table qui
+# n'est jamais rencontrée arrête le script (assertion en fin de main()).
+PAGES_NS = {"holz.html", "veh-watter-famelie.html"}
+NS_TITRES = {"Rund um's Holz", "'s liawe Veh, nos amis les animaux", "Rund um's Watter", "d' Fàmelie"}
+NS_BANDEAUX = {"Cercle Emile Storck", "Emile Storck Kreis", "Guebwiller", "Emile Storck"}
+NS_ECARTEES = {
+    "veh-watter-famelie.html#L154.9": "même alsacien que veh-watter-famelie.html#L154.19, qui porte le français propre",
+    "veh-watter-famelie.html#L154.64": "alsacien tronqué dans la source",
+    "veh-watter-famelie.html#L154.70": "« nègres » dans le français : ne se publie pas sous la marque (signalé à John)",
+    "veh-watter-famelie.html#L154.72": "le romain explique un mot, il ne traduit pas le proverbe",
+    "veh-watter-famelie.html#L154.73": "le romain explique un mot, il ne traduit pas le proverbe",
+    "veh-watter-famelie.html#L154.79": "même entrée que holz.html#L154.41, dans deux pages",
+    "veh-watter-famelie.html#L154.92": "gras seul : la traduction est sur la div suivante, écartée",
+}
+# Coupe du français : « avant » retire le repère et ce qui suit ; « apres » garde le repère.
+NS_COUPES = {
+    "holz.html#L154.27": ("avant", ",le tablier"),
+    "holz.html#L154.58": ("avant", " : lors "),
+    "veh-watter-famelie.html#L154.10": ("avant", ", quand à l'allemand"),
+    "veh-watter-famelie.html#L154.27": ("avant", ", on dit qu'autre fois"),
+    "veh-watter-famelie.html#L154.50": ("avant", " : il ne pouvait"),
+    "veh-watter-famelie.html#L154.54": ("apres", "chevaux..."),
+    "veh-watter-famelie.html#L154.71": ("avant", ", selon une vieille croyance"),
+}
+# Point final retiré du français (relecture 05/12) : le type se recalcule ensuite.
+NS_POINT_RETIRE = {
+    "veh-watter-famelie.html#L154.8",
+    "veh-watter-famelie.html#L154.24",
+    "veh-watter-famelie.html#L154.25",
+}
+ARTICLE_TETE_NS = re.compile(r"^(?:les?|la)\s+|^l['’]")
+PONCT_TETE_NS = re.compile(r"^[\s.,;:!?…]+")
+PONCT_FIN_GRAS_NS = re.compile(r"[\s,;]+$")
+ARTICLE_FIN_NS = re.compile(r"(?:,\s*|\s+)(la|le|les|l')$")
+# Lieux d'Alsace non rapprochés (relecture 05/12) : ce ne sont pas des toponymes
+# (une rivière, une région, un massif n'a pas de commune). Chargés en mot ou en
+# expression, sans commune ni région. Valeur : (français retenu, contexte).
+LIEUX_NON_CHARGES = {
+    "lieux-d-alsace.html#L154.6": ("l'Alsace", ""),
+    "lieux-d-alsace.html#L154.8": ("l'Alsace bossue", ""),
+    "lieux-d-alsace.html#L154.12": ("l'alsacien", "le dialecte"),
+    "lieux-d-alsace.html#L154.14": ("alsacien(ne)", "adj."),
+    "lieux-d-alsace.html#L154.16": ("le Bas-Rhin", ""),
+    "lieux-d-alsace.html#L154.20": ("la décapole", ""),
+    "lieux-d-alsace.html#L154.22": ("la Forêt de Haguenau", ""),
+    "lieux-d-alsace.html#L154.24": ("le Grand-Ballon", "point culminant 1424 m"),
+    "lieux-d-alsace.html#L154.26": ("la Hardt", "la forêt de la ..."),
+    "lieux-d-alsace.html#L154.28": ("le Haut-Rhin", ""),
+    "lieux-d-alsace.html#L154.30": ("l'Ill", ""),
+    "lieux-d-alsace.html#L154.32": ("Jean du trou de moustique", ""),
+    "lieux-d-alsace.html#L154.34": ("le Kochersberg", ""),
+    "lieux-d-alsace.html#L154.42": ("l'Outre-Forêt", ""),
+    "lieux-d-alsace.html#L154.44": ("la Région des trois frontières", "F, D, CH"),
+    "lieux-d-alsace.html#L154.46": ("le Rhin", ""),
+    "lieux-d-alsace.html#L154.48": ("le ried", ""),
+    "lieux-d-alsace.html#L154.50": ("la route des Crêtes", ""),
+    "lieux-d-alsace.html#L154.52": ("la Route des Vins", ""),
+    "lieux-d-alsace.html#L154.56": ("le Sundgau", ""),
+    "lieux-d-alsace.html#L154.58": ("la Trouée de Belfort", ""),
+    "lieux-d-alsace.html#L154.60": ("les Vosges", ""),
+}
+LIEUX_NON_ECARTES = {
+    "lieux-d-alsace.html#L154.10": "l' Alsacien(ne), les Alsaciens → d'r d' Elsasser(e) : écartée à la relecture",
+    "lieux-d-alsace.html#L154.38": "Mont Saint-Odile : illisible, écartée à la relecture",
+    "lieux-d-alsace.html#L164.66": "Scheene grüaß → Friaihjohr : mauvaise lecture, écartée à la relecture",
+}
+# Références de table rencontrées et appliquées : toute table non couverte arrête le script.
+NS_APPLIQUEES = set()
+
+
+class NsParagraphes(HTMLParser):
+    """Divs ns-normal : (ligne, index parmi les ns-normal, segments (texte, gras))."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.pile, self.out, self.cur, self.gras, self.n = [], [], None, 0, 0
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "div":
+            c = None
+            if "ns-normal" in (a.get("class") or "").split():
+                c = {"runs": [], "ligne": self.getpos()[0], "k": self.n}
+                self.n += 1
+                self.cur = c
+            self.pile.append(("div", c))
+            return
+        if tag == "br" and self.cur is not None:
+            self.cur["runs"].append(("\n", False))
+            return
+        if tag in VOID:
+            return
+        st = (a.get("style") or "").replace(" ", "").lower()
+        g = tag in ("b", "strong") or "font-weight:bold" in st or "font-weight:700" in st
+        self.pile.append((tag, g))
+        if g:
+            self.gras += 1
+
+    def handle_endtag(self, tag):
+        for k in range(len(self.pile) - 1, -1, -1):
+            if self.pile[k][0] == tag:
+                kind, c = self.pile[k]
+                del self.pile[k:]
+                if kind == "div":
+                    if c is not None:
+                        self.out.append(c)
+                        self.cur = None
+                elif c:
+                    self.gras -= 1
+                return
+
+    def handle_data(self, d):
+        if self.cur is not None and d:
+            self.cur["runs"].append((d.replace("\xa0", " "), self.gras > 0))
+
+
+def norm_ns(s):
+    return re.sub(r"\s+", " ", s.replace("\xa0", " ")).strip()
+
+
+def couper_phrase(fr):
+    """Coupe à la première fin de phrase : . ! ? suivi d'un espace ou de la fin.
+
+    Une suite de points de suspension (deux points ou plus, ou …) n'est pas une fin.
+    """
+    for m in re.finditer(r"(\.{2,}|…|[.!?])", fr):
+        tok = m.group(1)
+        if tok.startswith("..") or tok == "…":
+            continue
+        fin = m.end()
+        if fin == len(fr) or fr[fin] == " ":
+            return fr[:fin].rstrip()
+    return fr.strip()
+
+
+def couper_ns(ref, fr, rapport):
+    """Coupe de la relecture, par référence. Un repère absent arrête le script."""
+    if ref not in NS_COUPES:
+        return fr
+    mode, repere = NS_COUPES[ref]
+    if repere not in fr:
+        raise SystemExit(f"coupe introuvable dans {ref} : « {repere} » dans « {fr} »")
+    avant, _, _ = fr.partition(repere)
+    nouveau = avant.rstrip() if mode == "avant" else (avant + repere).rstrip()
+    rapport["pages_hors"].append(f"{ref} : coupe {mode} « {repere} » (relecture 05/12) : « {fr} » → « {nouveau} »")
+    NS_APPLIQUEES.add(ref)
+    return nouveau
+
+
+def type_ns(fr):
+    """Mot, expression ou proverbe. L'article de tête ne compte pas comme un mot (relecture 05/12)."""
+    nu = ARTICLE_TETE_NS.sub("", fr, count=1)
+    if len(nu.split()) <= 1:
+        return "mot"
+    if re.search(r"[.!?…]$", fr):
+        return "proverbe"
+    return "expression"
+
+
+def lire_page_ns(chemin, nom, rapport):
+    p = NsParagraphes()
+    p.feed(chemin.read_text(encoding="utf-8", errors="replace"))
+    entrees, vus = [], {}
+    for par in p.out:
+        runs = par["runs"]
+        texte = norm_ns("".join(t for t, _ in runs))
+        if not texte:
+            continue
+        ref = f"{nom}#L{par['ligne']}.{par['k']}"
+        if ref in NS_ECARTEES:
+            rapport["pages_hors"].append(f"{ref} : « {texte[:120]} » écartée à la relecture : {NS_ECARTEES[ref]}")
+            NS_APPLIQUEES.add(ref)
+            continue
+        i = 0
+        while i < len(runs) and not norm_ns(runs[i][0]):
+            i += 1
+        if i == len(runs) or not runs[i][1]:
+            rapport["pages_hors"].append(f"{ref} : « {texte[:120]} » prose, le gras n'ouvre pas la div, hors triplets")
+            continue
+        j = i
+        als_brut = ""
+        while j < len(runs) and runs[j][1]:
+            als_brut += runs[j][0]
+            j += 1
+        als = norm_ns(als_brut)
+        if als in NS_BANDEAUX:
+            rapport["pages_hors"].append(f"{ref} : « {texte[:120]} » bandeau du site, hors dictionnaire")
+            continue
+        if als in NS_TITRES:
+            rapport["pages_hors"].append(f"{ref} : « {texte[:120]} » titre de section, non lu")
+            continue
+        if "p.1, p.2" in texte:
+            rapport["pages_hors"].append(f"{ref} : « {texte[:120]} » pied de page, non lu")
+            continue
+        reste_brut = "".join(t for t, _ in runs[j:])
+        reste = PONCT_TETE_NS.sub("", norm_ns(reste_brut))
+        if not reste:
+            rapport["pages_hors"].append(f"{ref} : « {texte[:120]} » gras sans romain, hors triplets")
+            continue
+        als = PONCT_FIN_GRAS_NS.sub("", als)
+        art = None
+        m = ARTICLE_FIN_NS.search(als)
+        if m:
+            art = m.group(1)
+            als = als[: m.start()].rstrip(" ,;")
+        fr = (art + (" " if art != "l'" else "") + reste) if art else reste
+        fr = couper_ns(ref, couper_phrase(fr), rapport)
+        if ref in NS_POINT_RETIRE:
+            if not fr.endswith("."):
+                raise SystemExit(f"point final absent dans {ref} : « {fr} »")
+            rapport["pages_hors"].append(f"{ref} : point final retiré (relecture 05/12) : « {fr} »")
+            fr = fr[:-1]
+            NS_APPLIQUEES.add(ref)
+        cle_page = re.sub(r"[.,;:!?… ]+$", "", als)
+        if cle_page in vus:
+            rapport["pages_hors"].append(f"{ref} : « {als} » même alsacien que {vus[cle_page]} dans la page : retirée")
+            continue
+        vus[cle_page] = ref
+        entrees.append({
+            "source_code": SOURCE_CODE,
+            "francais": fr,
+            "alsacien": als,
+            "graphie_origine": texte,
+            "type": type_ns(fr),
+            "contexte": "",
+            "reference": ref,
+        })
+    return entrees
+
+
 # Lieux d'Alsace (seconde passe, 02/12/2026). Chaque ligne française en gras est
 # suivie de son alsacien en romain. Un nom français n'est rapproché d'une commune
 # que si UNE SEULE commune du référentiel (data/communes/communes.json) correspond,
@@ -655,6 +892,21 @@ def lire_page_lieux(chemin, nom, rapport):
         else:
             motif = "aucune commune" if not candidates else f"{len(candidates)} communes"
             rapport["lieux_non"].append(f"{ref} : « {fr} » → {als} ({motif}, non rapproché)")
+            if ref in LIEUX_NON_ECARTES:
+                rapport["pages_hors"].append(f"{ref} : « {fr} » → {als} : {LIEUX_NON_ECARTES[ref]}")
+                NS_APPLIQUEES.add(ref)
+            elif ref in LIEUX_NON_CHARGES:
+                fr_charge, contexte = LIEUX_NON_CHARGES[ref]
+                NS_APPLIQUEES.add(ref)
+                entrees.append({
+                    "source_code": SOURCE_CODE,
+                    "francais": fr_charge,
+                    "alsacien": als,
+                    "graphie_origine": f"{fr}  {als}",
+                    "type": type_ns(fr_charge),
+                    "contexte": contexte,
+                    "reference": ref,
+                })
         i += 2
     return entrees
 
@@ -712,6 +964,8 @@ def main():
     for p in pages:
         if p.name in LIEUX_PAGES:
             tout.extend(lire_page_lieux(p, p.name, rapport))
+        elif p.name in PAGES_NS:
+            tout.extend(lire_page_ns(p, p.name, rapport))
         elif p.name in PAGES_PAIRES:
             tout.extend(lire_page_paires(p, p.name, PAGES_PAIRES[p.name], rapport))
         elif p.name in PAGES_HORS:
@@ -720,6 +974,11 @@ def main():
             tout.extend(lire_page_gras(p, rapport))
         else:
             tout.extend(lire_page(p, rapport))
+
+    manquantes = (set(NS_ECARTEES) | set(NS_COUPES) | NS_POINT_RETIRE | set(LIEUX_NON_CHARGES)
+                  | set(LIEUX_NON_ECARTES)) - NS_APPLIQUEES
+    if manquantes:
+        sys.exit("références de table jamais rencontrées (arrêt) : " + ", ".join(sorted(manquantes)))
 
     vus, lignes = {}, []
     for e in tout:

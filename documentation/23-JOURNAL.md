@@ -3962,3 +3962,14 @@ Port 5444 ouvert par John le temps des scripts, puis à refermer. Tous les scrip
 - **Comptes** (avant → après) : lemmes 36 532 → 36 646 (+114), variantes 60 985 → 61 115, témoignages 62 597 → 62 728, lemmes avec thème 18 560 → 18 626, lignes `lemme_themes` 18 641.
 - **Pas vérifié à l'écran** : le Chrome piloté n'avait pas de session sur dev ce jour-là.
 - **Ce qui reste de Ledermann** : PDF OLCA, `noms-d-oiseaux`, `specialites-alsaciennes`, `zahle`, `dictons-proverbes-legendes`, `le-quotidien`. À reprendre seulement si John le demande.
+
+## Search Console et page `/villages` (05/12/2026)
+
+- **Search Console, 05/12** (propriété de domaine `theelsassisch.com`) : sitemap du Dico lu le 04/12, « Opération effectuée », 972 pages. Accueil revisité le 30/11 à 21:53 (après la demande d'indexation), toujours **« Explorée, actuellement non indexée »**, page d'origine `www.theelsassisch.com/cgu`. Fiche `/village/strasbourg-67482` : « Google ne reconnaît pas cette URL » (dans le sitemap, jamais explorée). Cause probable : aucun lien interne vers les fiches, Google ne les connaît que par le sitemap.
+- **Données structurées** : déjà en production depuis le 30/11 (WebSite + Organization sur l'accueil, `Place` sur les villages, `DefinedTerm` sur les prénoms). La ligne « en attente du feu vert » du 30/11 est périmée.
+- **Décision de John (05/12)** : liens vers les villages. Les liens depuis le blog de theelsassisch.com sont laissés de côté (plus long, côté Odoo).
+  - **`/villages`**, publique : les 819 villages indexables (même ensemble que le sitemap, critère unique `COMMUNES_ATTESTEES` dans `lib/villages.ts`), par département (67, 68, 57), ordre alphabétique, **nom français seul** (montrer une forme alsacienne serait en choisir une). Middleware : `PUBLIC_EXACTE = ["/", "/villages"]`, égalité stricte (`/villages-x` reste en 307). Sitemap : `/villages` après `/sources` (973 adresses).
+  - **Accueil** : sous « Ton village, ton prénom en alsacien », les 12 villages indexables les plus peuplés (`villagesLesPlusPeuples`), puis « Voir les 819 villages ». Premier essai au nombre de formes publiques écarté : après Mulhouse, Strasbourg et Colmar, les égalités sortaient de petits villages par ordre alphabétique.
+  - Commits `300bc26`, `1ea05e8`. Pas de build local (port 5444 fermé) : le build Coolify de dev a servi de test, réussi. Vérifié sur dev : curl sans cookie (`/villages` 200, 819 liens ; accueil 12 liens + « Voir les 819 villages ») et à l'écran, ordinateur et iframe 375 px (deux colonnes, pas de débordement).
+  - Connu, laissé tel quel : connecté, `/villages` et les fiches de village montrent « Me connecter » en haut.
+- **À revoir vers le 14/12** : l'accueil et une fiche de village dans Search Console.

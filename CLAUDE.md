@@ -43,7 +43,7 @@ déjà tranchée.** Index : `documentation/README.md`.
 - **Accès** : compte obligatoire, créé sur theelsassisch.com (Odoo, SSO de tout
   l'univers), jamais depuis le dico. Retour après inscription vers
   `/application`, jamais vers un projet. Rôles : membre, admin.
-- **Public sans compte** : `/` (présentation), `/village/[slug]`,
+- **Public sans compte** : `/` (présentation), `/villages` (liste, 05/12), `/village/[slug]`,
   `/prenom/[slug]`, `/sources`, et `/jeu` (défi du jour, sans rien enregistrer).
   Le dictionnaire reste réservé aux membres.
 - **Aucun service extérieur à l'exécution.** Une bibliothèque dans le bundle et

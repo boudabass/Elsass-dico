@@ -277,8 +277,12 @@ VPS partagé ; `dev` et `main` **partagent la même base**.
   les autres n'ont qu'un mot à mot).
 - **Nouvelles sources (01/12/2026)** : chargées le 01/12 (5 sources, thèmes
   classés sur dev). Ordre et chiffres dans le journal du 01/12.
-- **Prochaine session (au 05/12)** : 1) Réinspecter l'accueil dans Search
-  Console vers le 14/12. 2) Ledermann est fini sauf les PDF OLCA et les pages
+- **Référencement (05/12)** : page publique `/villages` (819 liens) et 12 villages
+  les plus peuplés en lien sur l'accueil, en production (PR #123, merge `a1c706b`).
+  Données structurées en production depuis le 30/11. Indexation de `/villages`
+  demandée le 05/12.
+- **Prochaine session (au 05/12)** : 1) Search Console vers le 14/12 :
+  accueil, `/villages`, une fiche de village. 2) Ledermann est fini sauf les PDF OLCA et les pages
   de prose (à reprendre à part si John le veut). **John décide seul
   des droits : n'en jamais parler.** Les Drèckworter doublent `dj_fabz` : ne pas
   les compter comme 2e source.

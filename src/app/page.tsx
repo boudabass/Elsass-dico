@@ -12,7 +12,7 @@ import { jourActuel, mancheOuverteDuJour, NB_MANCHES, numeroDefi } from "@/lib/j
 import { sessionActuelle } from "@/lib/session-serveur";
 import { URL_INSCRIPTION_ODOO } from "@/lib/odoo";
 import { URL_PRODUCTION } from "@/lib/site";
-import { compterVillagesAttestes, villagesLesPlusNommes } from "@/lib/villages";
+import { compterVillagesAttestes, villagesLesPlusPeuples } from "@/lib/villages";
 
 // Présentation publique, sans compte (doc 20, étape 3 — 13/09/2026). Un
 // visiteur qui arrive depuis Google ou un post du défi doit comprendre ce
@@ -48,7 +48,7 @@ export default async function AccueilPubliquePage() {
     motsVitrineAction(),
     chargerApercuAccueil(),
     mancheOuverteDuJour(jour),
-    villagesLesPlusNommes(12),
+    villagesLesPlusPeuples(12),
     compterVillagesAttestes(),
   ]);
   const numero = numeroDefi(jour);

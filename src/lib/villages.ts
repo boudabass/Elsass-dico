@@ -5,7 +5,7 @@
 // unique) vu depuis l'autre bout. Une commune n'a donc au plus qu'un lemme.
 
 import { chargerLemmeDetaille, type OptionsFiche } from "@/lib/lemmes"
-import { FORME_AU_DICTIONNAIRE, FORME_PUBLIQUE, formePubliqueSql } from "@/lib/visibilite-serveur"
+import { FORME_AU_DICTIONNAIRE, FORME_PUBLIQUE } from "@/lib/visibilite-serveur"
 import { prisma } from "@/lib/prisma"
 import type { Prisma } from "@/generated/prisma/client"
 import type { LemmeDetaille } from "@/lib/dictionnaire"
@@ -95,18 +95,22 @@ export async function compterVillagesAttestes(): Promise<number> {
     return prisma.commune.count({ where: COMMUNES_ATTESTEES })
 }
 
-/** Les `n` villages qui ont le plus de formes publiques, pour l'accueil. Calcul
- *  en base, déterministe : à égalité, le nom puis le slug départagent. */
-export async function villagesLesPlusNommes(n: number): Promise<{ slug: string; nom: string }[]> {
-    return prisma.$queryRaw<{ slug: string; nom: string }[]>`
-        SELECT c.slug, c.nom
-        FROM communes c
-        JOIN lemmes l ON l.commune_id = c.id
-        JOIN variantes v ON v.lemme_id = l.id
-        WHERE ${formePubliqueSql("v")}
-        GROUP BY c.id, c.slug, c.nom
-        ORDER BY count(v.id) DESC, c.nom ASC, c.slug ASC
-        LIMIT ${n}`
+/** Les `n` villages les plus peuplés parmi les indexables, pour l'accueil. Le
+ *  classement par nombre de formes donnait des petits villages à égalité
+ *  (ordre alphabétique) : la population, elle, dit quels villages on connaît.
+ *  Les communes sans population passent après. À égalité, le nom puis le slug
+ *  départagent, pour rester déterministe. */
+export async function villagesLesPlusPeuples(n: number): Promise<{ slug: string; nom: string }[]> {
+    return prisma.commune.findMany({
+        where: COMMUNES_ATTESTEES,
+        select: { slug: true, nom: true },
+        orderBy: [
+            { population: { sort: "desc", nulls: "last" } },
+            { nom: "asc" },
+            { slug: "asc" },
+        ],
+        take: n,
+    })
 }
 
 /** Les villages qui ont une forme attestée de leur propre nom, pour la carte.

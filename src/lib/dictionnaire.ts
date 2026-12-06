@@ -254,7 +254,10 @@ export function entreParentheses(texte: string): string {
 /** Une forme alsacienne affichée comme dans un dictionnaire papier :
  *  `d'r Lohn` devient `Lohn (d'r)` (décision de John, 27/09/2026). Seul
  *  l'ordre d'affichage change : les deux morceaux sont ceux que la source a
- *  écrits, rien n'est réécrit (règle 1). Un article seul reste tel quel. */
+ *  écrits, rien n'est réécrit (règle 1). Un article seul reste tel quel.
+ *  Un seul mot après l'article, sinon c'est une phrase : `E blìndi Hüehn
+ *  findt àls au e Kernel` devenait `blìndi Hüehn … Kernel (E)` (06/12/2026,
+ *  proverbes Ledermann et OLCA). */
 const ARTICLE_EN_TETE =
     /^(?:(d['’"‘´`]r|dr['’"‘´`]|d['’"‘´`]|s['’"‘´`]|['’"‘´`]s)\s*|(der|dr|de|die|dia|di|das|dàs|a|à|ä|e|en|ein|eine|ain)\s+)/i
 
@@ -264,6 +267,7 @@ export function formeDictionnaire(forme: string): string {
     const reste = forme.slice(m[0].length)
     // Une lettre au sens large (accents compris) : une lettre a une casse.
     if (reste.toLowerCase() === reste.toUpperCase()) return forme
+    if (/\s/.test(reste.trim())) return forme
     return `${reste} (${m[0].trim()})`
 }
 

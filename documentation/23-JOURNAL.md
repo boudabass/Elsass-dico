@@ -3974,3 +3974,10 @@ Port 5444 ouvert par John le temps des scripts, puis à refermer. Tous les scrip
   - Connu, laissé tel quel : connecté, `/villages` et les fiches de village montrent « Me connecter » en haut.
 - **En production** : PR #123, merge `a1c706b` (05/12). Curl sans cookie en production : `/villages` 200 et 819 liens, accueil 12 liens, sitemap 973, `/villages-x` 307. Search Console : indexation de `/villages` demandée le 05/12 (« Indexation demandée »).
 - **À revoir vers le 14/12** : l'accueil, `/villages` et une fiche de village dans Search Console.
+
+## Article de tête renvoyé à la fin d'une phrase (06/12/2026)
+
+- **Vu par John** : en cherchant « aveugle », les trois fiches du proverbe de la poule aveugle (OLCA 01/12, Ledermann 05/12, `dialecte_alsacien`) s'affichaient `blìndi Hüehn findt àls au e Kernel (E)`, `blìndi Hüahn fìndet àui a Kernle (A)`, `blendi huehn fendt als auj e kern (E)`.
+- **Cause** : `formeDictionnaire()` (`lib/dictionnaire.ts`, décision du 27/09, « Lohn (d'r) ») renvoie l'article à la fin sur **toute** forme, phrases comprises. Les données sont intactes (verbatim), seul l'affichage était faux. Le défaut existait depuis le 27/09, mais les proverbes et expressions des nouvelles sources l'ont multiplié. Mesure dans les JSONL (formes de 3 mots et plus qui commencent par un article) : Ledermann 77 proverbes sur 357 et 24 expressions, OLCA 27 expressions, `dialecte_alsacien` 32 proverbes sur 135, `culture_alsace` 1 078 expressions.
+- **Correction** : l'article ne passe à la fin que s'il est suivi d'un seul mot (`d'r Lohn` → `Lohn (d'r)`, `s'Hüs` → `Hüs (s')`) ; une phrase reste telle que la source l'a écrite.
+- **Pas touché** : « aussi aussi grain » est bien écrit ainsi dans la page OLCA (`lexique_nature/p02.htm`, ligne 988), donc gardé (règle 3). Les trois fiches du même proverbe restent trois fiches : trois traductions françaises différentes, rien n'est fusionné sans John.
